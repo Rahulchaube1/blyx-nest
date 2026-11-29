@@ -6,8 +6,11 @@ import subprocess
 import sys
 import tempfile
 from zipfile import ZipFile
+from package import TOOL_IDS
 
 SOURCE=Path(__file__).resolve().parent
+tool_slugs = {tool['slug'] for tool in json.loads((SOURCE / 'tools.json').read_bytes())}
+assert tool_slugs <= TOOL_IDS, f'Tool names must be reserved for package submissions: {tool_slugs - TOOL_IDS}'
 with tempfile.TemporaryDirectory() as scratch:
     root=Path(scratch)
     tools=root/'registry'; tools.mkdir()

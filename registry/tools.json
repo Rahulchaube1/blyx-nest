@@ -9,6 +9,15 @@
     "guide": "https://www.blyx-lang.space/download"
   },
   {
+    "slug": "blyxc_direct",
+    "title": "Blyx Direct",
+    "version": "0.2.0",
+    "description": "Compile Blyx to native x86-64 programs on Linux or Windows with a compiler written in Blyx. Each release includes the source that rebuilds the compiler.",
+    "repository": "https://github.com/Rahulchaube1/blyxxxx",
+    "release": "https://github.com/Rahulchaube1/blyxxxx/releases/tag/direct-v0.2.0",
+    "guide": "https://www.blyx-lang.space/download#direct"
+  },
+  {
     "slug": "nest",
     "title": "Nest CLI",
     "version": "0.1.0",

@@ -2,6 +2,8 @@
 
 Blyx Nest is the package registry for the Blyx programming language. Browse native Blyx frameworks and libraries by task, look up Blyx developer tools, or install the exact source used by a published example. [Registry](https://nest.blyx-lang.space/) · [Registry on the Blyx website](https://www.blyx-lang.space/nest/index.html) · [Install the client](https://www.blyx-lang.space/nest/install.html)
 
+For native x86-64 programs on Windows and Linux, Blyx Direct ships the compiler and the Blyx source that rebuilds it. Its registry entry links to the install guide and versioned downloads. [Blyx Direct in Nest](https://nest.blyx-lang.space/tools/blyxc_direct.html)
+
 ## Use a package
 
 Download the Nest CLI for your platform and put the executable on your PATH. The client validates the SHA-256 digest before installing a package. In a project created with `blyxc new`, Nest installs into `src/vendor`. In a flat project with `main.blyx`, it uses `vendor`. [Client releases and checksums](https://github.com/Rahulchaube1/blyx-nest/releases)

@@ -105,6 +105,15 @@ def package_page(data,records):
     version=r['version']
     owner=r['repository'].split('/')[-2]
     loc='packages/'+slug+'.html'
+    install_check = ''
+    if 'installCheck' in r:
+        command = 'blyxc native-run ' + r['installCheck']
+        install_check = (
+            '<section class="reading" id="verify"><h2>Check your installation</h2>'
+            '<p>From the directory where you added the package, run its checks with the Blyx numerical CLI. '
+            'The program exits successfully when the installed framework passes its checks.</p>'
+            + copy_command(command) + '</section>'
+        )
     rows=''
     for x in records:
         v=x['version']
@@ -116,7 +125,7 @@ def package_page(data,records):
 <dl><dt>Source owner</dt><dd>{esc(owner)}</dd><dt>License</dt><dd>{esc(r["license"])}</dd><dt>Module</dt><dd><code>{esc(r["module"])}.blyx</code></dd></dl></aside></div>
 <section class="reading"><h2>Use {title}</h2>{code("use vendor::"+slug+"::"+r['module']+";")}
 <h3>Run the example</h3>{code("nest demo "+slug+"@"+version+chr(10)+"blyxc native-run "+slug+"-demo/main.blyx")}
-<details><summary>Example source and expected output</summary>{code(data["program"])}<h3>Expected output</h3>{code(data['output'])}</details></section>
+<details><summary>Example source and expected output</summary>{code(data["program"])}<h3>Expected output</h3>{code(data['output'])}</details></section>{install_check}
 <section><h2>Published versions</h2><div class="table"><table><thead><tr><th>Version</th><th>Package</th><th>Source commit</th><th>SHA-256</th></tr></thead><tbody>{rows}</tbody></table></div></section>'''
     write(loc,page(loc,r['title']+' · Blyx Nest',r['description'],content))
 
@@ -226,6 +235,9 @@ def build(artwork_dir=None):
             v=rec['version']
             blob=(ROOT/'archives'/slug/(v+'.zip')).read_bytes()
             contents=decode_archive(rec,blob)
+            check_path = f'vendor/{slug}/verify_install.blyx'
+            if rec['kind'] == 'framework' and check_path in contents:
+                rec['installCheck'] = check_path
             asset='files/'+slug+'/'+v+'.zip'
             dest=OUT/asset
             dest.parent.mkdir(parents=True,exist_ok=True)

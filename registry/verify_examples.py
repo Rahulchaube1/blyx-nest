@@ -32,6 +32,13 @@ def verify(base, nest, compiler):
             expected=(project/'expected.txt').read_text('utf-8')
             if actual.returncode or actual.stdout!=expected:
                 raise ValueError(f'{slug} failed: {actual.stderr[:500]} {actual.stdout!r} != {expected!r}')
+            check = project / 'vendor' / slug / 'verify_install.blyx'
+            if package['kind'] == 'framework' and check.is_file():
+                result = subprocess.run([compiler, 'native-run', str(check.relative_to(project))],
+                                        cwd=project, text=True, capture_output=True, timeout=120)
+                if result.returncode:
+                    raise ValueError(f'{slug} installation check failed ({result.returncode}): '
+                                     f'{result.stdout[-500:]} {result.stderr[-500:]}')
         return slug
     with ThreadPoolExecutor(max_workers=3) as pool:
         for i,slug in enumerate(pool.map(example,packages),1):

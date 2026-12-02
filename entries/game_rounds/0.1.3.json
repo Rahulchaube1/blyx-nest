@@ -1,0 +1,14 @@
+{
+  "slug": "game_rounds",
+  "version": "0.1.3",
+  "module": "game_rounds",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-game-rounds",
+  "commit": "a02b90d37122395e9356aebb7b60adf61fe925ab",
+  "title": "Game Rounds",
+  "description": "Advance a fixed-length round counter through scoring, disputes and finalization.",
+  "license": "MIT",
+  "sourceDir": "vendor/game_rounds",
+  "sha256": "5f160249bd1dde752abe4cb6403dd349c909865aa3f5cfdee01a8403051b723d",
+  "size": 42538
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "exchange_stock",
+  "version": "0.1.3",
+  "module": "exchange_stock",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-exchange-stock",
+  "commit": "35a19357afb523c7178a62d004c985d9a63ec343",
+  "title": "Exchange Stock",
+  "description": "Keep a replacement item reserved until receipt of the matching returned item.",
+  "license": "MIT",
+  "sourceDir": "vendor/exchange_stock",
+  "sha256": "1b202c85fe7f89a102f3cb2921cd69150dc8791da0b3233f6781596f933a158f",
+  "size": 38593
+}

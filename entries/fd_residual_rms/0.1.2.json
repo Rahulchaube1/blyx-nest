@@ -1,0 +1,14 @@
+{
+  "slug": "fd_residual_rms",
+  "version": "0.1.2",
+  "module": "residual_rms",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9c352cb1c0a61af9c67921414a30142fca08f8db",
+  "title": "Flightdeck residual-rms",
+  "description": "Fuse a residual addition with pre-normalization and return the combined residual stream and scaled output.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_residual_rms",
+  "sha256": "ed915c820c578e8f3180ae67438e3d0e5d2e1cb96818039201cd2795ec3cb818",
+  "size": 43407
+}

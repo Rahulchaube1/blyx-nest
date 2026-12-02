@@ -1,0 +1,14 @@
+{
+  "slug": "fd_int8_roundtrip",
+  "version": "0.1.2",
+  "module": "int8_roundtrip",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9c352cb1c0a61af9c67921414a30142fca08f8db",
+  "title": "Flightdeck int8-roundtrip",
+  "description": "Simulate symmetric per-row INT8 weight quantization with nearest-even rounding. Return FP32 codes, reconstruction and scale for error analysis.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_int8_roundtrip",
+  "sha256": "991ad5fa9773f552856e44f8c3c68c702fab64686a92012ec6ae8cc38a64ed4b",
+  "size": 47505
+}

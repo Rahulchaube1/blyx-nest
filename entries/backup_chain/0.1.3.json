@@ -1,0 +1,14 @@
+{
+  "slug": "backup_chain",
+  "version": "0.1.3",
+  "module": "backup_chain",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-backup-chain",
+  "commit": "0744d2574e1e763f75bd42c373b90058cbdea4f6",
+  "title": "Backup Chain",
+  "description": "Require a base snapshot and contiguous increments before sealing a restorable backup chain.",
+  "license": "MIT",
+  "sourceDir": "vendor/backup_chain",
+  "sha256": "bebda3ca32d84f606d9d8e10f74b02682481e85709f62447644bb64c9d48bb9a",
+  "size": 49194
+}

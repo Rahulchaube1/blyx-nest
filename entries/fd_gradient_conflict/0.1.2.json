@@ -1,0 +1,14 @@
+{
+  "slug": "fd_gradient_conflict",
+  "version": "0.1.2",
+  "module": "gradient_conflict",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9c352cb1c0a61af9c67921414a30142fca08f8db",
+  "title": "Flightdeck gradient-conflict",
+  "description": "Project one task gradient away from a conflicting task gradient. Output the projected gradient and original row dot product.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_gradient_conflict",
+  "sha256": "2951be227f55be90c16858771ea2085e1897e1872eb65fcfc9b25f84661e6a05",
+  "size": 61807
+}

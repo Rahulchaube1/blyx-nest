@@ -1,0 +1,14 @@
+{
+  "slug": "loudness_pass",
+  "version": "0.1.3",
+  "module": "loudness_pass",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-loudness-pass",
+  "commit": "f3d8a4d310f99b7263a65c82922b2ea6e17273dd",
+  "title": "Loudness Pass",
+  "description": "Require a measured peak from a first pass before applying a bounded mastering target.",
+  "license": "MIT",
+  "sourceDir": "vendor/loudness_pass",
+  "sha256": "3b6e54118fb10ca361f8122b2093642bcee72a308d6bcb6b1f553dd337ef56c1",
+  "size": 43344
+}

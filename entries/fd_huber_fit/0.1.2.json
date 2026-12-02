@@ -1,0 +1,14 @@
+{
+  "slug": "fd_huber_fit",
+  "version": "0.1.2",
+  "module": "huber_fit",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9c352cb1c0a61af9c67921414a30142fca08f8db",
+  "title": "Flightdeck huber-fit",
+  "description": "Fit continuous targets with unit-transition Huber loss. Clip the residual influence of large errors.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_huber_fit",
+  "sha256": "0b77014325b43b1a31628dce3c9c934aae960eff2654a97705441918b76d9019",
+  "size": 52796
+}

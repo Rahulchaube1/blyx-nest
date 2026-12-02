@@ -1,0 +1,14 @@
+{
+  "slug": "return_triage",
+  "version": "0.1.3",
+  "module": "return_triage",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-return-triage",
+  "commit": "9b9d53466ea69a78e987cfe2b0996a9f5fd1302f",
+  "title": "Return Triage",
+  "description": "Route inspected returns to stock, repair, or disposal while preserving the return authorization ID.",
+  "license": "MIT",
+  "sourceDir": "vendor/return_triage",
+  "sha256": "485688cb2a5c78c72ca7f3dea4d538882b603549717c9aba45764f873fb9c0aa",
+  "size": 41521
+}

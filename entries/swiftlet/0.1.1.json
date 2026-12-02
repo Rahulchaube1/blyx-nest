@@ -1,0 +1,13 @@
+{
+  "slug": "swiftlet",
+  "version": "0.1.1",
+  "module": "swiftlet",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-swiftlet",
+  "commit": "f018a2631d101d72a23f960637d260b4d8fc5564",
+  "title": "Swiftlet",
+  "description": "Dispatch a method and request path against a table of literal and parameterized routes. Return a matched template and the methods a client can use.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "8c998d72cd394b6017e1845cb60968cf9fa3a93b5c03d7d41349b3fdd4fd5e45",
+  "size": 65293
+}

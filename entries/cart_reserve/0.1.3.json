@@ -1,0 +1,14 @@
+{
+  "slug": "cart_reserve",
+  "version": "0.1.3",
+  "module": "cart_reserve",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-cart-reserve",
+  "commit": "f790403b402435228ff44cce318e80ee199dc82d",
+  "title": "Cart Reserve",
+  "description": "Reserve a fixed cart quantity, release unneeded units and commit the exact remainder.",
+  "license": "MIT",
+  "sourceDir": "vendor/cart_reserve",
+  "sha256": "1ae78d8314c76d77fb918bb9f0ed243dcc9f72d748b0b813342447014ff70a1a",
+  "size": 31449
+}

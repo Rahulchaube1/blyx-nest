@@ -1,0 +1,13 @@
+{
+  "slug": "oriole",
+  "version": "0.1.1",
+  "module": "oriole",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-oriole",
+  "commit": "34850409ffda54c3748eb48699af7b76bf90c14f",
+  "title": "Oriole",
+  "description": "Decide whether a scheduled revision can go live after independent review.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "5eee1733cc182607919e3a6d7cd9214793b9ed7b4605c0c045fc345e2bd175f5",
+  "size": 98908
+}

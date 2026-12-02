@@ -1,0 +1,13 @@
+{
+  "slug": "plover",
+  "version": "0.1.1",
+  "module": "plover",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-plover",
+  "commit": "607d00c32ddc5fd7dde17f437139bfbfb947ab5b",
+  "title": "Plover",
+  "description": "Gate alerts on error-budget burn in both a short and a long window.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "e294db7567a2c2a98b95a56d0b044037cc371e96f2514db76bf35f29f16bf942",
+  "size": 80358
+}

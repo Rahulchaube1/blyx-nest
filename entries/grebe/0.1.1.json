@@ -1,0 +1,13 @@
+{
+  "slug": "grebe",
+  "version": "0.1.1",
+  "module": "grebe",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-grebe",
+  "commit": "6e4514764cbc24528d850c2bd92680d7eb22c91b",
+  "title": "Grebe",
+  "description": "Build a repeatable keyset page and return the exact next cursor.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "ba276653866c22a7bc447ff6fd1986123e120f140de39939985d2ecab673fb29",
+  "size": 78839
+}

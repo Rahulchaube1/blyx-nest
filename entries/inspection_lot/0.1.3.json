@@ -1,0 +1,14 @@
+{
+  "slug": "inspection_lot",
+  "version": "0.1.3",
+  "module": "inspection_lot",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-inspection-lot",
+  "commit": "663b47891d861859a519a956752f55b6f17dbf5d",
+  "title": "Inspection Lot",
+  "description": "Release, reject or rework a lot based on observed defects and its configured acceptance limit.",
+  "license": "MIT",
+  "sourceDir": "vendor/inspection_lot",
+  "sha256": "d7f8bf42083fec30d5ca6c48784061cea1f40c9960e7a52bcac2ba86caa7fdcc",
+  "size": 75853
+}

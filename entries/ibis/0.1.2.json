@@ -1,0 +1,13 @@
+{
+  "slug": "ibis",
+  "version": "0.1.2",
+  "module": "ibis",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-ibis",
+  "commit": "254540b319a191f5e82f4a4cbdd2a925270d7cd5",
+  "title": "Ibis",
+  "description": "Reconcile an invoice with split payments in integer minor units.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "32d66a0795872f1b4b7c16aa37bc32a2438cd4a18c5cb2c13df3443b5bed113f",
+  "size": 86378
+}

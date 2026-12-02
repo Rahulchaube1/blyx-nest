@@ -1,0 +1,14 @@
+{
+  "slug": "fd_rmsprop_step",
+  "version": "0.1.2",
+  "module": "rmsprop_step",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9c352cb1c0a61af9c67921414a30142fca08f8db",
+  "title": "Flightdeck rmsprop-step",
+  "description": "Smooth squared gradients with decay 0.99 and update parameters with a scale-adjusted step.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_rmsprop_step",
+  "sha256": "e1332ccbf07ba09b50df946c20f3178e202bfd46aa5be6d2e4a0b88f59a7cb41",
+  "size": 42554
+}

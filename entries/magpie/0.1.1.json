@@ -1,0 +1,13 @@
+{
+  "slug": "magpie",
+  "version": "0.1.1",
+  "module": "magpie",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-magpie",
+  "commit": "5fdba6a98cb1aa9d1fc03edf86914cc408548f57",
+  "title": "Magpie",
+  "description": "Integrate an increasing sample grid and flag under-sampled sections.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "b88cc99b4d2e85e29bdac196924e8181691cd083c1e016e896913c232a829086",
+  "size": 93302
+}

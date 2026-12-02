@@ -1,0 +1,14 @@
+{
+  "slug": "fd_clip_row_grad",
+  "version": "0.1.2",
+  "module": "clip_row_grad",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9c352cb1c0a61af9c67921414a30142fca08f8db",
+  "title": "Flightdeck clip-row-grad",
+  "description": "Clip each gradient row to a supplied positive L2 bound. Repeat the same bound across features in a row.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_clip_row_grad",
+  "sha256": "a5a9981a9826e7514750190525dd4fb9a27497915e1671dc428655e852a556ef",
+  "size": 43993
+}

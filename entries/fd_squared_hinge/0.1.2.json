@@ -1,0 +1,14 @@
+{
+  "slug": "fd_squared_hinge",
+  "version": "0.1.2",
+  "module": "squared_hinge",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9c352cb1c0a61af9c67921414a30142fca08f8db",
+  "title": "Flightdeck squared-hinge",
+  "description": "Train a margin classifier with labels minus one or plus one and a squared margin deficit.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_squared_hinge",
+  "sha256": "1cf345b6bbb51973bc6821a6a57f21b205210bb07d8e605ce072b1a47eca1164",
+  "size": 50278
+}

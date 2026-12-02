@@ -1,0 +1,14 @@
+{
+  "slug": "fd_weighted_accumulation",
+  "version": "0.1.2",
+  "module": "weighted_accumulation",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9c352cb1c0a61af9c67921414a30142fca08f8db",
+  "title": "Flightdeck weighted-accumulation",
+  "description": "Merge two per-example mean gradients using their counts, then emit the merged mean and new count. Nonnegative counts are row constants.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_weighted_accumulation",
+  "sha256": "9161a416e3886c58294eb79b689fb64a6459b2f011f4a498f4b4c594df010540",
+  "size": 32101
+}

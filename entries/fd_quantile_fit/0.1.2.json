@@ -1,0 +1,14 @@
+{
+  "slug": "fd_quantile_fit",
+  "version": "0.1.2",
+  "module": "quantile_fit",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9c352cb1c0a61af9c67921414a30142fca08f8db",
+  "title": "Flightdeck quantile-fit",
+  "description": "Train conditional quantiles with pinball loss. Supply a quantile between zero and one. Use zero subgradient at a tie.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_quantile_fit",
+  "sha256": "ee89efb9ef6e27e6b6c037f073913febdf507d3375f398c8c4a57e1e8042a4a7",
+  "size": 41893
+}

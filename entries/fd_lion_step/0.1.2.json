@@ -1,0 +1,14 @@
+{
+  "slug": "fd_lion_step",
+  "version": "0.1.2",
+  "module": "lion_step",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9c352cb1c0a61af9c67921414a30142fca08f8db",
+  "title": "Flightdeck lion-step",
+  "description": "Use a signed interpolated momentum update and decoupled weight decay. The persistent buffer uses beta2=0.99.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_lion_step",
+  "sha256": "756e52fbd935a162e7599dc369bb30a22e840d4bd4cc8848f67ed16f15fa1472",
+  "size": 38761
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "bulbul",
+  "version": "0.1.1",
+  "module": "bulbul",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-bulbul",
+  "commit": "2245d8825ec87f0c4c998d8757622ad45c0362a1",
+  "title": "Bulbul",
+  "description": "Check required and extra fields in an already parsed object.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "42172d6ae0cf69de043cf340c52121c8ff54d4137b6866d6f7bfeabe5dad3437",
+  "size": 78132
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "distill_cache",
+  "version": "0.1.3",
+  "module": "distill_cache",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-distill-cache",
+  "commit": "84d20e16177d75b43da04ae97134055ffea6f3ed",
+  "title": "Distill Cache",
+  "description": "Seal teacher predictions at a pinned teacher revision and invalidate stale targets when it changes.",
+  "license": "MIT",
+  "sourceDir": "vendor/distill_cache",
+  "sha256": "3a4566eb90dab87b146e2ca466a8484e0d893f2c5f61369b535d8e4200333c74",
+  "size": 58718
+}

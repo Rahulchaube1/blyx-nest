@@ -1,0 +1,14 @@
+{
+  "slug": "inference_batch",
+  "version": "0.1.3",
+  "module": "inference_batch",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-inference-batch",
+  "commit": "64a924204a821ae7fa2cd1f9976c4f17eb336780",
+  "title": "Inference Batch",
+  "description": "Seal variable-size inference requests by a token budget and carry the first oversized arrival to the next batch.",
+  "license": "MIT",
+  "sourceDir": "vendor/inference_batch",
+  "sha256": "9b39500e20e67ab1b264827fb17069e80ff4307f100c0bf51f2221fcf6fa9382",
+  "size": 41607
+}

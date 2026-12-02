@@ -1,0 +1,14 @@
+{
+  "slug": "fd_teacher_fit",
+  "version": "0.1.2",
+  "module": "teacher_fit",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9c352cb1c0a61af9c67921414a30142fca08f8db",
+  "title": "Flightdeck teacher-fit",
+  "description": "Distil a teacher into student logits with temperature two and the temperature-squared loss convention.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_teacher_fit",
+  "sha256": "9762027473625d8340010e782a1b763b6f551e38f9f82ea6ac493c9c9d093bbf",
+  "size": 34620
+}

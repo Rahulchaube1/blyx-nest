@@ -1,0 +1,14 @@
+{
+  "slug": "gift_balance",
+  "version": "0.1.3",
+  "module": "gift_balance",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-gift-balance",
+  "commit": "7eea0e6007e88f000a3e23b39e2c345b794ba5a8",
+  "title": "Gift Balance",
+  "description": "Redeem a prepaid balance multiple times, decline overdrafts, and close an exhausted card.",
+  "license": "MIT",
+  "sourceDir": "vendor/gift_balance",
+  "sha256": "1d80567af2e4a6c8fc570e44b3aedd9a2f00945c49843879a39a56e481b34293",
+  "size": 40422
+}

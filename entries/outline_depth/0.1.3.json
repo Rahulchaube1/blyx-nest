@@ -1,0 +1,14 @@
+{
+  "slug": "outline_depth",
+  "version": "0.1.3",
+  "module": "outline_depth",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-outline-depth",
+  "commit": "bef21a2cfbbb5c1bf606d896a61b429ec7eaacfe",
+  "title": "Outline Depth",
+  "description": "Enforce one-level heading descent while allowing returns to outer levels when constructing an outline.",
+  "license": "MIT",
+  "sourceDir": "vendor/outline_depth",
+  "sha256": "62c855a19d171d4658b7409c1a078cdc9ad1feecaaf45cbe9fe59d577a851688",
+  "size": 45967
+}

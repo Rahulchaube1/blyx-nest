@@ -1,0 +1,14 @@
+{
+  "slug": "fd_amsgrad_step",
+  "version": "0.1.2",
+  "module": "amsgrad_step",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9c352cb1c0a61af9c67921414a30142fca08f8db",
+  "title": "Flightdeck amsgrad-step",
+  "description": "Track the maximum uncorrected second moment for AMSGrad and apply the bias-corrected step.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_amsgrad_step",
+  "sha256": "a2ab0a9c5db867a23242ed7f9b5dc1a61345bab7c1082fec4de06debae40bc12",
+  "size": 29545
+}

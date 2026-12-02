@@ -1,0 +1,13 @@
+{
+  "slug": "pelican",
+  "version": "0.1.1",
+  "module": "pelican",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-pelican",
+  "commit": "9c43b79b9d60693295612ee22d58b1651990e2f1",
+  "title": "Pelican",
+  "description": "Compare per-request aligned I/O with coalesced unaligned reads for a sorted trace.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "575a81bde638ffea83e665e53e266087b1a49935b45b9a5429e78cb845b1a361",
+  "size": 104361
+}

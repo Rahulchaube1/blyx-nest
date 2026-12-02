@@ -1,0 +1,14 @@
+{
+  "slug": "frame_reorder",
+  "version": "0.1.3",
+  "module": "frame_reorder",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-frame-reorder",
+  "commit": "e53ecbc200af7f141411d910acd8b1d224d1ed7c",
+  "title": "Frame Reorder",
+  "description": "Deliver frames on the expected sequence number and signal missing ranges to the decoder.",
+  "license": "MIT",
+  "sourceDir": "vendor/frame_reorder",
+  "sha256": "7b0b1e0973e61b480d43037eb4c2d27ecaab2820729cd3ee6800edb56f487f15",
+  "size": 50882
+}

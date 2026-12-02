@@ -1,0 +1,14 @@
+{
+  "slug": "fd_centralize_grad",
+  "version": "0.1.2",
+  "module": "centralize_grad",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9c352cb1c0a61af9c67921414a30142fca08f8db",
+  "title": "Flightdeck centralize-grad",
+  "description": "Subtract each filter row’s mean gradient and measure its remaining RMS magnitude.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_centralize_grad",
+  "sha256": "356faaafb85e70627573671a83f86e1917b89ca2179a97457accff2202378a9b",
+  "size": 50624
+}

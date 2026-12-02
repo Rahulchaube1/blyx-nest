@@ -1,0 +1,14 @@
+{
+  "slug": "kit_assembly",
+  "version": "0.1.3",
+  "module": "kit_assembly",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-kit-assembly",
+  "commit": "39bbd2b39c599d6fa94178fdc9b21a024a1ac5e1",
+  "title": "Kit Assembly",
+  "description": "Prevent packaging an incomplete kit and permit discovery of additional required components.",
+  "license": "MIT",
+  "sourceDir": "vendor/kit_assembly",
+  "sha256": "1278f6bd02c796e4584bc9e1ea52332ca3bbdac3944ef227601a23c9a4c0ea6f",
+  "size": 49949
+}

@@ -6,7 +6,7 @@ from html import escape as esc
 import json
 from pathlib import Path
 import shutil
-from artwork import BLYX_SITE, read_catalog_artwork, write_icon
+from artwork import BLYX_SITE, read_catalog_artwork, store_icon, write_icon
 from inventory import release_inventory
 from package import ROOT, SLUG, check_metadata, decode_archive, require, write_json
 
@@ -290,10 +290,20 @@ def build(artwork_dir=None):
         require(SLUG.fullmatch(t['slug']) and t['slug'] not in groups, 'Invalid tool ID')
         light={k:t[k] for k in ('slug','title','description')}
         light.update(kind='tool',icon='blyx.png',latest=t['version'])
+        logo = ROOT / 'web' / 'tool-icons' / (t['slug'] + '.png')
+        if logo.is_file():
+            light['icon'] = store_icon(t['slug'], logo.read_bytes(), OUT)
         tools.append(light)
         write_json(OUT/'api/v1/tools'/(t['slug']+'.json'),{**light,**t})
         loc='tools/'+t['slug']+'.html'
-        content='<div class="crumb">'+anchor('index.html','Registry')+' / Developer tool</div><article class="guide"><div class="kicker">Blyx tool · v'+esc(t['version'])+'</div><h1>'+esc(t['title'])+'</h1><p class="lede">'+esc(t['description'])+'</p><div class="links">'+anchor(t['guide'],'Install '+t['title'],'button')+anchor(t['release'],'Versioned downloads')+anchor(t['repository'],'Source repository')+'</div></article>'
+        usage = copy_command(t['example']) if t.get('example') else ''
+        license_info = '<p>License <code>'+esc(t['license'])+'</code></p>' if t.get('license') else ''
+        content = f'''<div class="crumb">{anchor('index.html', 'Registry')} / Developer tool</div>
+<article class="guide"><img class="mark" width="64" height="64" src="{esc(light['icon'], quote=True)}" alt="">
+<div class="kicker">Blyx tool · v{esc(t['version'])}</div><h1>{esc(t['title'])}</h1>
+<p class="lede">{esc(t['description'])}</p>{usage}{license_info}
+<div class="links">{anchor(t['guide'], 'Install ' + t['title'], 'button')}
+{anchor(t['release'], 'Versioned downloads')}{anchor(t['repository'], 'Source repository')}</div></article>'''
         write(loc,page(loc,t['title']+' · Blyx Nest',t['description'],content))
     write_json(OUT/'api/v1/index.json',{'schema':1,'packages':index,'tools':tools})
     stats = statistics(index,tools,counts,file_types)

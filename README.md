@@ -4,6 +4,8 @@ Blyx Nest is the package registry for the Blyx programming language. Browse nati
 
 For native x86-64 programs on Windows and Linux, Blyx Direct ships the compiler and the Blyx source that rebuilds it. Its registry entry links to the install guide and versioned downloads. [Blyx Direct in Nest](https://nest.blyx-lang.space/tools/blyxc_direct.html)
 
+Flightdeck exports the 50 tensor workflows in the registry. Use its command-line tool to bundle several tensor shapes into one StableHLO module. Each individual workflow also installs as a Blyx package. [Flightdeck exporter in Nest](https://nest.blyx-lang.space/tools/flightdeck.html) · [Browse the workflows](https://www.blyx-lang.space/frameworks/flightdeck)
+
 <!-- blyx-repository-traffic -->
 [![GitHub views, clones, stars and forks for blyx-nest](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-nest.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-nest)
 

@@ -49,6 +49,11 @@ def write_icon(record, files, artwork, output):
     if image is None:
         return 'blyx.png'
 
+    return store_icon(slug, image, output)
+
+
+def store_icon(slug, image, output):
+    require(image.startswith(PNG), f'Invalid PNG for {slug}')
     relative = f'images/{slug}.png'
     path = output / relative
     path.parent.mkdir(exist_ok=True)

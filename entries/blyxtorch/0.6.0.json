@@ -1,0 +1,14 @@
+{
+  "slug": "blyxtorch",
+  "version": "0.6.0",
+  "module": "blyxtorch",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyxtorch",
+  "commit": "5cb6bb3a17f51c94459f6c67e6d874611086d2a9",
+  "title": "BlyxTorch",
+  "description": "Simulate trainable Ry/CNOT circuits, differentiate every angle with an adjoint sweep, and export OpenQASM 3 alongside existing CPU and Vulkan workflows.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "editor/starter/vendor/blyxtorch",
+  "sha256": "7687d7019a550e12a9932e098f43c3ea51be65bc21e7e5b6b5f5cbfc5df07d22",
+  "size": 99691
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "archive_verify",
+  "version": "0.2.0",
+  "module": "archive_verify",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-archive-verify",
+  "commit": "9773f563b9485ce414131782adc7d7280081ceef",
+  "title": "Archive Verify",
+  "description": "Compare uncompressed member counts and request integrity checks before accepting a document archive.",
+  "license": "MIT",
+  "sourceDir": "vendor/archive_verify",
+  "sha256": "ea088c24a9b9dee0af5d01420eb4561f6ba95eb346b81e51e78fe4b7c005945c",
+  "size": 53949
+}

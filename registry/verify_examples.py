@@ -39,6 +39,13 @@ def verify(base, nest, compiler):
                 if result.returncode:
                     raise ValueError(f'{slug} installation check failed ({result.returncode}): '
                                      f'{result.stdout[-500:]} {result.stderr[-500:]}')
+            batch = project / 'vendor' / slug / 'batch_example.blyx'
+            if package['kind'] == 'framework' and batch.is_file():
+                reference = batch.with_suffix('.expected.txt').read_text(encoding='utf-8')
+                result = subprocess.run([compiler, 'native-run', str(batch.relative_to(project))], cwd=project,
+                                        capture_output=True, text=True, encoding='utf-8', timeout=120)
+                if result.returncode or result.stdout != reference:
+                    raise ValueError(f'{slug} failed its installed batch example: {result.stderr[-500:]}')
         return slug
     with ThreadPoolExecutor(max_workers=3) as pool:
         for i,slug in enumerate(pool.map(example,packages),1):

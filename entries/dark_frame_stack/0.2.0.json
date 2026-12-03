@@ -1,0 +1,14 @@
+{
+  "slug": "dark_frame_stack",
+  "version": "0.2.0",
+  "module": "dark_frame_stack",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-dark-frame-stack",
+  "commit": "b6cb8d3a7453936dff7c63ea4f0ae0e15766a10c",
+  "title": "Dark Frame Stack",
+  "description": "Acquire a required stack of dark frames and repeat the acquisition when a light leak is detected.",
+  "license": "MIT",
+  "sourceDir": "vendor/dark_frame_stack",
+  "sha256": "355039aca55f4fd6c99b5693b3896c433847be3e5e016ba299c3fc29c420f47d",
+  "size": 48586
+}

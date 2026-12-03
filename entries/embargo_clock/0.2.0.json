@@ -1,0 +1,14 @@
+{
+  "slug": "embargo_clock",
+  "version": "0.2.0",
+  "module": "embargo_clock",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-embargo-clock",
+  "commit": "29950e34b47b6396b130b805e514354f82675166",
+  "title": "Embargo Clock",
+  "description": "Release an embargoed story only after its scheduled timestamp and support postponement.",
+  "license": "MIT",
+  "sourceDir": "vendor/embargo_clock",
+  "sha256": "0c9701c9cb63b4d195614c744d8baa749cc16f56cb942bf302a8dca00fb1f057",
+  "size": 43006
+}

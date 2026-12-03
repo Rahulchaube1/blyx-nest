@@ -1,0 +1,13 @@
+{
+  "slug": "hoopoe",
+  "version": "0.2.0",
+  "module": "hoopoe",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-hoopoe",
+  "commit": "973a0488335ef73c548a77a6aefe665c7c2c223c",
+  "title": "Hoopoe",
+  "description": "Plan a thumbnail and check the decoded pixel buffer against a byte budget.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "230d4e6435e839e6ddb849e871b0f183f8d1893635da0d76f3b9f9c2a2cec840",
+  "size": 91977
+}

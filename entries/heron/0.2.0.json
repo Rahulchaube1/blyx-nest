@@ -1,0 +1,13 @@
+{
+  "slug": "heron",
+  "version": "0.2.0",
+  "module": "heron",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-heron",
+  "commit": "ec3a43e6a1c7eb5425b32fe973f22463eaead348",
+  "title": "Heron",
+  "description": "Track one sensor feed’s accepted messages, duplicate sequence numbers, out-of-order arrivals and missed deadlines.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "ee89f99d0ba3aa48e66d9fbba401cda125a18aa5a1435d3761d193eedf2b377e",
+  "size": 87733
+}

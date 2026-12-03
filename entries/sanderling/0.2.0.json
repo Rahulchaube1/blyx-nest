@@ -1,0 +1,13 @@
+{
+  "slug": "sanderling",
+  "version": "0.2.0",
+  "module": "sanderling",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-sanderling",
+  "commit": "6fb57006b5e9c31e708196718fcc11720f424367",
+  "title": "Sanderling",
+  "description": "Choose a cache serving mode from stored age, local elapsed time and grace policy.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "452cafb4158bb1f93b09a8c1f69735e23a0a2c2ac4749bdedf95f1cea3286d26",
+  "size": 82902
+}

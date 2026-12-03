@@ -1,0 +1,13 @@
+{
+  "slug": "nuthatch",
+  "version": "0.2.0",
+  "module": "nuthatch",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-nuthatch",
+  "commit": "a44516eff2bb3871d9441423ae91e67f372bd276",
+  "title": "Nuthatch",
+  "description": "Wrap a message and preserve a valid scroll position after resizing a terminal.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "b7897e73ae58ac927dd0df97a920a26df179c677f53f4967facf328b24a34882",
+  "size": 87934
+}

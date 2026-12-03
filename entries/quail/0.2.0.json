@@ -1,0 +1,13 @@
+{
+  "slug": "quail",
+  "version": "0.2.0",
+  "module": "quail",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-quail",
+  "commit": "35b97e13b3c969bf996063721ca92224dcb16fa8",
+  "title": "Quail",
+  "description": "Simulate a short real-amplitude single-qubit circuit and compare shot counts.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "730785c364f0edc5ba9e277007c4e934a394537b5888302ae06b7a10c5f7fbed",
+  "size": 92867
+}

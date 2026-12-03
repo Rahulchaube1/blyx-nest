@@ -1,0 +1,13 @@
+{
+  "slug": "harrier",
+  "version": "0.2.0",
+  "module": "harrier",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-harrier",
+  "commit": "144d8fbed974a1a780b3a060ebf8e7ee83a782f3",
+  "title": "Harrier",
+  "description": "Apply time and assurance policy to a session after upstream identity verification.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "d3d7bdab20b2e731edb94ad61f73b1a56cba7888fc1e2e8d67e4191e7c451c2b",
+  "size": 83336
+}

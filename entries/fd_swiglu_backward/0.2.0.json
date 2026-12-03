@@ -1,0 +1,14 @@
+{
+  "slug": "fd_swiglu_backward",
+  "version": "0.2.0",
+  "module": "swiglu_backward",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9ecb219c20305a20fc18fcad77bf7eeaa83985d5",
+  "title": "Flightdeck swiglu-backward",
+  "description": "Run a SwiGLU gate and return gradients to both halves of a transformer feed-forward projection.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_swiglu_backward",
+  "sha256": "41ce3b8d10af036d53252336f31848864f6767dd19522284374f3c719bb37cfe",
+  "size": 44254
+}

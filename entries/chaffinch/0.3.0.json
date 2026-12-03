@@ -1,0 +1,13 @@
+{
+  "slug": "chaffinch",
+  "version": "0.3.0",
+  "module": "chaffinch",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-chaffinch",
+  "commit": "9abfd981efba0e17e1244961101145e2a21bc2e0",
+  "title": "Chaffinch",
+  "description": "Merge sorted sparse gradient sums from two workers, coalesce duplicate coordinates and normalize by the global example count.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "da9f53302ac66d76a6729f4190d9851a8f1ef297b24207b0100cde72754ab4eb",
+  "size": 96653
+}

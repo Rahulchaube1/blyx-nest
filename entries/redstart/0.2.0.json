@@ -1,0 +1,13 @@
+{
+  "slug": "redstart",
+  "version": "0.2.0",
+  "module": "redstart",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-redstart",
+  "commit": "a3e7c10b6f4b9bc1dc39d372bafa5e12da9e96e3",
+  "title": "Redstart",
+  "description": "Update a binary-event model and report uncertainty in its probability.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "ce26bb17997831c170ed39f7600b8caec2df361548743cd1a7b69767cfbee9a8",
+  "size": 98289
+}

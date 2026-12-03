@@ -1,0 +1,13 @@
+{
+  "slug": "osprey",
+  "version": "0.2.0",
+  "module": "osprey",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-osprey",
+  "commit": "4cc612822ec4fde53455ee8d79a6d146b3c7883d",
+  "title": "Osprey",
+  "description": "Score a detection against a reference after clipping both to the camera frame.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "3b1e986161593fd538c08a17ae2d291d3e90a85070aca67bd422ff8785a64e6e",
+  "size": 99256
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "device_pairing",
+  "version": "0.2.0",
+  "module": "device_pairing",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-device-pairing",
+  "commit": "177db31a359810ee655289734b4dada90c9e8168",
+  "title": "Device Pairing",
+  "description": "Match a nonsecret device discovery ID across discovery, user selection and connection callbacks.",
+  "license": "MIT",
+  "sourceDir": "vendor/device_pairing",
+  "sha256": "daa64ab9ff9d741890430ba5b22c8b0517294749acf7074784d27cede6349519",
+  "size": 50082
+}

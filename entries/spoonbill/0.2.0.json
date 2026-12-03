@@ -1,0 +1,13 @@
+{
+  "slug": "spoonbill",
+  "version": "0.2.0",
+  "module": "spoonbill",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-spoonbill",
+  "commit": "7adfa41f9268bb8d76c29e708b62ac4e6a22b7f5",
+  "title": "Spoonbill",
+  "description": "Preflight caption cue timings against an explicit overlap policy.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "784c408883854638b26780055bb5b9a4241a6c38ef904820fce0645f3e9b96b5",
+  "size": 95505
+}

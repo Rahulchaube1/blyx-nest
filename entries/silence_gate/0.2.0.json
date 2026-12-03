@@ -1,0 +1,14 @@
+{
+  "slug": "silence_gate",
+  "version": "0.2.0",
+  "module": "silence_gate",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-silence-gate",
+  "commit": "6cfce467e62645b6f196ed35d67a4bbe1b3910c7",
+  "title": "Silence Gate",
+  "description": "Use separate open and close amplitude thresholds to prevent chatter in an audio gate.",
+  "license": "MIT",
+  "sourceDir": "vendor/silence_gate",
+  "sha256": "10b2ff51eb6b014ef80b4f0c99c0b999db49a8a4d530c105f66e7e7fe18bada6",
+  "size": 45409
+}

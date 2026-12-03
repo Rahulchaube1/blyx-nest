@@ -1,0 +1,13 @@
+{
+  "slug": "shrike",
+  "version": "0.2.0",
+  "module": "shrike",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-shrike",
+  "commit": "ecbb12a0febef383676da480ba8d9fb0facc8a1a",
+  "title": "Shrike",
+  "description": "Combine lexical and semantic search results by rank, then walk the merged list in a deterministic order.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "b0b4166941ab78f74404246e185ca887ab1de58d0f0c7e295553d711840858f1",
+  "size": 103325
+}

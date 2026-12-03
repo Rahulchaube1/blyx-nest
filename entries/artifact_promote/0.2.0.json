@@ -1,0 +1,14 @@
+{
+  "slug": "artifact_promote",
+  "version": "0.2.0",
+  "module": "artifact_promote",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-artifact-promote",
+  "commit": "976ca94432936700fbee94c5143cb951d6573c1a",
+  "title": "Artifact Promote",
+  "description": "Promote exactly the artifact digest token that passed staging and block substituted build IDs.",
+  "license": "MIT",
+  "sourceDir": "vendor/artifact_promote",
+  "sha256": "4d770c8485a364b5b6bd26dcd45e951bbe32e72ecfeecfe04bab71ff6689d2e8",
+  "size": 39524
+}

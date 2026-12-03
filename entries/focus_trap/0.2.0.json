@@ -1,0 +1,14 @@
+{
+  "slug": "focus_trap",
+  "version": "0.2.0",
+  "module": "focus_trap",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-focus-trap",
+  "commit": "ea92772cd00e9daa7105c80edc00fc2a46df9d62",
+  "title": "Focus Trap",
+  "description": "Cycle keyboard focus around a modal boundary and release focus on dismissal.",
+  "license": "MIT",
+  "sourceDir": "vendor/focus_trap",
+  "sha256": "f2a71a4a9181306d66a4f80067f9a8f9a1a0d010038c4ae0c2e9ce153944fc56",
+  "size": 51592
+}

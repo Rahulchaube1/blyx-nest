@@ -1,0 +1,14 @@
+{
+  "slug": "microbatch_seal",
+  "version": "0.2.0",
+  "module": "microbatch_seal",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-microbatch-seal",
+  "commit": "100f243d5abb29b98d9fedcd8c54ba010bab9f3f",
+  "title": "Microbatch Seal",
+  "description": "Close a microbatch on its target row count or an early flush and release only after sink confirmation.",
+  "license": "MIT",
+  "sourceDir": "vendor/microbatch_seal",
+  "sha256": "6a458a5958c936730fcd6845d854d45347fe2bd26f10d906dbc63667d86648ca",
+  "size": 36130
+}

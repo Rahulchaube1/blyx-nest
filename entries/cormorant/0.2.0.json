@@ -1,0 +1,13 @@
+{
+  "slug": "cormorant",
+  "version": "0.2.0",
+  "module": "cormorant",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-cormorant",
+  "commit": "2c305af35b969a2aac8a5d8aaab8d75b6f5ce63b",
+  "title": "Cormorant",
+  "description": "Separate variation in packet delivery from a constant difference between clocks.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "f5a5cb7070d42c338bbc0f5a8b38a75797728fc9c2bb714fdfb8493d61727058",
+  "size": 103342
+}

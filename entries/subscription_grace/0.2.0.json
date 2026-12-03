@@ -1,0 +1,14 @@
+{
+  "slug": "subscription_grace",
+  "version": "0.2.0",
+  "module": "subscription_grace",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-subscription-grace",
+  "commit": "319d39d4a2d0bc40c81c327201b15590e1ba6897",
+  "title": "Subscription Grace",
+  "description": "Control renewal, grace-period expiration and reactivation by comparing absolute billing deadlines.",
+  "license": "MIT",
+  "sourceDir": "vendor/subscription_grace",
+  "sha256": "b5ac3de2e08883cf762849460b9bce734486300926d12cf79150b3735915e920",
+  "size": 51065
+}

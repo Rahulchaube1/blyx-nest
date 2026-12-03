@@ -1,0 +1,13 @@
+{
+  "slug": "turnstone",
+  "version": "0.2.0",
+  "module": "turnstone",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-turnstone",
+  "commit": "1c6242cd84c4ac5fe79ad87cdfd27fe3b380bc29",
+  "title": "Turnstone",
+  "description": "Resume a chunked file job from acknowledged checkpoints.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "56766b5a5aa548c78b59b5a1425e555916f4368906c412ae193b89f4000dd245",
+  "size": 91657
+}

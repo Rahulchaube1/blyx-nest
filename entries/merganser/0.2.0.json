@@ -1,0 +1,13 @@
+{
+  "slug": "merganser",
+  "version": "0.2.0",
+  "module": "merganser",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-merganser",
+  "commit": "47e49b48140c7b0f2b079362da9b165a03c24963",
+  "title": "Merganser",
+  "description": "Report drawdown depth and time below the running peak for a historical series.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "388d2d72bea30b63a0fea27c40b2264a4ab20516cbbeee35a46b98453b1599f9",
+  "size": 90765
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "instrument_zero",
+  "version": "0.2.0",
+  "module": "instrument_zero",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-instrument-zero",
+  "commit": "f1ba3e0c98efb5179117fb54eb8c24cbe5299a5c",
+  "title": "Instrument Zero",
+  "description": "Apply a zero-offset correction only after repeated reference measurements agree within one count.",
+  "license": "MIT",
+  "sourceDir": "vendor/instrument_zero",
+  "sha256": "751a18b042d4f49a70d6694a4aeaf6cab852acab2be51fe981bbb2c45e64c16c",
+  "size": 33676
+}

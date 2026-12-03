@@ -114,6 +114,17 @@ def package_page(data,records):
             'The program exits successfully when the installed framework passes its checks.</p>'
             + copy_command(command) + '</section>'
         )
+    batch_example = ''
+    if 'batchExample' in r:
+        sample = r['batchExample']
+        batch_example = (
+            '<section class="reading" id="batch"><h2>Run the batch example</h2>'
+            '<p>Run the installed source from your project directory and compare its output with the packaged reference.</p>'
+            + copy_command('blyxc native-run ' + sample['source'])
+            + '<details><summary>Batch example source and expected output</summary>'
+            + code(data['batchProgram']) + '<h3>Expected output</h3>' + code(data['batchOutput'])
+            + '</details></section>'
+        )
     rows=''
     for x in records:
         v=x['version']
@@ -125,7 +136,7 @@ def package_page(data,records):
 <dl><dt>Source owner</dt><dd>{esc(owner)}</dd><dt>License</dt><dd>{esc(r["license"])}</dd><dt>Module</dt><dd><code>{esc(r["module"])}.blyx</code></dd></dl></aside></div>
 <section class="reading"><h2>Use {title}</h2>{code("use vendor::"+slug+"::"+r['module']+";")}
 <h3>Run the example</h3>{code("nest demo "+slug+"@"+version+chr(10)+"blyxc native-run "+slug+"-demo/main.blyx")}
-<details><summary>Example source and expected output</summary>{code(data["program"])}<h3>Expected output</h3>{code(data['output'])}</details></section>{install_check}
+<details><summary>Example source and expected output</summary>{code(data["program"])}<h3>Expected output</h3>{code(data['output'])}</details></section>{batch_example}{install_check}
 <section><h2>Published versions</h2><div class="table"><table><thead><tr><th>Version</th><th>Package</th><th>Source commit</th><th>SHA-256</th></tr></thead><tbody>{rows}</tbody></table></div></section>'''
     write(loc,page(loc,r['title']+' · Blyx Nest',r['description'],content))
 
@@ -238,6 +249,12 @@ def build(artwork_dir=None):
             check_path = f'vendor/{slug}/verify_install.blyx'
             if rec['kind'] == 'framework' and check_path in contents:
                 rec['installCheck'] = check_path
+            if rec['kind'] == 'framework':
+                source = f'vendor/{slug}/batch_example.blyx'
+                expected = f'vendor/{slug}/batch_example.expected.txt'
+                require((source in contents) == (expected in contents), 'Incomplete batch example for '+slug)
+                if source in contents:
+                    rec['batchExample'] = {'source':source, 'expected':expected}
             asset='files/'+slug+'/'+v+'.zip'
             dest=OUT/asset
             dest.parent.mkdir(parents=True,exist_ok=True)
@@ -263,7 +280,11 @@ def build(artwork_dir=None):
         index.append(light)
         data={**light, 'versions':[{**r,'archive':'files/'+slug+'/'+r['version']+'.zip'} for r in rows]}
         write_json(OUT/'api/v1/packages'/(slug+'.json'),data)
-        package_page({**data,'program':files['main.blyx'].decode(),'output':files['expected.txt'].decode()},rows)
+        example = {'program':files['main.blyx'].decode(),'output':files['expected.txt'].decode()}
+        if 'batchExample' in latest:
+            sample = latest['batchExample']
+            example.update(batchProgram=files[sample['source']].decode(), batchOutput=files[sample['expected']].decode())
+        package_page({**data, **example}, rows)
     tools=[]
     for t in json.loads((ROOT/'registry/tools.json').read_bytes()):
         require(SLUG.fullmatch(t['slug']) and t['slug'] not in groups, 'Invalid tool ID')

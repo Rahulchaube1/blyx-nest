@@ -14,7 +14,7 @@ VERSION = re.compile(r'(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0
 RESERVED = {'con', 'prn', 'aux', 'nul', *(f'{prefix}{i}' for prefix in ('com','lpt') for i in range(1,10))}
 MAX_SIZE = 16 * 1024 * 1024
 MAX_CONTENT = 48 * 1024 * 1024
-SUFFIXES = {'.blyx', '.toml', '.txt', '.md', '.csv', '.json', '.png', '.bt'}
+SUFFIXES = {'.blyx', '.toml', '.txt', '.md', '.csv', '.tsv', '.json', '.png', '.bt'}
 TOOL_IDS = {'blyxc', 'blyxc_direct', 'nest', 'nest_js'}
 
 

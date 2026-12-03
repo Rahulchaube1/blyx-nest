@@ -1,0 +1,14 @@
+{
+  "slug": "comment_appeals",
+  "version": "0.2.0",
+  "module": "comment_appeals",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-comment-appeals",
+  "commit": "79de90d1fde09c8cf7dad20ac4c394a632b6b53e",
+  "title": "Comment Appeals",
+  "description": "Preserve a moderation case ID across hiding, appeal, review and restoration.",
+  "license": "MIT",
+  "sourceDir": "vendor/comment_appeals",
+  "sha256": "2e060b1fdeb006e625722c043e2484a3dcee7870a20dc57650c670324558037f",
+  "size": 87384
+}

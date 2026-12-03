@@ -1,0 +1,14 @@
+{
+  "slug": "video_keycut",
+  "version": "0.2.0",
+  "module": "video_keycut",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-video-keycut",
+  "commit": "7236bbd298db77accbcfe2c80e62554a9c4db422",
+  "title": "Video Keycut",
+  "description": "Snap a requested cut forward to the next eligible keyframe and preserve the resulting sample boundary.",
+  "license": "MIT",
+  "sourceDir": "vendor/video_keycut",
+  "sha256": "af410f2dafd2013e8e51ff69fa00a103254cfbf185f83bc193c489805c45b466",
+  "size": 44944
+}

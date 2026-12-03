@@ -1,0 +1,14 @@
+{
+  "slug": "fold_holdout",
+  "version": "0.2.0",
+  "module": "fold_holdout",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-fold-holdout",
+  "commit": "de8a050be8cdc3e0caf38abc635f3673b01e0715",
+  "title": "Fold Holdout",
+  "description": "Fence training and scoring by fold ID so a late training completion cannot score the wrong holdout.",
+  "license": "MIT",
+  "sourceDir": "vendor/fold_holdout",
+  "sha256": "f0ffd4638ff572da29df6321bf45e062620f79bc1797c57d8a99abc345b107fe",
+  "size": 50319
+}

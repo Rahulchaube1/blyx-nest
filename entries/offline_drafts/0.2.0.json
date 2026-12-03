@@ -1,0 +1,14 @@
+{
+  "slug": "offline_drafts",
+  "version": "0.2.0",
+  "module": "offline_drafts",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-offline-drafts",
+  "commit": "b32aba6647f5e34ee513d20d0bba2a55ddcd8d53",
+  "title": "Offline Drafts",
+  "description": "Accumulate offline edits and keep dirty status until the uploaded revision is acknowledged.",
+  "license": "MIT",
+  "sourceDir": "vendor/offline_drafts",
+  "sha256": "f70c0e535cee505701b2d717ded7bac45935851fa00a92e23160e9ef5195e518",
+  "size": 44202
+}

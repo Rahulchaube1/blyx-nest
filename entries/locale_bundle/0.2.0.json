@@ -1,0 +1,14 @@
+{
+  "slug": "locale_bundle",
+  "version": "0.2.0",
+  "module": "locale_bundle",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-locale-bundle",
+  "commit": "4e3336188feec1f6a7a2d60d7b6f4c604c595890",
+  "title": "Locale Bundle",
+  "description": "Collect a declared number of translated segments and hold publication while segments remain.",
+  "license": "MIT",
+  "sourceDir": "vendor/locale_bundle",
+  "sha256": "25a7aca4238757b976be7e217bad61117516ed391b7f9b09031a81ca0c60187d",
+  "size": 41564
+}

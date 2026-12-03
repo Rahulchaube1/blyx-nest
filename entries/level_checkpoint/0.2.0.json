@@ -1,0 +1,14 @@
+{
+  "slug": "level_checkpoint",
+  "version": "0.2.0",
+  "module": "level_checkpoint",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-level-checkpoint",
+  "commit": "693ecd6a31c1adcd77d6fe837ecd3da63a39b5eb",
+  "title": "Level Checkpoint",
+  "description": "Track forward game progress while allowing respawns only at a previously committed checkpoint.",
+  "license": "MIT",
+  "sourceDir": "vendor/level_checkpoint",
+  "sha256": "e027c5bfe859562d039c31f2e1e221278156ccb783e17ef7cd035baef28c22c1",
+  "size": 57004
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "restore_drill",
+  "version": "0.2.0",
+  "module": "restore_drill",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-restore-drill",
+  "commit": "eadcfdfb5cd29ed46bf518fe4655f59b8c80abb9",
+  "title": "Restore Drill",
+  "description": "Verify restored row counts and run a read probe before declaring a recovery drill successful.",
+  "license": "MIT",
+  "sourceDir": "vendor/restore_drill",
+  "sha256": "47f8fef563a4cb399da43ab624c2ea00ec52fc17ef63389fabc66ccf87e7e036",
+  "size": 51482
+}

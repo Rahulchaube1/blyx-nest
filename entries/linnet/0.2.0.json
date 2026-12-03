@@ -1,0 +1,13 @@
+{
+  "slug": "linnet",
+  "version": "0.2.0",
+  "module": "linnet",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-linnet",
+  "commit": "48e98bafe643428872fa04cefd54324b437eb5dc",
+  "title": "Linnet",
+  "description": "Summarize speech-activity intervals from a precomputed frame-level envelope.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "00c0c6072da427e10e4f8b62d72955f780aa6ce904b351815bafcd6cfe6b1178",
+  "size": 101495
+}

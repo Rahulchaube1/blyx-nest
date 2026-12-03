@@ -1,0 +1,14 @@
+{
+  "slug": "schema_shadow",
+  "version": "0.2.0",
+  "module": "schema_shadow",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-schema-shadow",
+  "commit": "f1ac419e11549f385df306aa3f3e157710283362",
+  "title": "Schema Shadow",
+  "description": "Protect a shadow-table cutover until the declared row backfill and an explicit consistency check finish.",
+  "license": "MIT",
+  "sourceDir": "vendor/schema_shadow",
+  "sha256": "3e4e690abd145c4b08eeb3523c222a8c9807c79e8058a8b8f83232e27f4a5873",
+  "size": 44002
+}

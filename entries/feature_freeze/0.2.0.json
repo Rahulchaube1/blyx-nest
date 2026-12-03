@@ -1,0 +1,14 @@
+{
+  "slug": "feature_freeze",
+  "version": "0.2.0",
+  "module": "feature_freeze",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-feature-freeze",
+  "commit": "15a2ad74182173e3216cc6ef8b93eb00995666a5",
+  "title": "Feature Freeze",
+  "description": "Bind a model fit to one feature schema and request re-encoding when a serving schema differs.",
+  "license": "MIT",
+  "sourceDir": "vendor/feature_freeze",
+  "sha256": "64370ab5e6915c361844e243a7f788d5b3ade3f169d60922a79c13d1db159db3",
+  "size": 75692
+}

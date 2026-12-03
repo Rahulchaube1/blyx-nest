@@ -1,0 +1,14 @@
+{
+  "slug": "grid_resample",
+  "version": "0.2.0",
+  "module": "grid_resample",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-grid-resample",
+  "commit": "0bd117bb1f5980820edd6e0ecbe00c8ceb58b4ee",
+  "title": "Grid Resample",
+  "description": "Track remaining destination rows during raster reprojection and require an explicit nodata audit before release.",
+  "license": "MIT",
+  "sourceDir": "vendor/grid_resample",
+  "sha256": "4810a387a258bca72f447245c0c7a135f54116e724c4232e0f3187dfa9f144e0",
+  "size": 71565
+}

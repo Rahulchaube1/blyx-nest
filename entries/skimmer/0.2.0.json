@@ -1,0 +1,13 @@
+{
+  "slug": "skimmer",
+  "version": "0.2.0",
+  "module": "skimmer",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-skimmer",
+  "commit": "6a53e5536a2f9f0f92895853a08d021a8021b098",
+  "title": "Skimmer",
+  "description": "Compare parity and marginal balance in two-bit shot data.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "99f592ee2787b1734800a668be991cd1fe0e098fabbc05df453e046e555c5a31",
+  "size": 84215
+}

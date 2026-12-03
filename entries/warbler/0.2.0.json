@@ -1,0 +1,13 @@
+{
+  "slug": "warbler",
+  "version": "0.2.0",
+  "module": "warbler",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-warbler",
+  "commit": "d892e8d9d061edaa8c3fd7b58e1a916d41116941",
+  "title": "Warbler",
+  "description": "Flag sustained clipping while reporting the energy of an audio frame.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "817d683afd5890b7db9f1d8f7136b836136a4c2bbf61aadb50c8cb5de8df3d16",
+  "size": 102258
+}

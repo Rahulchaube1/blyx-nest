@@ -22,6 +22,7 @@ with tempfile.TemporaryDirectory() as scratch:
     (upstream/'sample.blyx').write_text('pub fn one() -> i64 { 1 }\n')
     (upstream/'LICENSE').write_text('MIT\n')
     (upstream/'unrelated.js').write_text('// outside the published Blyx package\n')
+    (upstream/'batch_sample.tsv').write_bytes(b'x\ty\n1\t2\n')
     subprocess.run(['git','add','.'],cwd=upstream,check=True)
     subprocess.run(['git','-c','user.name=Registry test','-c','user.email=test@localhost','commit','-qm','Sample'],cwd=upstream,check=True)
     (root/'main.blyx').write_text('use vendor::sample::sample;\nfn main() { println!(one()); }\n')
@@ -36,7 +37,8 @@ with tempfile.TemporaryDirectory() as scratch:
     archive=root/'archives/sample/0.1.0.zip'
     original=archive.read_bytes()
     with ZipFile(archive) as z:
-        assert set(z.namelist())=={'main.blyx','expected.txt','vendor/sample/sample.blyx','vendor/sample/Blyx.toml','vendor/sample/LICENSE'}
+        assert set(z.namelist())=={'main.blyx','expected.txt','vendor/sample/sample.blyx','vendor/sample/Blyx.toml','vendor/sample/LICENSE','vendor/sample/batch_sample.tsv'}
+        assert z.read('vendor/sample/batch_sample.tsv') == b'x\ty\n1\t2\n'
     assert metadata['commit']==subprocess.check_output(['git','rev-parse','HEAD'],cwd=upstream,text=True).strip()
     retry=subprocess.run(argv,capture_output=True,text=True)
     assert retry.returncode and 'already exists' in retry.stderr and archive.read_bytes()==original

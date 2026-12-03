@@ -1,0 +1,13 @@
+{
+  "slug": "jacana",
+  "version": "0.2.0",
+  "module": "jacana",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-jacana",
+  "commit": "9a134e990d3dfbe798c5fd33c2fdf799ea74bcb9",
+  "title": "Jacana",
+  "description": "Compare a crude event rate with a directly standardized rate.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "a204544c91eb9caca3457f26cfaf823c0ed4937cce47db5f610349510114bbb5",
+  "size": 78138
+}

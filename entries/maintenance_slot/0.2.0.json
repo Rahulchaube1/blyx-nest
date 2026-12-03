@@ -1,0 +1,14 @@
+{
+  "slug": "maintenance_slot",
+  "version": "0.2.0",
+  "module": "maintenance_slot",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-maintenance-slot",
+  "commit": "50b32201adf19071a9fd6d0f5acb4b31b8195270",
+  "title": "Maintenance Slot",
+  "description": "Track the maintenance window deadline, prevent late starts and flag overrun on completion.",
+  "license": "MIT",
+  "sourceDir": "vendor/maintenance_slot",
+  "sha256": "cf9d6e0279ef97d9ddcb9ff8e2657a64e0e3c01186d9be63768a59cc6aa8b046",
+  "size": 39117
+}

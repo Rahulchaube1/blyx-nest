@@ -1,0 +1,14 @@
+{
+  "slug": "crs_handoff",
+  "version": "0.2.0",
+  "module": "crs_handoff",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-crs-handoff",
+  "commit": "99d27a7e9d7d1b4c7c77951c498c9252ab0be11a",
+  "title": "Crs Handoff",
+  "description": "Require the expected coordinate-system identifier before allowing a vector-layer merge.",
+  "license": "MIT",
+  "sourceDir": "vendor/crs_handoff",
+  "sha256": "af46bc64705b1387abbc97de874a85fbfd4bc207a78c087d7eb92d62568786fe",
+  "size": 61875
+}

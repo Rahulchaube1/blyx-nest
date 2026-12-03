@@ -1,0 +1,13 @@
+{
+  "slug": "bunting",
+  "version": "0.2.0",
+  "module": "bunting",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-bunting",
+  "commit": "496db880a95ce896fc1391efce378ce7e8fa89b3",
+  "title": "Bunting",
+  "description": "Publish a distribution as a standalone HTML table with interval labels, counts and meters. Reuse the same bin definitions in reports and tests.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "ff64f7cc5cf4ed7a026e8d557265b2ea9696143b0479bc0035b27d88b43faa56",
+  "size": 90430
+}

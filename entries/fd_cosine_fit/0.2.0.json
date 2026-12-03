@@ -1,0 +1,14 @@
+{
+  "slug": "fd_cosine_fit",
+  "version": "0.2.0",
+  "module": "cosine_fit",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9ecb219c20305a20fc18fcad77bf7eeaa83985d5",
+  "title": "Flightdeck cosine-fit",
+  "description": "Train an embedding direction against a target row. A squared-norm epsilon stabilizes empty signal.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_cosine_fit",
+  "sha256": "bd43686ffcf6d200eef48a607a00dce39c8a242b57ee7fa33c4e56ca2c70dc15",
+  "size": 53209
+}

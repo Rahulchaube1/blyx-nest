@@ -1,0 +1,14 @@
+{
+  "slug": "checkpoint_elect",
+  "version": "0.2.0",
+  "module": "checkpoint_elect",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-checkpoint-elect",
+  "commit": "16e61c99fed06ed3368e37b5dbfd8fdacbc0c15a",
+  "title": "Checkpoint Elect",
+  "description": "Keep the best model checkpoint under integer loss minimization and restore it on a stop request.",
+  "license": "MIT",
+  "sourceDir": "vendor/checkpoint_elect",
+  "sha256": "c3c6498a51bd86fa18820235700ae0a72cad82ed1f72d4be8cac3a293bff826b",
+  "size": 41306
+}

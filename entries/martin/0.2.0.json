@@ -1,0 +1,13 @@
+{
+  "slug": "martin",
+  "version": "0.2.0",
+  "module": "martin",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-martin",
+  "commit": "860451e83e323b4c0ee330bd0a9e58fd66da7d69",
+  "title": "Martin",
+  "description": "Decide whether another RPC attempt fits the remaining end-to-end deadline.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "c64731f0a75c43c7424cbd76b6b32bdc19c80017c598684464c5105f638360a5",
+  "size": 83994
+}

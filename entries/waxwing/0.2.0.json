@@ -1,0 +1,13 @@
+{
+  "slug": "waxwing",
+  "version": "0.2.0",
+  "module": "waxwing",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-waxwing",
+  "commit": "b1849cb0be408974fa8f28e12b1c00b64e28ee09",
+  "title": "Waxwing",
+  "description": "Check the depth and weighted resolver cost of an expanded GraphQL field plan.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "e9df31d1f128643b00ad2d99f11ecd067b875682e9f64921011818fb788dc46e",
+  "size": 92307
+}

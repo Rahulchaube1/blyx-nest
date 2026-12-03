@@ -1,0 +1,14 @@
+{
+  "slug": "fd_nesterov_step",
+  "version": "0.2.0",
+  "module": "nesterov_step",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9ecb219c20305a20fc18fcad77bf7eeaa83985d5",
+  "title": "Flightdeck nesterov-step",
+  "description": "Advance a momentum buffer and apply the look-ahead gradient used by Nesterov SGD. Momentum is 0.9.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_nesterov_step",
+  "sha256": "605c5631acdec013c74887ec3b7f717bf060e8b7e35fad1804c1ddbd402ca425",
+  "size": 42497
+}

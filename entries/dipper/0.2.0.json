@@ -1,0 +1,13 @@
+{
+  "slug": "dipper",
+  "version": "0.2.0",
+  "module": "dipper",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-dipper",
+  "commit": "7328a749a5f4f65cf8336f8a184281de994739c4",
+  "title": "Dipper",
+  "description": "Parse quoted CSV records, preserve embedded line breaks, and validate a row width before consuming a file.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "151cf6226d049080899ab7a39e5fe769d4b080e01ad2cd871906eb2aba0f998d",
+  "size": 82600
+}

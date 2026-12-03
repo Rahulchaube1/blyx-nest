@@ -1,0 +1,14 @@
+{
+  "slug": "fd_glu_backward",
+  "version": "0.2.0",
+  "module": "glu_backward",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "9ecb219c20305a20fc18fcad77bf7eeaa83985d5",
+  "title": "Flightdeck glu-backward",
+  "description": "Apply a sigmoid gate and return both activation and gate gradients for a gated linear unit.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_glu_backward",
+  "sha256": "605fe494d3f7581f4c334ae93454fbe92b8e9839865c75bddab14d8568e9d1e2",
+  "size": 43148
+}

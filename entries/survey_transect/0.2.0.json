@@ -1,0 +1,14 @@
+{
+  "slug": "survey_transect",
+  "version": "0.2.0",
+  "module": "survey_transect",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-survey-transect",
+  "commit": "85093a74dc639fb546bfda020320459789297184",
+  "title": "Survey Transect",
+  "description": "Visit field waypoints in order and distinguish revisits from the next required station.",
+  "license": "MIT",
+  "sourceDir": "vendor/survey_transect",
+  "sha256": "2901ac07bbf4775f63325a4969485b46301c781ce28e81b899f34f7fe519be58",
+  "size": 29230
+}

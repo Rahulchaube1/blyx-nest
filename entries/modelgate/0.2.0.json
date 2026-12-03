@@ -1,0 +1,14 @@
+{
+  "slug": "modelgate",
+  "version": "0.2.0",
+  "module": "gate",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-modelgate",
+  "commit": "e6decc8d23eab6453121bf7e29abf8594061a9d9",
+  "title": "ModelGate",
+  "description": "Compare two binary classifiers on the same observations and stop a release when mistake costs or Brier score regress.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/modelgate",
+  "sha256": "55120029626a4d5e020f2c49413b99034903e42a9c8abe63c3bb4a87d5f25c79",
+  "size": 34627
+}

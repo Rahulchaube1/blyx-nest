@@ -1,0 +1,13 @@
+{
+  "slug": "weaver",
+  "version": "0.2.0",
+  "module": "weaver",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-weaver",
+  "commit": "4014d8326366cc4b5fe3a3f258f7c05cc15b481a",
+  "title": "Weaver",
+  "description": "Lay out equal-width tiles on small or large viewports, distribute leftover pixels and map pointer coordinates back to an item.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "35f7aee9501e15a427050bcc6267ba70744f4a0e311b43c8c3101adb8bc45551",
+  "size": 90484
+}

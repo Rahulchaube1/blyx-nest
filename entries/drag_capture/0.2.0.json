@@ -1,0 +1,14 @@
+{
+  "slug": "drag_capture",
+  "version": "0.2.0",
+  "module": "drag_capture",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-drag-capture",
+  "commit": "f0829817f6d6bb3e6ccdf471711b21b332ebfdd8",
+  "title": "Drag Capture",
+  "description": "Keep pointer capture with its originating pointer during drag, cancel and drop.",
+  "license": "MIT",
+  "sourceDir": "vendor/drag_capture",
+  "sha256": "6d0a097b0b79f8e19c24190a549d8b0845a0b0a523ce46222a4ec2290fa93a2e",
+  "size": 46613
+}

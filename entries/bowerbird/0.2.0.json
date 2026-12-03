@@ -1,0 +1,13 @@
+{
+  "slug": "bowerbird",
+  "version": "0.2.0",
+  "module": "bowerbird",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-bowerbird",
+  "commit": "760934c5238777a4295888fbf47f75a60f574d22",
+  "title": "Bowerbird",
+  "description": "Decide whether a proposed numeric-core dependency upgrade fits a declared version range.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "4b17ca7966825d21500a0a21727679ee8b21f8dff99c98ee56dfe85042b2288c",
+  "size": 95915
+}

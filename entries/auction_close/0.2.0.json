@@ -1,0 +1,14 @@
+{
+  "slug": "auction_close",
+  "version": "0.2.0",
+  "module": "auction_close",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-auction-close",
+  "commit": "a8845424b2df50d9933f61c5f0d4cae358d8d52a",
+  "title": "Auction Close",
+  "description": "Drive a single-item ascending auction with a reserve, strictly increasing bids and a settlement handoff.",
+  "license": "MIT",
+  "sourceDir": "vendor/auction_close",
+  "sha256": "a93053622fd0b1d5faf539dfc5c2841f278fc0fc2402a5a2d24dd758c68d70f9",
+  "size": 44618
+}

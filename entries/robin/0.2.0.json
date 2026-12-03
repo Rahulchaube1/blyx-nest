@@ -1,0 +1,13 @@
+{
+  "slug": "robin",
+  "version": "0.2.0",
+  "module": "robin",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-robin",
+  "commit": "b169ee3098ffd1e930692e29a91c7118fe774f9a",
+  "title": "Robin",
+  "description": "Convert a validated civil date into an ordinal, weekday and comparable day number.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "ab9847a489c84f21db515da92888f0156702185a095ffc8ad6ec4d8dda101661",
+  "size": 91253
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "linearfit",
+  "version": "0.3.0",
+  "module": "linearfit",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-linearfit",
+  "commit": "db6f9307d8e1b3c461e3b89b72e24a02b5f49077",
+  "title": "LinearFit",
+  "description": "Train a bilinear regression with factored examples, resume SGD, predict new pairs and query individual coefficients without allocating a dense weight matrix.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "4c17f69309b8ed47546071215018e9607e8e6e0f3151e4167523a5cfbbcd20ed",
+  "size": 87203
+}

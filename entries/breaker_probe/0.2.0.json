@@ -1,0 +1,14 @@
+{
+  "slug": "breaker_probe",
+  "version": "0.2.0",
+  "module": "breaker_probe",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-breaker-probe",
+  "commit": "1512020e9f4d2c46e7482b63938442aca47f56b5",
+  "title": "Breaker Probe",
+  "description": "Open a circuit after a configured number of consecutive failures and admit a single recovery probe.",
+  "license": "MIT",
+  "sourceDir": "vendor/breaker_probe",
+  "sha256": "59d254fbbebfd699317466686566768c7c9ec64385a953ed69788eff4518415b",
+  "size": 28196
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "barnowl",
+  "version": "0.2.0",
+  "module": "barnowl",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-barnowl",
+  "commit": "284520989e1164966f68b12f517a7454d7f2cfb4",
+  "title": "Barnowl",
+  "description": "Inspect a supplied audit export for sequence gaps, replays and clock reversals.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "71f219844e4dd93360be6a098670a861acebe2b1cc3538dbfc3d058805fc9cd5",
+  "size": 99754
+}

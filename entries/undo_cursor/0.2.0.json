@@ -1,0 +1,14 @@
+{
+  "slug": "undo_cursor",
+  "version": "0.2.0",
+  "module": "undo_cursor",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-undo-cursor",
+  "commit": "03a5a8abca6e61de6125a362038f3d987d84c3aa",
+  "title": "Undo Cursor",
+  "description": "Bound undo traversal by the number of applied edits and clear history at a committed savepoint.",
+  "license": "MIT",
+  "sourceDir": "vendor/undo_cursor",
+  "sha256": "24c283b21b9faa81b596463d9ea77b7ecdc335e545e9706fb4242a5a783976f4",
+  "size": 79044
+}

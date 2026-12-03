@@ -1,0 +1,14 @@
+{
+  "slug": "edit_lease",
+  "version": "0.2.0",
+  "module": "edit_lease",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-edit-lease",
+  "commit": "1bda51c20c5560440eb0bc649df1dbff21108079",
+  "title": "Edit Lease",
+  "description": "Control an exclusive editing window with renewal, expiry and explicit release using logical timestamps.",
+  "license": "MIT",
+  "sourceDir": "vendor/edit_lease",
+  "sha256": "a1e4109c8d20ba75f5aa7709da3a5f2ec7cbc7daae94f099557cf324caecc018",
+  "size": 37402
+}

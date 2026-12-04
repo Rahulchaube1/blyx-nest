@@ -11,11 +11,11 @@
   {
     "slug": "blyxc_direct",
     "title": "Blyx Direct",
-    "version": "0.4.0",
-    "description": "Build native x86-64 programs on Linux and Windows with the self-hosted Blyx compiler. Match integers, booleans and strings and check each arm before generating an executable.",
+    "version": "0.5.0",
+    "description": "Compile Blyx directly to Windows x64 and Linux x64 executables. Run signed integer range loops and reuse stack space across lexical scopes.",
     "repository": "https://github.com/Rahulchaube1/blyx-direct",
-    "release": "https://github.com/Rahulchaube1/blyx-direct/releases/tag/v0.4.0",
-    "guide": "https://www.blyx-lang.space/download#direct"
+    "release": "https://github.com/Rahulchaube1/blyx-direct/releases/tag/v0.5.0",
+    "guide": "https://doc.blyx-lang.space/guide/native-builds"
   },
   {
     "slug": "flightdeck",

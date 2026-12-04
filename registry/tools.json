@@ -2,10 +2,10 @@
   {
     "slug": "blyxc",
     "title": "Blyx Compiler",
-    "version": "0.2.3",
-    "description": "Check and run Blyx programs or compile a native executable.",
+    "version": "0.4.0",
+    "description": "Run Blyx bytecode or build a native program. Select direct ELF output on Linux x86-64 or the rustc backend for numerical and multi-module projects.",
     "repository": "https://github.com/Rahulchaube1/blyxxxx",
-    "release": "https://github.com/Rahulchaube1/blyxxxx/releases/tag/v0.2.3",
+    "release": "https://github.com/Rahulchaube1/blyxxxx/releases/tag/v0.4.0",
     "guide": "https://www.blyx-lang.space/download"
   },
   {

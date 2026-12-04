@@ -20,12 +20,12 @@
   {
     "slug": "flightdeck",
     "title": "Flightdeck Exporter",
-    "version": "0.2.1",
-    "description": "Export any of 50 Blyx tensor workflows to StableHLO. Bundle several static shapes into one module with a named entry point for each distinct shape.",
-    "example": "flightdeck bundle adamw-step 2x3 1x4 2x3",
+    "version": "0.3.0",
+    "description": "Export 50 Blyx tensor workflows to StableHLO. Report the FP32 input and output bytes for a shape and bundle several static shapes into one module.",
+    "example": "flightdeck plan adamw-step 2 3",
     "license": "MIT OR Apache-2.0",
     "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
-    "release": "https://github.com/Rahulchaube1/blyx-flightdeck/releases/tag/v0.2.1",
+    "release": "https://github.com/Rahulchaube1/blyx-flightdeck/releases/tag/v0.3.0",
     "guide": "https://www.blyx-lang.space/frameworks/flightdeck"
   },
   {

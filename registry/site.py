@@ -9,6 +9,7 @@ import shutil
 from artwork import BLYX_SITE, read_catalog_artwork, store_icon, write_icon
 from inventory import release_inventory
 from package import ROOT, SLUG, check_metadata, decode_archive, require, write_json
+from source_repositories import canonical_repository
 
 PRIMARY = 'https://nest.blyx-lang.space'
 PROJECT = 'https://github.com/Rahulchaube1/blyx-nest'
@@ -103,7 +104,8 @@ def package_page(data,records):
     r=records[0]
     title=esc(r['title'])
     version=r['version']
-    owner=r['repository'].split('/')[-2]
+    repository=canonical_repository(r['repository'])
+    owner=repository.split('/')[-2]
     loc='packages/'+slug+'.html'
     install_check = ''
     if 'installCheck' in r:
@@ -138,10 +140,10 @@ def package_page(data,records):
     rows=''
     for x in records:
         v=x['version']
-        rows+=f'<tr><th scope="row">{v}</th><td>{anchor("files/"+slug+"/"+v+".zip","Download ZIP")} · {anchor("releases/"+slug+"/"+v+".html","Browse files")}</td><td>{anchor(x["repository"]+"/tree/"+x["commit"],x["commit"][:10])}</td><td><code class="digest">{x["sha256"]}</code></td></tr>'
+        rows+=f'<tr><th scope="row">{v}</th><td>{anchor("files/"+slug+"/"+v+".zip","Download ZIP")} · {anchor("releases/"+slug+"/"+v+".html","Browse files")}</td><td>{anchor(canonical_repository(x["repository"])+"/tree/"+x["commit"],x["commit"][:10])}</td><td><code class="digest">{x["sha256"]}</code></td></tr>'
     content=f'''<div class="crumb">{anchor("index.html","Registry")} / {esc(r['kind'].title())}</div>
 <div class="detail"><div class="detail-lead"><img class="mark" src="{data['icon']}" alt=""><div class="kicker">{esc(r['kind'])} · v{version}</div>
-<h1>{title}</h1><p class="lede">{esc(r['description'])}</p><p>{anchor(r['repository'],"Source repository")} · {anchor("api/v1/packages/"+slug+".json","Package JSON")}</p></div>
+<h1>{title}</h1><p class="lede">{esc(r['description'])}</p><p>{anchor(repository,"Source repository")} · {anchor("api/v1/packages/"+slug+".json","Package JSON")}</p></div>
 <aside><h2>Add to a project</h2>{copy_command("nest add "+slug+"@"+version)}<p>{anchor("install.html","Get the Nest CLI")}</p>
 <dl><dt>Source owner</dt><dd>{esc(owner)}</dd><dt>License</dt><dd>{esc(r["license"])}</dd><dt>Module</dt><dd><code>{esc(r["module"])}.blyx</code></dd></dl></aside></div>
 <section class="reading"><h2>Use {title}</h2>{code("use vendor::"+slug+"::"+r['module']+";")}
@@ -215,7 +217,7 @@ def docs_pages():
     write('install.html',page('install.html','Install Nest · Blyx Nest','Download the Nest CLI and install pinned Blyx source packages.',text))
     sdk_doc = """<h1>Nest JavaScript SDK</h1><p class="lede">Read a Blyx source file in a browser or Node.js 20+ without downloading its package archive. The SDK verifies the file's SHA-256 digest.</p>"""
     sdk_doc += anchor('nest-sdk.mjs','Download the standalone ES module','button') + code("import { NestClient } from './nest-sdk.mjs';\nconst client = new NestClient();\nconst release = await client.manifest('moments', '0.1.0');\nconst bytes = await client.readFile(release, 'main.blyx');\nconsole.log(new TextDecoder().decode(bytes));")
-    sdk_doc += '<p>For Node projects, <a href="https://github.com/Rahulchaube1/blyx-nest-js/releases/tag/v0.1.0">download the npm-compatible tarball</a> and install it with <code>npm install ./blyx-lang-nest-client-0.1.0.tgz</code>.</p><p>Use <code>await client.catalog()</code> to discover packages. Inspect <code>release.files</code> to list paths, byte lengths and checksums. HTTP, missing-file and checksum errors reject the promise.</p>'
+    sdk_doc += '<p>For Node projects, <a href="https://github.com/Blyx-lang-space/blyx-nest-js/releases/tag/v0.1.0">download the npm-compatible tarball</a> and install it with <code>npm install ./blyx-lang-nest-client-0.1.0.tgz</code>.</p><p>Use <code>await client.catalog()</code> to discover packages. Inspect <code>release.files</code> to list paths, byte lengths and checksums. HTTP, missing-file and checksum errors reject the promise.</p>'
     write('sdk.html',page('sdk.html','JavaScript SDK · Blyx Nest','Read verified Blyx release files from another application.',sdk_doc))
     text='''<div class="crumb"><a href="index.html">Registry</a> / Publish</div><article class="guide"><h1>Publish to Blyx Nest</h1>
 <p class="lede">Submit a versioned Blyx library or framework, or propose a tool built specifically for Blyx.</p>
@@ -295,7 +297,9 @@ def build(artwork_dir=None):
                 files=contents
         # Retain original source links for immutable releases moved to dedicated repositories.
         for newer, older in zip(rows, rows[1:]):
-            if newer['repository'].casefold() == older['repository'].casefold():
+            old_repository = older['repository'].casefold()
+            new_repository = newer['repository'].casefold()
+            if old_repository == new_repository or canonical_repository(old_repository).casefold() == new_repository:
                 continue
             move = [older['version'], older['commit'], older['repository'], newer['version'], newer['commit'], newer['repository']]
             require(move in moves.get(slug, []), 'A source repository change needs a reviewed migration')
@@ -307,12 +311,13 @@ def build(artwork_dir=None):
         for release in rows:
             if release['repository'].rsplit('/', 1)[-1].casefold() != repository_name:
                 break
-            if (slug, release['repository'].casefold()) in artwork:
+            if (slug, canonical_repository(release['repository']).casefold()) in artwork:
                 icon_record = release
                 break
         light.update(latest=latest['version'], icon=write_icon(icon_record, files, artwork, OUT))
         index.append(light)
-        data={**light, 'versions':[{**r,'archive':'files/'+slug+'/'+r['version']+'.zip'} for r in rows]}
+        data={**light, 'canonicalRepository':canonical_repository(latest['repository']),
+              'versions':[{**r,'archive':'files/'+slug+'/'+r['version']+'.zip'} for r in rows]}
         write_json(OUT/'api/v1/packages'/(slug+'.json'),data)
         example = {'program':files['main.blyx'].decode(),'output':files['expected.txt'].decode()}
         if 'batchExample' in latest:

@@ -24,8 +24,8 @@
     "description": "Export 50 Blyx tensor workflows to StableHLO. Report the FP32 input and output bytes for a shape and bundle several static shapes into one module.",
     "example": "flightdeck plan adamw-step 2 3",
     "license": "MIT OR Apache-2.0",
-    "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
-    "release": "https://github.com/Rahulchaube1/blyx-flightdeck/releases/tag/v0.3.0",
+    "repository": "https://github.com/Blyx-lang-space/blyx-flightdeck",
+    "release": "https://github.com/Blyx-lang-space/blyx-flightdeck/releases/tag/v0.3.0",
     "guide": "https://www.blyx-lang.space/frameworks/flightdeck"
   },
   {
@@ -42,8 +42,8 @@
     "title": "Nest JavaScript SDK",
     "version": "0.1.0",
     "description": "Inspect Blyx release manifests and fetch individual SHA-256-verified files in browsers or Node.js.",
-    "repository": "https://github.com/Rahulchaube1/blyx-nest-js",
-    "release": "https://github.com/Rahulchaube1/blyx-nest-js/releases/tag/v0.1.0",
+    "repository": "https://github.com/Blyx-lang-space/blyx-nest-js",
+    "release": "https://github.com/Blyx-lang-space/blyx-nest-js/releases/tag/v0.1.0",
     "guide": "sdk.html"
   }
 ]

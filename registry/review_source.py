@@ -9,12 +9,13 @@ import urllib.request
 import zipfile
 
 from package import ROOT, MAX_CONTENT, MAX_SIZE, allowed, check_metadata, decode_archive, require
+from source_repositories import canonical_repository
 
 changed = subprocess.check_output(['git','diff','--name-only','--diff-filter=A',sys.argv[1]+'...HEAD','--','entries'],cwd=ROOT,text=True).splitlines()
 for filename in changed:
     rec=json.loads((ROOT/filename).read_bytes())
     check_metadata(rec)
-    full=rec['repository'].split('github.com/')[1]
+    full=canonical_repository(rec['repository']).split('github.com/')[1]
     url=f'https://codeload.github.com/{full}/zip/{rec["commit"]}'
     with urllib.request.urlopen(url,timeout=40) as response:
         blob=response.read(MAX_SIZE+1)

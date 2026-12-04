@@ -9,9 +9,17 @@ from zipfile import ZipFile
 
 from artwork import BLYX_SITE, read_catalog_artwork, write_icon
 from package import ROOT
+from source_repositories import canonical_repository
 
 
 class ArtworkTest(TestCase):
+    def test_previous_and_current_owners_resolve_to_the_same_public_source(self):
+        current = 'https://github.com/Blyx-lang-space/blyxtorch'
+        self.assertEqual(canonical_repository('https://github.com/RAHULCHAUBE1/BlyxTorch'), current)
+        self.assertEqual(canonical_repository(current), current)
+        for original in ('https://github.com/other/blyxtorch', 'https://github.com/Rahulchaube1/blyxxxx'):
+            self.assertEqual(canonical_repository(original), original)
+
     def test_gallery_overrides_archived_artwork(self):
         official = (ROOT / 'web/blyx.png').read_bytes()
         archived = b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jvGkAAAAASUVORK5CYII=')

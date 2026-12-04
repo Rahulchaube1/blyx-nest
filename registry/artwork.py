@@ -6,6 +6,7 @@ from urllib.request import urlopen
 from zipfile import ZipFile
 
 from package import SLUG, require
+from source_repositories import canonical_repository
 
 
 BLYX_SITE = 'https://www.blyx-lang.space'
@@ -30,7 +31,7 @@ def read_catalog_artwork(directory=None):
             digest = sha256(image).hexdigest()[:12]
             require(image.startswith(PNG) and package['logo'] == f'{BLYX_SITE}/packages/{slug}.png?v={digest}',
                     f'The Blyx gallery and logo bundle disagree for {slug}')
-            key = (slug, package['repository'].casefold())
+            key = (slug, canonical_repository(package['repository']).casefold())
             require(key not in artwork, f'Duplicate artwork for {slug}')
             artwork[key] = image
     return artwork
@@ -38,7 +39,7 @@ def read_catalog_artwork(directory=None):
 
 def write_icon(record, files, artwork, output):
     slug = record['slug']
-    image = artwork.get((slug, record['repository'].casefold()))
+    image = artwork.get((slug, canonical_repository(record['repository']).casefold()))
     if image is None:
         prefix = f'vendor/{slug}/'
         for path, data in files.items():

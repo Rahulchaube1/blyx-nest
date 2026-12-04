@@ -1,0 +1,14 @@
+{
+  "slug": "fd_listwise_fit",
+  "version": "0.3.0",
+  "module": "listwise_fit",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck listwise-fit",
+  "description": "Train a row of logits against a normalized nonnegative target distribution. Return row cross entropy and its logit gradient.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_listwise_fit",
+  "sha256": "349c07a263b9d08aef7862d3c687e4244b6ce055286d6bb52dd09812cc4c4c06",
+  "size": 39643
+}

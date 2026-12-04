@@ -1,0 +1,14 @@
+{
+  "slug": "fd_poisson_fit",
+  "version": "0.3.0",
+  "module": "poisson_fit",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck poisson-fit",
+  "description": "Fit nonnegative counts using a log-rate prediction. Returns Poisson NLL without the target-only factorial term and the log-rate gradient.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_poisson_fit",
+  "sha256": "53957321ad278dcdeb40563cfa5427411e06414db649b394f7e2a9e6aa9da033",
+  "size": 56993
+}

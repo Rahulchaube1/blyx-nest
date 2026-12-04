@@ -1,0 +1,13 @@
+{
+  "slug": "tanager",
+  "version": "0.3.0",
+  "module": "tanager",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-tanager",
+  "commit": "53e317f37c8a0af17943026df3d25978d73b93a1",
+  "title": "Tanager",
+  "description": "Audit a directed edge list before interpreting a vertex's degree.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "e9c8069af1f75d173833942ca690581f3879821c01241f29a48536c45953cb81",
+  "size": 90478
+}

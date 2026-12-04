@@ -1,0 +1,13 @@
+{
+  "slug": "curlew",
+  "version": "0.3.0",
+  "module": "curlew",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-curlew",
+  "commit": "a7f3075e7feb976b8ad17bcfc8e25c675aeeed8d",
+  "title": "Curlew",
+  "description": "Plan grid tiles covering every observation in a projected point survey.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "b6716de95734864d5f14f2cc952de53123f083edc6a33fc02c687dfc7ec1355a",
+  "size": 99762
+}

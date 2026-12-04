@@ -1,0 +1,13 @@
+{
+  "slug": "kestrel",
+  "version": "0.3.0",
+  "module": "kestrel",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-kestrel",
+  "commit": "56a81a37f1984f416a3d85a3067d4672d2fb3271",
+  "title": "Kestrel",
+  "description": "Run a bounded number of simulation ticks per rendered frame, carry fractional frame time and interpolate a moving object between updates.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "8afc62d0176bf28eb49964bc501754bfb26945d39f922097d10925703d4f7f78",
+  "size": 93442
+}

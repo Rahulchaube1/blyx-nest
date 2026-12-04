@@ -1,0 +1,14 @@
+{
+  "slug": "fd_preference_dpo",
+  "version": "0.3.0",
+  "module": "preference_dpo",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck preference-dpo",
+  "description": "Score a preferred/rejected response pair against a reference policy. Return the DPO loss and gradient to the policy log-ratio.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_preference_dpo",
+  "sha256": "f0c0d8b83d6fd9ff402de715d741c47bd501b7462f9a1b8263988528c8974409",
+  "size": 38286
+}

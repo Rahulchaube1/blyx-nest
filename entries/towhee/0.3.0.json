@@ -1,0 +1,13 @@
+{
+  "slug": "towhee",
+  "version": "0.3.0",
+  "module": "towhee",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-towhee",
+  "commit": "b160eb431ad080db6a41075e16fbc02f93f3af86",
+  "title": "Towhee",
+  "description": "Combine indentation and line-width diagnostics for a measured source file.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "8df530b686de27184317355b433ae663a67be9c44c62f1eacdc5102f268b4144",
+  "size": 106642
+}

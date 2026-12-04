@@ -1,0 +1,14 @@
+{
+  "slug": "meter_rollover",
+  "version": "0.3.0",
+  "module": "meter_rollover",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-meter-rollover",
+  "commit": "c17105ae0804b704025201c3711b3061c9e50343",
+  "title": "Meter Rollover",
+  "description": "Detect dial rollover and report monotonically increasing meter readings or rollover corrections.",
+  "license": "MIT",
+  "sourceDir": "vendor/meter_rollover",
+  "sha256": "9eb5b3d396c9e3bb8427f904c5ba37a398fa3629d2ae2064b5cbfd245c7094b0",
+  "size": 61561
+}

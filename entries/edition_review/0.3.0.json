@@ -1,0 +1,14 @@
+{
+  "slug": "edition_review",
+  "version": "0.3.0",
+  "module": "edition_review",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-edition-review",
+  "commit": "8e122d10f53f2cfe9a7ec3875803c72932d5633e",
+  "title": "Edition Review",
+  "description": "Keep editorial approval tied to the submitted revision even when an author edits during review.",
+  "license": "MIT",
+  "sourceDir": "vendor/edition_review",
+  "sha256": "642075d5817669eb7ad912ab9f2ce21daf36ca9b997d3518ae65cbc01cbfa315",
+  "size": 39107
+}

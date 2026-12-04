@@ -1,0 +1,14 @@
+{
+  "slug": "fd_lookahead_sync",
+  "version": "0.3.0",
+  "module": "lookahead_sync",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck lookahead-sync",
+  "description": "Synchronize fast and slow weights at a caller-selected Lookahead boundary and measure the correction.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_lookahead_sync",
+  "sha256": "4b6437456b19c57ebcf39a218e2c808a954cd67b1c1aaf443a4d4b2c7aa68333",
+  "size": 48558
+}

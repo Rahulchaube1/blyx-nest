@@ -1,0 +1,14 @@
+{
+  "slug": "fd_log_cosh",
+  "version": "0.3.0",
+  "module": "log_cosh",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck log-cosh",
+  "description": "Measure robust regression error in log space and compute its bounded tanh derivative.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_log_cosh",
+  "sha256": "1984a48d76ec48b730bc78b9cbe2e9035afa121cb48c5898cc674d8619dc0769",
+  "size": 45767
+}

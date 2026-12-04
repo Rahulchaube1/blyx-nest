@@ -1,0 +1,14 @@
+{
+  "slug": "mirror_repair",
+  "version": "0.3.0",
+  "module": "mirror_repair",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-mirror-repair",
+  "commit": "b14e4c81fed2146e4e21b17ea833e4e0ea924aec",
+  "title": "Mirror Repair",
+  "description": "Schedule missing mirror blocks and disclose availability only after a consistency probe.",
+  "license": "MIT",
+  "sourceDir": "vendor/mirror_repair",
+  "sha256": "a42b86171ac449b987e99f74971afec6fce1c5a10b0691a34d5545b9849a5746",
+  "size": 53987
+}

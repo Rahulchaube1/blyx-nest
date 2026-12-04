@@ -1,0 +1,14 @@
+{
+  "slug": "coupon_pool",
+  "version": "0.3.0",
+  "module": "coupon_pool",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-coupon-pool",
+  "commit": "8d59fa0c781b6147ada1e994fe640e419bd43f32",
+  "title": "Coupon Pool",
+  "description": "Manage a finite campaign redemption pool with replenishment and explicit suspension.",
+  "license": "MIT",
+  "sourceDir": "vendor/coupon_pool",
+  "sha256": "d74c686e46f2bc1e909eea1498b4d58d47ca41a4441e08d360aafd4d853932eb",
+  "size": 52114
+}

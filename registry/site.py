@@ -125,6 +125,16 @@ def package_page(data,records):
             + code(data['batchProgram']) + '<h3>Expected output</h3>' + code(data['batchOutput'])
             + '</details></section>'
         )
+    window_example = ''
+    if 'windowExample' in r:
+        sample = r['windowExample']
+        window_example = (
+            '<section class="reading" id="window"><h2>' + esc(sample['title']) + '</h2>'
+            + copy_command('blyxc native-run ' + sample['source'])
+            + '<details><summary>Example source and expected output</summary>'
+            + code(data['windowProgram']) + '<h3>Expected output</h3>' + code(data['windowOutput'])
+            + '</details></section>'
+        )
     rows=''
     for x in records:
         v=x['version']
@@ -136,7 +146,7 @@ def package_page(data,records):
 <dl><dt>Source owner</dt><dd>{esc(owner)}</dd><dt>License</dt><dd>{esc(r["license"])}</dd><dt>Module</dt><dd><code>{esc(r["module"])}.blyx</code></dd></dl></aside></div>
 <section class="reading"><h2>Use {title}</h2>{code("use vendor::"+slug+"::"+r['module']+";")}
 <h3>Run the example</h3>{code("nest demo "+slug+"@"+version+chr(10)+"blyxc native-run "+slug+"-demo/main.blyx")}
-<details><summary>Example source and expected output</summary>{code(data["program"])}<h3>Expected output</h3>{code(data['output'])}</details></section>{batch_example}{install_check}
+<details><summary>Example source and expected output</summary>{code(data["program"])}<h3>Expected output</h3>{code(data['output'])}</details></section>{window_example}{batch_example}{install_check}
 <section><h2>Published versions</h2><div class="table"><table><thead><tr><th>Version</th><th>Package</th><th>Source commit</th><th>SHA-256</th></tr></thead><tbody>{rows}</tbody></table></div></section>'''
     write(loc,page(loc,r['title']+' · Blyx Nest',r['description'],content))
 
@@ -255,6 +265,20 @@ def build(artwork_dir=None):
                 require((source in contents) == (expected in contents), 'Incomplete batch example for '+slug)
                 if source in contents:
                     rec['batchExample'] = {'source':source, 'expected':expected}
+                source = f'vendor/{slug}/window_example.blyx'
+                expected = f'vendor/{slug}/window_example.expected.txt'
+                require((source in contents) == (expected in contents), 'Incomplete window example for '+slug)
+                if source in contents:
+                    api = contents.get(f'vendor/{slug}/window.blyx', b'').decode()
+                    if f'pub fn {slug}_budget_bundle(' in api:
+                        title = 'Check a graph I/O budget'
+                    elif f'pub fn {slug}_replay_window(' in api:
+                        title = 'Retry an overlapping event window'
+                    elif f'pub fn {slug}_bind_columns(' in api:
+                        title = 'Read reordered TSV columns'
+                    else:
+                        title = 'Run the additional framework example'
+                    rec['windowExample'] = {'source':source, 'expected':expected, 'title':title}
             asset='files/'+slug+'/'+v+'.zip'
             dest=OUT/asset
             dest.parent.mkdir(parents=True,exist_ok=True)
@@ -276,7 +300,17 @@ def build(artwork_dir=None):
             move = [older['version'], older['commit'], older['repository'], newer['version'], newer['commit'], newer['repository']]
             require(move in moves.get(slug, []), 'A source repository change needs a reviewed migration')
         light={k:latest[k] for k in ('slug','title','kind','description','module')}
-        light.update(latest=latest['version'], icon=write_icon(latest, files, artwork, OUT))
+        # The website and registry can deploy an approved GitHub transfer at different times.
+        # Keep the logo through owner changes of the same repository in this package's history.
+        icon_record = latest
+        repository_name = latest['repository'].rsplit('/', 1)[-1].casefold()
+        for release in rows:
+            if release['repository'].rsplit('/', 1)[-1].casefold() != repository_name:
+                break
+            if (slug, release['repository'].casefold()) in artwork:
+                icon_record = release
+                break
+        light.update(latest=latest['version'], icon=write_icon(icon_record, files, artwork, OUT))
         index.append(light)
         data={**light, 'versions':[{**r,'archive':'files/'+slug+'/'+r['version']+'.zip'} for r in rows]}
         write_json(OUT/'api/v1/packages'/(slug+'.json'),data)
@@ -284,6 +318,9 @@ def build(artwork_dir=None):
         if 'batchExample' in latest:
             sample = latest['batchExample']
             example.update(batchProgram=files[sample['source']].decode(), batchOutput=files[sample['expected']].decode())
+        if 'windowExample' in latest:
+            sample = latest['windowExample']
+            example.update(windowProgram=files[sample['source']].decode(), windowOutput=files[sample['expected']].decode())
         package_page({**data, **example}, rows)
     tools=[]
     for t in json.loads((ROOT/'registry/tools.json').read_bytes()):

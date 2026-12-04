@@ -1,0 +1,13 @@
+{
+  "slug": "conformal",
+  "version": "0.3.0",
+  "module": "conformal",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-conformal",
+  "commit": "4b7c196cc7265dc55f30e896e1ac65afaa740342",
+  "title": "Conformal",
+  "description": "Calibrate a regression interval from held-out errors and measure coverage on a separate test set.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "79c24c60cb3a9a2740fd05dd89dd6ed91d2cdfe2adf906b3228910446fa6e5e1",
+  "size": 119588
+}

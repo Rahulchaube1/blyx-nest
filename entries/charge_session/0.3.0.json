@@ -1,0 +1,14 @@
+{
+  "slug": "charge_session",
+  "version": "0.3.0",
+  "module": "charge_session",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-charge-session",
+  "commit": "3288791518826f63f9ded4eeb413d2d72a28836f",
+  "title": "Charge Session",
+  "description": "Schedule a battery charging session to a target percentage with pause, resume and completion.",
+  "license": "MIT",
+  "sourceDir": "vendor/charge_session",
+  "sha256": "d1c7bdd28c4553ca4a0c47107d0a2dd5a2f3d65509899f272ff6ee9f3a8e491b",
+  "size": 54672
+}

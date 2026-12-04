@@ -1,0 +1,14 @@
+{
+  "slug": "rental_turnaround",
+  "version": "0.3.0",
+  "module": "rental_turnaround",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-rental-turnaround",
+  "commit": "a23abffba5f147cce8ef76ab0db87a2f86ac2212",
+  "title": "Rental Turnaround",
+  "description": "Bind returned equipment to its rental ID and require cleaning or repair before reissue.",
+  "license": "MIT",
+  "sourceDir": "vendor/rental_turnaround",
+  "sha256": "03fdf6ca176ba70d2314e656d3a465728d726578152ee4d35fe0fa99f44ef4b3",
+  "size": 62773
+}

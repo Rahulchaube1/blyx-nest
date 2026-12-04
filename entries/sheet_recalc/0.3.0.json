@@ -1,0 +1,14 @@
+{
+  "slug": "sheet_recalc",
+  "version": "0.3.0",
+  "module": "sheet_recalc",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-sheet-recalc",
+  "commit": "939dff868de2a892f8f4bf8c58ba76d165964286",
+  "title": "Sheet Recalc",
+  "description": "Fence cached spreadsheet results to the revision that triggered recalculation.",
+  "license": "MIT",
+  "sourceDir": "vendor/sheet_recalc",
+  "sha256": "c03cd28720d1cf40a4b613ad070559e21ea69c3ad1af1fad1909dfc44d17cefd",
+  "size": 60413
+}

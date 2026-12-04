@@ -1,0 +1,14 @@
+{
+  "slug": "fd_logistic_loss",
+  "version": "0.3.0",
+  "module": "logistic_loss",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck logistic-loss",
+  "description": "Compute stable binary cross entropy from logits and its derivative. Supply binary or soft targets in [0,1].",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_logistic_loss",
+  "sha256": "568a5a995a8061b3615528cae5775a73d6de02a18acc18a92bafb535321eb5f8",
+  "size": 38263
+}

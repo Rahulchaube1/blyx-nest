@@ -1,0 +1,14 @@
+{
+  "slug": "survey_closure",
+  "version": "0.3.0",
+  "module": "survey_closure",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-survey-closure",
+  "commit": "fffafab3cf288e15f84272047735b1c26cb2c549",
+  "title": "Survey Closure",
+  "description": "Hold a survey traverse for remeasurement if its reported closure error exceeds the selected tolerance.",
+  "license": "MIT",
+  "sourceDir": "vendor/survey_closure",
+  "sha256": "e1d93a77dd7b0fc632699e7b68b0d15672ad4275921d086fc633a93e96aa634b",
+  "size": 44048
+}

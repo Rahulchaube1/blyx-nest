@@ -1,0 +1,13 @@
+{
+  "slug": "backtest",
+  "version": "0.3.0",
+  "module": "backtest",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-backtest",
+  "commit": "e1e17e08467b6dd2fbf3c1601053e1a4f933325b",
+  "title": "Backtest",
+  "description": "Evaluate forecasts in time order with a gap for delayed observations and disjoint test windows.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "6164b652f02b5bb51824752d0c161620fc8af895bc64216004620497c2dd48a4",
+  "size": 88345
+}

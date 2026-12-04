@@ -1,0 +1,14 @@
+{
+  "slug": "snapshot_fence",
+  "version": "0.3.0",
+  "module": "snapshot_fence",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-snapshot-fence",
+  "commit": "c01f807a0484a1f4a7bb15258cddbaf1a0067c8b",
+  "title": "Snapshot Fence",
+  "description": "Buffer changes during snapshot export and release the change feed only at a matching snapshot fence.",
+  "license": "MIT",
+  "sourceDir": "vendor/snapshot_fence",
+  "sha256": "cdd377960abc2634e6f039d485bd1f20a5f28bb64151ea2246f8465b1ed1d25a",
+  "size": 53435
+}

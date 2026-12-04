@@ -1,0 +1,14 @@
+{
+  "slug": "canary_traffic",
+  "version": "0.3.0",
+  "module": "canary_traffic",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-canary-traffic",
+  "commit": "85e66dec5e28c089f29de5801a1a5438f13c55fd",
+  "title": "Canary Traffic",
+  "description": "Gate ordered traffic increases on the health of the current rollout percentage.",
+  "license": "MIT",
+  "sourceDir": "vendor/canary_traffic",
+  "sha256": "44146767975634d4dc0ec5a8e2406a1a93655d49b98b3485c1b8aed4a052246d",
+  "size": 46846
+}

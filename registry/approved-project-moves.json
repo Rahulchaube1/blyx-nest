@@ -7,6 +7,14 @@
       "0.1.1",
       "d960dc7da817abe3a16c05a24215a853878c10d1",
       "https://github.com/Rahulchaube1/blyx-edition-review"
+    ],
+    [
+      "0.2.0",
+      "9174a1d8164a1282559e951ff3256ecdea74f80e",
+      "https://github.com/Rahulchaube1/blyx-edition-review",
+      "0.3.0",
+      "8e122d10f53f2cfe9a7ec3875803c72932d5633e",
+      "https://github.com/Blyx-lang-space/blyx-edition-review"
     ]
   ],
   "embargo_clock": [
@@ -17,6 +25,14 @@
       "0.1.1",
       "797c3e47e03dedd3bcb860ebb9c222702d2423c5",
       "https://github.com/Rahulchaube1/blyx-embargo-clock"
+    ],
+    [
+      "0.2.0",
+      "29950e34b47b6396b130b805e514354f82675166",
+      "https://github.com/Rahulchaube1/blyx-embargo-clock",
+      "0.3.0",
+      "f1810d6721d030ca766766af1f1ec1e47038bad1",
+      "https://github.com/Blyx-lang-space/blyx-embargo-clock"
     ]
   ],
   "locale_bundle": [
@@ -27,6 +43,14 @@
       "0.1.1",
       "1e2abb4891e669ecd024f3ec2cb2723f0cb04631",
       "https://github.com/Rahulchaube1/blyx-locale-bundle"
+    ],
+    [
+      "0.2.0",
+      "4e3336188feec1f6a7a2d60d7b6f4c604c595890",
+      "https://github.com/Rahulchaube1/blyx-locale-bundle",
+      "0.3.0",
+      "1b8c258099e6a2a339fa77bb93b3b832587c68ae",
+      "https://github.com/Blyx-lang-space/blyx-locale-bundle"
     ]
   ],
   "alias_cutover": [
@@ -37,6 +61,14 @@
       "0.1.1",
       "154b24cc56bc6697224f28ebee66bab6066d850c",
       "https://github.com/Rahulchaube1/blyx-alias-cutover"
+    ],
+    [
+      "0.2.0",
+      "9adc36fa61ca6da4826a9a9c0c12e9937d4a83cc",
+      "https://github.com/Rahulchaube1/blyx-alias-cutover",
+      "0.3.0",
+      "745f28f90d4466c79d2bb6073ef77def556b9212",
+      "https://github.com/Blyx-lang-space/blyx-alias-cutover"
     ]
   ],
   "comment_appeals": [
@@ -47,6 +79,14 @@
       "0.1.1",
       "266e63cc86571f444205937227105d2da1d09776",
       "https://github.com/Rahulchaube1/blyx-comment-appeals"
+    ],
+    [
+      "0.2.0",
+      "79de90d1fde09c8cf7dad20ac4c394a632b6b53e",
+      "https://github.com/Rahulchaube1/blyx-comment-appeals",
+      "0.3.0",
+      "11abf8fc7a7577a7ab18e310446b560852d989db",
+      "https://github.com/Blyx-lang-space/blyx-comment-appeals"
     ]
   ],
   "edit_lease": [
@@ -57,6 +97,14 @@
       "0.1.1",
       "a267ed23c2635160ea06feb197d0dc18a67dea25",
       "https://github.com/Rahulchaube1/blyx-edit-lease"
+    ],
+    [
+      "0.2.0",
+      "1bda51c20c5560440eb0bc649df1dbff21108079",
+      "https://github.com/Rahulchaube1/blyx-edit-lease",
+      "0.3.0",
+      "435147c1725418ea8e8bf5ed50b5c9a6b65007ac",
+      "https://github.com/Blyx-lang-space/blyx-edit-lease"
     ]
   ],
   "newsletter_proof": [
@@ -67,6 +115,14 @@
       "0.1.1",
       "fdd088d6c337755b86e04d044db1b8142e83ad70",
       "https://github.com/Rahulchaube1/blyx-newsletter-proof"
+    ],
+    [
+      "0.2.0",
+      "550e87acc643e9a0d46150da4071870312cb99bc",
+      "https://github.com/Rahulchaube1/blyx-newsletter-proof",
+      "0.3.0",
+      "c53138d615aae10d2202f3b86e31b1b136b98fb9",
+      "https://github.com/Blyx-lang-space/blyx-newsletter-proof"
     ]
   ],
   "media_rights": [
@@ -77,6 +133,14 @@
       "0.1.1",
       "4e9b0652bb64a085a7dde4c5baa07d7ffbfd3f5c",
       "https://github.com/Rahulchaube1/blyx-media-rights"
+    ],
+    [
+      "0.2.0",
+      "bd1494071f4c587021a8f58b240f70fc6bd54f01",
+      "https://github.com/Rahulchaube1/blyx-media-rights",
+      "0.3.0",
+      "1168f410cd173787d96c818c1fd4113cd219d363",
+      "https://github.com/Blyx-lang-space/blyx-media-rights"
     ]
   ],
   "chapter_lock": [
@@ -87,6 +151,14 @@
       "0.1.1",
       "ff87769639d241b6fd7d6bcca9f543515cec442c",
       "https://github.com/Rahulchaube1/blyx-chapter-lock"
+    ],
+    [
+      "0.2.0",
+      "56e5a582068b1f5cbed82377e2d470642a7e0b63",
+      "https://github.com/Rahulchaube1/blyx-chapter-lock",
+      "0.3.0",
+      "fa4ea336a945ab9e0297f7aa2b4dc97420c3b831",
+      "https://github.com/Blyx-lang-space/blyx-chapter-lock"
     ]
   ],
   "caption_review": [
@@ -97,6 +169,14 @@
       "0.1.1",
       "2f6a7795f06e9bb3b44b9d9d98c7edf6b5e67823",
       "https://github.com/Rahulchaube1/blyx-caption-review"
+    ],
+    [
+      "0.2.0",
+      "8e49336cf46bec3742800a91decac58aaca52d5b",
+      "https://github.com/Rahulchaube1/blyx-caption-review",
+      "0.3.0",
+      "7f21e19e340471eb478fdd6b8b0a755c60f75771",
+      "https://github.com/Blyx-lang-space/blyx-caption-review"
     ]
   ],
   "cart_reserve": [
@@ -107,6 +187,14 @@
       "0.1.1",
       "563c0f99a98e252b24090161793f26929cf1ecd6",
       "https://github.com/Rahulchaube1/blyx-cart-reserve"
+    ],
+    [
+      "0.2.0",
+      "205373904380d777d2cd6481d74be8aed8cfe058",
+      "https://github.com/Rahulchaube1/blyx-cart-reserve",
+      "0.3.0",
+      "ff63fb52c5b83e56c05f6e797b148061768ab7be",
+      "https://github.com/Blyx-lang-space/blyx-cart-reserve"
     ]
   ],
   "split_tender": [
@@ -117,6 +205,14 @@
       "0.1.1",
       "da7dc5aced4b109965b4d507385f7e315ff4b9e0",
       "https://github.com/Rahulchaube1/blyx-split-tender"
+    ],
+    [
+      "0.2.0",
+      "e3389ba91af7a09c79c2bbca11a4bddb362f5378",
+      "https://github.com/Rahulchaube1/blyx-split-tender",
+      "0.3.0",
+      "1cdb7553dc92a3916605a549b6e9a902555913c0",
+      "https://github.com/Blyx-lang-space/blyx-split-tender"
     ]
   ],
   "return_triage": [
@@ -127,6 +223,14 @@
       "0.1.1",
       "d6a6221d7c60d10c0f1d431a5265bdc0c4a4695e",
       "https://github.com/Rahulchaube1/blyx-return-triage"
+    ],
+    [
+      "0.2.0",
+      "7ee502e5fdb3cc5b04a26d88494842757f0b2108",
+      "https://github.com/Rahulchaube1/blyx-return-triage",
+      "0.3.0",
+      "fb0972352a47fa02824466e07bff9355519f5e9d",
+      "https://github.com/Blyx-lang-space/blyx-return-triage"
     ]
   ],
   "parcel_claim": [
@@ -137,6 +241,14 @@
       "0.1.1",
       "c5e17474e366bc21f43792b1b2b26f254760132c",
       "https://github.com/Rahulchaube1/blyx-parcel-claim"
+    ],
+    [
+      "0.2.0",
+      "6d37f823998c05f6befece4b51db3670b9ed63a7",
+      "https://github.com/Rahulchaube1/blyx-parcel-claim",
+      "0.3.0",
+      "1776f9ad3ef7fe78d560dc89a5efaaad370033f7",
+      "https://github.com/Blyx-lang-space/blyx-parcel-claim"
     ]
   ],
   "auction_close": [
@@ -147,6 +259,14 @@
       "0.1.1",
       "7af31d2332b0f388bf1709e1c4d72449ba95e0f5",
       "https://github.com/Rahulchaube1/blyx-auction-close"
+    ],
+    [
+      "0.2.0",
+      "a8845424b2df50d9933f61c5f0d4cae358d8d52a",
+      "https://github.com/Rahulchaube1/blyx-auction-close",
+      "0.3.0",
+      "4416f6322206bd9ce5a9ce9c83b2829d7d446444",
+      "https://github.com/Blyx-lang-space/blyx-auction-close"
     ]
   ],
   "gift_balance": [
@@ -157,6 +277,14 @@
       "0.1.1",
       "e30941a1e4f7e7d99f9a848103c385f4129ae2ad",
       "https://github.com/Rahulchaube1/blyx-gift-balance"
+    ],
+    [
+      "0.2.0",
+      "3fff1721350fb8718a51ded6caba403552d6ffd2",
+      "https://github.com/Rahulchaube1/blyx-gift-balance",
+      "0.3.0",
+      "8ed6ff45c9bf3b05b5c50478c5a4586b94e83cd5",
+      "https://github.com/Blyx-lang-space/blyx-gift-balance"
     ]
   ],
   "backorder_fill": [
@@ -167,6 +295,14 @@
       "0.1.1",
       "0225d0286fe0cc6cefb43652f77a16484a125730",
       "https://github.com/Rahulchaube1/blyx-backorder-fill"
+    ],
+    [
+      "0.2.0",
+      "07be0f9e7c048623392e8aceaf95e20339906591",
+      "https://github.com/Rahulchaube1/blyx-backorder-fill",
+      "0.3.0",
+      "651ff9dcc7464e533cfd82fabb63adebc6ce0d0b",
+      "https://github.com/Blyx-lang-space/blyx-backorder-fill"
     ]
   ],
   "coupon_pool": [
@@ -177,6 +313,14 @@
       "0.1.1",
       "65003db444a419256ad510e58d56f7ffe27b18ae",
       "https://github.com/Rahulchaube1/blyx-coupon-pool"
+    ],
+    [
+      "0.2.0",
+      "8474a129d71df135aa4bfe0b17feda722e9520fc",
+      "https://github.com/Rahulchaube1/blyx-coupon-pool",
+      "0.3.0",
+      "8d59fa0c781b6147ada1e994fe640e419bd43f32",
+      "https://github.com/Blyx-lang-space/blyx-coupon-pool"
     ]
   ],
   "subscription_grace": [
@@ -187,6 +331,14 @@
       "0.1.1",
       "fe72b14011200cc78a7d66b40ad1b3f54ede7a40",
       "https://github.com/Rahulchaube1/blyx-subscription-grace"
+    ],
+    [
+      "0.2.0",
+      "319d39d4a2d0bc40c81c327201b15590e1ba6897",
+      "https://github.com/Rahulchaube1/blyx-subscription-grace",
+      "0.3.0",
+      "3073f8e722f9a2fbf2da9aee649a1ecd5bedeb74",
+      "https://github.com/Blyx-lang-space/blyx-subscription-grace"
     ]
   ],
   "exchange_stock": [
@@ -197,6 +349,14 @@
       "0.1.1",
       "4dd22919d152231ee20d91cc6e33d342820109b6",
       "https://github.com/Rahulchaube1/blyx-exchange-stock"
+    ],
+    [
+      "0.2.0",
+      "736519798f453bb9b483171d63e8ee741ec18961",
+      "https://github.com/Rahulchaube1/blyx-exchange-stock",
+      "0.3.0",
+      "c1f3328c7221ae3b5e30a62fca2d4dc20392dc63",
+      "https://github.com/Blyx-lang-space/blyx-exchange-stock"
     ]
   ],
   "outbox_delivery": [
@@ -207,6 +367,14 @@
       "0.1.1",
       "d80fbc8ed603074713a842c026e6ab501575f737",
       "https://github.com/Rahulchaube1/blyx-outbox-delivery"
+    ],
+    [
+      "0.2.0",
+      "0902b15577f4ffbadaf612abea5798321850be20",
+      "https://github.com/Rahulchaube1/blyx-outbox-delivery",
+      "0.3.0",
+      "0975a1a7d1be3f343bff5bf8d90a5834d4d79126",
+      "https://github.com/Blyx-lang-space/blyx-outbox-delivery"
     ]
   ],
   "savepoint_batch": [
@@ -217,6 +385,14 @@
       "0.1.1",
       "8e05ba28f9f33ce72faab6f50a9af53bfe91ca07",
       "https://github.com/Rahulchaube1/blyx-savepoint-batch"
+    ],
+    [
+      "0.2.0",
+      "6e606a8200fac1a9b41ab91872c97138a992843b",
+      "https://github.com/Rahulchaube1/blyx-savepoint-batch",
+      "0.3.0",
+      "b3df14a3b835d93e537f4b461c85d9265add0f00",
+      "https://github.com/Blyx-lang-space/blyx-savepoint-batch"
     ]
   ],
   "schema_shadow": [
@@ -227,6 +403,14 @@
       "0.1.1",
       "521251777f44f1f27b0c5e4b4e8c30c92ca8109e",
       "https://github.com/Rahulchaube1/blyx-schema-shadow"
+    ],
+    [
+      "0.2.0",
+      "f1ac419e11549f385df306aa3f3e157710283362",
+      "https://github.com/Rahulchaube1/blyx-schema-shadow",
+      "0.3.0",
+      "dda358ca6536aea82d083381370a22c545350599",
+      "https://github.com/Blyx-lang-space/blyx-schema-shadow"
     ]
   ],
   "stream_watermark": [
@@ -237,6 +421,14 @@
       "0.1.1",
       "b362e27722b2eddc16d5aa4111562562ae4919c1",
       "https://github.com/Rahulchaube1/blyx-stream-watermark"
+    ],
+    [
+      "0.2.0",
+      "a6f88277eb5e992f5f7a16a90536e0f2dd367c3d",
+      "https://github.com/Rahulchaube1/blyx-stream-watermark",
+      "0.3.0",
+      "329e487b03a39142fd8d1c74f872c682c0a79d99",
+      "https://github.com/Blyx-lang-space/blyx-stream-watermark"
     ]
   ],
   "deadletter_replay": [
@@ -247,6 +439,14 @@
       "0.1.1",
       "71fa4781c3c71f2e48ad2334921d6d53a2e3ec4e",
       "https://github.com/Rahulchaube1/blyx-deadletter-replay"
+    ],
+    [
+      "0.2.0",
+      "bbd1a9f1369e2b6c095478a2da425a18920c1fc2",
+      "https://github.com/Rahulchaube1/blyx-deadletter-replay",
+      "0.3.0",
+      "062fe86ca0a4434ad0e085cdf86e108da56fc109",
+      "https://github.com/Blyx-lang-space/blyx-deadletter-replay"
     ]
   ],
   "snapshot_fence": [
@@ -257,6 +457,14 @@
       "0.1.1",
       "421441eb1fff2c58bc66d74747406d3e252d06c4",
       "https://github.com/Rahulchaube1/blyx-snapshot-fence"
+    ],
+    [
+      "0.2.0",
+      "5d7e2bb57b1fb7d19006ca18e7d7759e702f79bf",
+      "https://github.com/Rahulchaube1/blyx-snapshot-fence",
+      "0.3.0",
+      "c01f807a0484a1f4a7bb15258cddbaf1a0067c8b",
+      "https://github.com/Blyx-lang-space/blyx-snapshot-fence"
     ]
   ],
   "replica_promote": [
@@ -267,6 +475,14 @@
       "0.1.1",
       "bdfff7d2c45c12a6641f6f767bed1cb20889f33e",
       "https://github.com/Rahulchaube1/blyx-replica-promote"
+    ],
+    [
+      "0.2.0",
+      "1288984f162890d62dd5f585ffad0bb6564a915f",
+      "https://github.com/Rahulchaube1/blyx-replica-promote",
+      "0.3.0",
+      "53948c492352b382c943f55499a6b4c1339bb919",
+      "https://github.com/Blyx-lang-space/blyx-replica-promote"
     ]
   ],
   "compaction_swap": [
@@ -277,6 +493,14 @@
       "0.1.1",
       "79c11714ddb629f881389359810074ff591be39e",
       "https://github.com/Rahulchaube1/blyx-compaction-swap"
+    ],
+    [
+      "0.2.0",
+      "a0e9f5b5cf049579d70b7bf489bee66b1cb7f889",
+      "https://github.com/Rahulchaube1/blyx-compaction-swap",
+      "0.3.0",
+      "73ad11e54c46da7c53c10421ae24edf245581ea8",
+      "https://github.com/Blyx-lang-space/blyx-compaction-swap"
     ]
   ],
   "microbatch_seal": [
@@ -287,6 +511,14 @@
       "0.1.1",
       "6f1f2b60134c043840a40a53a30c4d1f112b8689",
       "https://github.com/Rahulchaube1/blyx-microbatch-seal"
+    ],
+    [
+      "0.2.0",
+      "100f243d5abb29b98d9fedcd8c54ba010bab9f3f",
+      "https://github.com/Rahulchaube1/blyx-microbatch-seal",
+      "0.3.0",
+      "3c9fca8a15ae1417fc8ae1628b3256deea519270",
+      "https://github.com/Blyx-lang-space/blyx-microbatch-seal"
     ]
   ],
   "segment_roll": [
@@ -297,6 +529,14 @@
       "0.1.1",
       "62b768ea45934ca4529189af0ae152470640dea5",
       "https://github.com/Rahulchaube1/blyx-segment-roll"
+    ],
+    [
+      "0.2.0",
+      "89422e71ab1f2761b27c8d068343599c98abeb85",
+      "https://github.com/Rahulchaube1/blyx-segment-roll",
+      "0.3.0",
+      "0750936ba74f03c7f85d81ae4223b1a68ffbcaca",
+      "https://github.com/Blyx-lang-space/blyx-segment-roll"
     ]
   ],
   "canary_traffic": [
@@ -307,6 +547,14 @@
       "0.1.1",
       "10e1ff231435d4f63626b172f10d4fef8432ebc6",
       "https://github.com/Rahulchaube1/blyx-canary-traffic"
+    ],
+    [
+      "0.2.0",
+      "765f08492537eed4cee12637c0f5055bf9a6613c",
+      "https://github.com/Rahulchaube1/blyx-canary-traffic",
+      "0.3.0",
+      "85e66dec5e28c089f29de5801a1a5438f13c55fd",
+      "https://github.com/Blyx-lang-space/blyx-canary-traffic"
     ]
   ],
   "breaker_probe": [
@@ -317,6 +565,14 @@
       "0.1.1",
       "3c5fb82af3c2a2f29d16a0c62d380f094cfb3b3d",
       "https://github.com/Rahulchaube1/blyx-breaker-probe"
+    ],
+    [
+      "0.2.0",
+      "1512020e9f4d2c46e7482b63938442aca47f56b5",
+      "https://github.com/Rahulchaube1/blyx-breaker-probe",
+      "0.3.0",
+      "200b86a28939da1b61186e6cfd7eb434dee18558",
+      "https://github.com/Blyx-lang-space/blyx-breaker-probe"
     ]
   ],
   "drain_workers": [
@@ -327,6 +583,14 @@
       "0.1.1",
       "8d7c4eb83a6bed2b9841f1e6fbc174d06465fc2f",
       "https://github.com/Rahulchaube1/blyx-drain-workers"
+    ],
+    [
+      "0.2.0",
+      "834471299120d3171f13313c5e87a0990e23a6c4",
+      "https://github.com/Rahulchaube1/blyx-drain-workers",
+      "0.3.0",
+      "251bc67e46742d90623be1452e55585ca92026de",
+      "https://github.com/Blyx-lang-space/blyx-drain-workers"
     ]
   ],
   "backup_chain": [
@@ -337,6 +601,14 @@
       "0.1.1",
       "4b81261a058ad719d2281649905308ce30852788",
       "https://github.com/Rahulchaube1/blyx-backup-chain"
+    ],
+    [
+      "0.2.0",
+      "034bc54de767c9a6d87b35451c8e8b16fcddde48",
+      "https://github.com/Rahulchaube1/blyx-backup-chain",
+      "0.3.0",
+      "8ddc94c70d5cd23e514ab5da190062fca05c5969",
+      "https://github.com/Blyx-lang-space/blyx-backup-chain"
     ]
   ],
   "maintenance_slot": [
@@ -347,6 +619,14 @@
       "0.1.1",
       "3eca317ddfc82bf9a4d6e0b9ba5d061b73f6950b",
       "https://github.com/Rahulchaube1/blyx-maintenance-slot"
+    ],
+    [
+      "0.2.0",
+      "50b32201adf19071a9fd6d0f5acb4b31b8195270",
+      "https://github.com/Rahulchaube1/blyx-maintenance-slot",
+      "0.3.0",
+      "0f1df12bd9aa732f8966d2c9a7f62004faa5942e",
+      "https://github.com/Blyx-lang-space/blyx-maintenance-slot"
     ]
   ],
   "incident_silence": [
@@ -357,6 +637,14 @@
       "0.1.1",
       "a324921be608679bd833b6838838a3e81f3cf146",
       "https://github.com/Rahulchaube1/blyx-incident-silence"
+    ],
+    [
+      "0.2.0",
+      "c3b1ba9357adafe070e6cb61c96617df39a8311b",
+      "https://github.com/Rahulchaube1/blyx-incident-silence",
+      "0.3.0",
+      "703faf25411b3e3b8a00d0f4ba6352c6f06b7a58",
+      "https://github.com/Blyx-lang-space/blyx-incident-silence"
     ]
   ],
   "artifact_promote": [
@@ -367,6 +655,14 @@
       "0.1.1",
       "fdc3593f1adb1d81be2ea428cd581d4fb2eb9cdc",
       "https://github.com/Rahulchaube1/blyx-artifact-promote"
+    ],
+    [
+      "0.2.0",
+      "976ca94432936700fbee94c5143cb951d6573c1a",
+      "https://github.com/Rahulchaube1/blyx-artifact-promote",
+      "0.3.0",
+      "0bae0bb8343a702ed0d0f9c89e87919341b00ea4",
+      "https://github.com/Blyx-lang-space/blyx-artifact-promote"
     ]
   ],
   "mirror_repair": [
@@ -377,6 +673,14 @@
       "0.1.1",
       "d5e920bec6cf3bf3c0e0b643272fb93e81052a7a",
       "https://github.com/Rahulchaube1/blyx-mirror-repair"
+    ],
+    [
+      "0.2.0",
+      "03998a27615dc7d65c815b96a3c42c3b1a43d83e",
+      "https://github.com/Rahulchaube1/blyx-mirror-repair",
+      "0.3.0",
+      "b14e4c81fed2146e4e21b17ea833e4e0ea924aec",
+      "https://github.com/Blyx-lang-space/blyx-mirror-repair"
     ]
   ],
   "reboot_ring": [
@@ -387,6 +691,14 @@
       "0.1.1",
       "6d34dec25076037a6608990693ebf776ebec1b6a",
       "https://github.com/Rahulchaube1/blyx-reboot-ring"
+    ],
+    [
+      "0.2.0",
+      "f9c377c529444245c8c7defd788868b3a10d0a3f",
+      "https://github.com/Rahulchaube1/blyx-reboot-ring",
+      "0.3.0",
+      "ec559d036a9c8f2ad464b54020ed2e63868831f1",
+      "https://github.com/Blyx-lang-space/blyx-reboot-ring"
     ]
   ],
   "restore_drill": [
@@ -397,6 +709,14 @@
       "0.1.1",
       "85a40ec223ba6ca25274cd9b2a0b30b2d596ac88",
       "https://github.com/Rahulchaube1/blyx-restore-drill"
+    ],
+    [
+      "0.2.0",
+      "eadcfdfb5cd29ed46bf518fe4655f59b8c80abb9",
+      "https://github.com/Rahulchaube1/blyx-restore-drill",
+      "0.3.0",
+      "52eea7438fdaaef5c587ede3e9eb8b653d8b41de",
+      "https://github.com/Blyx-lang-space/blyx-restore-drill"
     ]
   ],
   "take_punch": [
@@ -407,6 +727,14 @@
       "0.1.1",
       "ea706c62619b5c726723eed46e6c0b3ae10dd965",
       "https://github.com/Rahulchaube1/blyx-take-punch"
+    ],
+    [
+      "0.2.0",
+      "35a4d760bca2bd50930500b96c3173d5c443b32b",
+      "https://github.com/Rahulchaube1/blyx-take-punch",
+      "0.3.0",
+      "edb6e3cdb3d6e151d55f0254e8a5e66cb5ac7cfe",
+      "https://github.com/Blyx-lang-space/blyx-take-punch"
     ]
   ],
   "silence_gate": [
@@ -417,6 +745,14 @@
       "0.1.1",
       "425684ba9fb3a8cb27c5c2d626793dad7d2e0b3d",
       "https://github.com/Rahulchaube1/blyx-silence-gate"
+    ],
+    [
+      "0.2.0",
+      "6cfce467e62645b6f196ed35d67a4bbe1b3910c7",
+      "https://github.com/Rahulchaube1/blyx-silence-gate",
+      "0.3.0",
+      "ec5b02ec86d377a45f3ee99a353202708fa949dc",
+      "https://github.com/Blyx-lang-space/blyx-silence-gate"
     ]
   ],
   "video_keycut": [
@@ -427,6 +763,14 @@
       "0.1.1",
       "43ce8011560506ff9b2cdc5029f62aa3d368b49a",
       "https://github.com/Rahulchaube1/blyx-video-keycut"
+    ],
+    [
+      "0.2.0",
+      "7236bbd298db77accbcfe2c80e62554a9c4db422",
+      "https://github.com/Rahulchaube1/blyx-video-keycut",
+      "0.3.0",
+      "5a5c79692707623d9aa34058cae1a5ec0a2906cb",
+      "https://github.com/Blyx-lang-space/blyx-video-keycut"
     ]
   ],
   "proxy_encode": [
@@ -437,6 +781,14 @@
       "0.1.1",
       "dd1e79454dd1945f87a2b53399ed3e08a81abe43",
       "https://github.com/Rahulchaube1/blyx-proxy-encode"
+    ],
+    [
+      "0.2.0",
+      "06169da60e935236dcf27190dac1063bd2431d1e",
+      "https://github.com/Rahulchaube1/blyx-proxy-encode",
+      "0.3.0",
+      "ec57fd7eef6895a7a60c94f83effcdd1008e3413",
+      "https://github.com/Blyx-lang-space/blyx-proxy-encode"
     ]
   ],
   "sprite_sheet": [
@@ -447,6 +799,14 @@
       "0.1.1",
       "d4f12b40a55a302f399e7eec7b27f0fbcaea4f57",
       "https://github.com/Rahulchaube1/blyx-sprite-sheet"
+    ],
+    [
+      "0.2.0",
+      "e2d2e8277bd05cbb96963bfcc63d8402a77b853a",
+      "https://github.com/Rahulchaube1/blyx-sprite-sheet",
+      "0.3.0",
+      "ab33a2b0bf9960614ce8629e7b4e73064cdc1c63",
+      "https://github.com/Blyx-lang-space/blyx-sprite-sheet"
     ]
   ],
   "subtitle_clock": [
@@ -457,6 +817,14 @@
       "0.1.1",
       "99c499602657f8ec0abb6fb0d5537da6eb4f1947",
       "https://github.com/Rahulchaube1/blyx-subtitle-clock"
+    ],
+    [
+      "0.2.0",
+      "77297f7627b08dc01b3a086f76d719d2efd79291",
+      "https://github.com/Rahulchaube1/blyx-subtitle-clock",
+      "0.3.0",
+      "c85763a7a1fef7eab20401eaac8ebef5b7b52db8",
+      "https://github.com/Blyx-lang-space/blyx-subtitle-clock"
     ]
   ],
   "loudness_pass": [
@@ -467,6 +835,14 @@
       "0.1.1",
       "1cae77c031edbdeab1951d0390d21e7e623a0def",
       "https://github.com/Rahulchaube1/blyx-loudness-pass"
+    ],
+    [
+      "0.2.0",
+      "5ba0c041ca61dca8bccaa777c86800c06bc62b85",
+      "https://github.com/Rahulchaube1/blyx-loudness-pass",
+      "0.3.0",
+      "23aa153759fdda2b0d8ae158e21edff743c657fe",
+      "https://github.com/Blyx-lang-space/blyx-loudness-pass"
     ]
   ],
   "frame_reorder": [
@@ -477,6 +853,14 @@
       "0.1.1",
       "dadf85ff01ded6e69374421bbc23545aeeea5ee9",
       "https://github.com/Rahulchaube1/blyx-frame-reorder"
+    ],
+    [
+      "0.2.0",
+      "93a49d9df32c209bb89a56c891226b28d1ebe3d7",
+      "https://github.com/Rahulchaube1/blyx-frame-reorder",
+      "0.3.0",
+      "49ef855a50e83efd265f377ff975e96da4922ea4",
+      "https://github.com/Blyx-lang-space/blyx-frame-reorder"
     ]
   ],
   "panorama_stitch": [
@@ -487,6 +871,14 @@
       "0.1.1",
       "11523f95f371423422bc5ed9e262f658d5f6066c",
       "https://github.com/Rahulchaube1/blyx-panorama-stitch"
+    ],
+    [
+      "0.2.0",
+      "384614ffc1356560048362ea1aeda4ffcc10fd6b",
+      "https://github.com/Rahulchaube1/blyx-panorama-stitch",
+      "0.3.0",
+      "ff8dfc52a733f3cab98c1aac265d9e44fc589e16",
+      "https://github.com/Blyx-lang-space/blyx-panorama-stitch"
     ]
   ],
   "audio_preroll": [
@@ -497,6 +889,14 @@
       "0.1.1",
       "ce3273484d5e0604dc19d6b0633b8b2c54177769",
       "https://github.com/Rahulchaube1/blyx-audio-preroll"
+    ],
+    [
+      "0.2.0",
+      "aa4f741710be03c433c7736edc299662e93aa855",
+      "https://github.com/Rahulchaube1/blyx-audio-preroll",
+      "0.3.0",
+      "a3dbaedf6b5ba5a1a8a6f6d582a128e266c73b84",
+      "https://github.com/Blyx-lang-space/blyx-audio-preroll"
     ]
   ],
   "crs_handoff": [
@@ -507,6 +907,14 @@
       "0.1.1",
       "2f79b52f7f0976f9e6d361fb56737bebb776b2a5",
       "https://github.com/Rahulchaube1/blyx-crs-handoff"
+    ],
+    [
+      "0.2.0",
+      "99d27a7e9d7d1b4c7c77951c498c9252ab0be11a",
+      "https://github.com/Rahulchaube1/blyx-crs-handoff",
+      "0.3.0",
+      "124ffc11d92bd5d644c4760954620ffdd42d7482",
+      "https://github.com/Blyx-lang-space/blyx-crs-handoff"
     ]
   ],
   "tile_pyramid": [
@@ -517,6 +925,14 @@
       "0.1.1",
       "c4a6804d79c7f69abb05cfc4c6b35a93caafb8a5",
       "https://github.com/Rahulchaube1/blyx-tile-pyramid"
+    ],
+    [
+      "0.2.0",
+      "6e80b40638494f8c1ee4a4a9513f470f779747a1",
+      "https://github.com/Rahulchaube1/blyx-tile-pyramid",
+      "0.3.0",
+      "bbd1c0e6580e9cfe5649ef4e47b262ee7c709c44",
+      "https://github.com/Blyx-lang-space/blyx-tile-pyramid"
     ]
   ],
   "sensor_warmup": [
@@ -527,6 +943,14 @@
       "0.1.1",
       "c3840a8f137a6be527aa5bc6c3ceec6145c36ed8",
       "https://github.com/Rahulchaube1/blyx-sensor-warmup"
+    ],
+    [
+      "0.2.0",
+      "10dea5d977bb933c71abbec720f64f5f44c15483",
+      "https://github.com/Rahulchaube1/blyx-sensor-warmup",
+      "0.3.0",
+      "2c3401bdd42413b4dbcaca9b3f95281037d7fadc",
+      "https://github.com/Blyx-lang-space/blyx-sensor-warmup"
     ]
   ],
   "survey_transect": [
@@ -537,6 +961,14 @@
       "0.1.1",
       "61173e5a2ac6cbb76c29cdab9ce7da6e7c2f7700",
       "https://github.com/Rahulchaube1/blyx-survey-transect"
+    ],
+    [
+      "0.2.0",
+      "85093a74dc639fb546bfda020320459789297184",
+      "https://github.com/Rahulchaube1/blyx-survey-transect",
+      "0.3.0",
+      "1d38d9a600b652fc785abdd5c9619df30384f1c0",
+      "https://github.com/Blyx-lang-space/blyx-survey-transect"
     ]
   ],
   "gauge_hysteresis": [
@@ -547,6 +979,14 @@
       "0.1.1",
       "f84f6aa5fd1a8b6cfb892fd9e4d77ca96ecf7ddd",
       "https://github.com/Rahulchaube1/blyx-gauge-hysteresis"
+    ],
+    [
+      "0.2.0",
+      "ea977306132d73133259cb983b0b5b38d8270d63",
+      "https://github.com/Rahulchaube1/blyx-gauge-hysteresis",
+      "0.3.0",
+      "ba06d3fb6f6555b2d653472a502f19afea1ed2ea",
+      "https://github.com/Blyx-lang-space/blyx-gauge-hysteresis"
     ]
   ],
   "survey_closure": [
@@ -557,6 +997,14 @@
       "0.1.1",
       "d29ee5fa1c3b6c15f374718c9650e122949d4158",
       "https://github.com/Rahulchaube1/blyx-survey-closure"
+    ],
+    [
+      "0.2.0",
+      "0296bf66c615e3cf52a774e9250ed4e06c18e974",
+      "https://github.com/Rahulchaube1/blyx-survey-closure",
+      "0.3.0",
+      "fffafab3cf288e15f84272047735b1c26cb2c549",
+      "https://github.com/Blyx-lang-space/blyx-survey-closure"
     ]
   ],
   "dark_frame_stack": [
@@ -567,6 +1015,14 @@
       "0.1.1",
       "78e2bbb933427c9ab483615a9bc7a92d25b34f7c",
       "https://github.com/Rahulchaube1/blyx-dark-frame-stack"
+    ],
+    [
+      "0.2.0",
+      "b6cb8d3a7453936dff7c63ea4f0ae0e15766a10c",
+      "https://github.com/Rahulchaube1/blyx-dark-frame-stack",
+      "0.3.0",
+      "6a71c4ee1df67123e011916a6dc2b303d49b0023",
+      "https://github.com/Blyx-lang-space/blyx-dark-frame-stack"
     ]
   ],
   "sample_custody": [
@@ -577,6 +1033,14 @@
       "0.1.1",
       "d427683db275bd33262d1d7e0eb62f97a14f268e",
       "https://github.com/Rahulchaube1/blyx-sample-custody"
+    ],
+    [
+      "0.2.0",
+      "fd27fc4f8b37ad50a3f82f97fc2d46871fff3b23",
+      "https://github.com/Rahulchaube1/blyx-sample-custody",
+      "0.3.0",
+      "db09b331fbd62d538d5d761d1b88a586221525da",
+      "https://github.com/Blyx-lang-space/blyx-sample-custody"
     ]
   ],
   "instrument_zero": [
@@ -587,6 +1051,14 @@
       "0.1.1",
       "23baf604521e70cf90a573a00ac377a480bc0d12",
       "https://github.com/Rahulchaube1/blyx-instrument-zero"
+    ],
+    [
+      "0.2.0",
+      "f1ba3e0c98efb5179117fb54eb8c24cbe5299a5c",
+      "https://github.com/Rahulchaube1/blyx-instrument-zero",
+      "0.3.0",
+      "1e3b2e83ff6a2fb5f2337240a23230c1c6771af5",
+      "https://github.com/Blyx-lang-space/blyx-instrument-zero"
     ]
   ],
   "grid_resample": [
@@ -597,6 +1069,14 @@
       "0.1.1",
       "1864448e2bb5d3894f045a22247afb96bd5d5a2c",
       "https://github.com/Rahulchaube1/blyx-grid-resample"
+    ],
+    [
+      "0.2.0",
+      "0bd117bb1f5980820edd6e0ecbe00c8ceb58b4ee",
+      "https://github.com/Rahulchaube1/blyx-grid-resample",
+      "0.3.0",
+      "aaa064efa2b6a812dac8efd1832fe964ced7f214",
+      "https://github.com/Blyx-lang-space/blyx-grid-resample"
     ]
   ],
   "fold_holdout": [
@@ -607,6 +1087,14 @@
       "0.1.1",
       "ca95303d00d77dc8c608177211ebf4de2259014f",
       "https://github.com/Rahulchaube1/blyx-fold-holdout"
+    ],
+    [
+      "0.2.0",
+      "de8a050be8cdc3e0caf38abc635f3673b01e0715",
+      "https://github.com/Rahulchaube1/blyx-fold-holdout",
+      "0.3.0",
+      "7b114b940c7d240442e41028e7408c5018a9000e",
+      "https://github.com/Blyx-lang-space/blyx-fold-holdout"
     ]
   ],
   "label_consensus": [
@@ -617,6 +1105,14 @@
       "0.1.1",
       "3475a603129c6c9c3d1c4a28cde14bfb0120411e",
       "https://github.com/Rahulchaube1/blyx-label-consensus"
+    ],
+    [
+      "0.2.0",
+      "ce842c3419e2eb377c4e0ad511100bee89a73563",
+      "https://github.com/Rahulchaube1/blyx-label-consensus",
+      "0.3.0",
+      "a9d4f6610b518a8475422c28abe28a16d7b62793",
+      "https://github.com/Blyx-lang-space/blyx-label-consensus"
     ]
   ],
   "early_plateau": [
@@ -627,6 +1123,14 @@
       "0.1.1",
       "ae10ac7ab459df813d41a2dca186b3e5b3b51699",
       "https://github.com/Rahulchaube1/blyx-early-plateau"
+    ],
+    [
+      "0.2.0",
+      "0f5d90ce7fbcdb82903bd55d7d5b6322a4f4e030",
+      "https://github.com/Rahulchaube1/blyx-early-plateau",
+      "0.3.0",
+      "6d290af7f698e8223cdf967ab423f0ca8442c96f",
+      "https://github.com/Blyx-lang-space/blyx-early-plateau"
     ]
   ],
   "feature_freeze": [
@@ -637,6 +1141,14 @@
       "0.1.1",
       "c1f68a40c771fb0dab9836d93e9980c95d68737a",
       "https://github.com/Rahulchaube1/blyx-feature-freeze"
+    ],
+    [
+      "0.2.0",
+      "15a2ad74182173e3216cc6ef8b93eb00995666a5",
+      "https://github.com/Rahulchaube1/blyx-feature-freeze",
+      "0.3.0",
+      "364c6bbddab9b9e4b1af34d24c50bc00a4847a0a",
+      "https://github.com/Blyx-lang-space/blyx-feature-freeze"
     ]
   ],
   "gradient_barrier": [
@@ -647,6 +1159,14 @@
       "0.1.1",
       "50fa960e4e502347953080dc33f65688f01dc993",
       "https://github.com/Rahulchaube1/blyx-gradient-barrier"
+    ],
+    [
+      "0.2.0",
+      "ec15e8de93c6fd814d95f2e0fa7fe90f1f980eb3",
+      "https://github.com/Rahulchaube1/blyx-gradient-barrier",
+      "0.3.0",
+      "4b06cfcb5258e60d4c1f9e6c44db1d887988bff3",
+      "https://github.com/Blyx-lang-space/blyx-gradient-barrier"
     ]
   ],
   "checkpoint_elect": [
@@ -657,6 +1177,14 @@
       "0.1.1",
       "ec9424316a897d14a3bc4d891bfe3a29162e6c89",
       "https://github.com/Rahulchaube1/blyx-checkpoint-elect"
+    ],
+    [
+      "0.2.0",
+      "16e61c99fed06ed3368e37b5dbfd8fdacbc0c15a",
+      "https://github.com/Rahulchaube1/blyx-checkpoint-elect",
+      "0.3.0",
+      "eb677b0259902e4610776a084076fa7133a70e32",
+      "https://github.com/Blyx-lang-space/blyx-checkpoint-elect"
     ]
   ],
   "annotation_budget": [
@@ -667,6 +1195,14 @@
       "0.1.1",
       "01701c5786ecaa8337a0e0efdb84e55ef63b721c",
       "https://github.com/Rahulchaube1/blyx-annotation-budget"
+    ],
+    [
+      "0.2.0",
+      "686f1d18c3a0379ae62b83b95195f84557f85db8",
+      "https://github.com/Rahulchaube1/blyx-annotation-budget",
+      "0.3.0",
+      "931612db4f4dce6c7f452f6fbecbd477187f3646",
+      "https://github.com/Blyx-lang-space/blyx-annotation-budget"
     ]
   ],
   "inference_batch": [
@@ -677,6 +1213,14 @@
       "0.1.1",
       "67d88b966508863178f5afb38692096eb5f1eae9",
       "https://github.com/Rahulchaube1/blyx-inference-batch"
+    ],
+    [
+      "0.2.0",
+      "ef3bbd8a173bc385d5d7ca8e9de61a50e77cc07d",
+      "https://github.com/Rahulchaube1/blyx-inference-batch",
+      "0.3.0",
+      "29ff80d36f3d92654111d7ed7055f1dba52b4da6",
+      "https://github.com/Blyx-lang-space/blyx-inference-batch"
     ]
   ],
   "distill_cache": [
@@ -687,6 +1231,14 @@
       "0.1.1",
       "5c8d3eba111ad1a97bd9198776bf6a9e8b64e664",
       "https://github.com/Rahulchaube1/blyx-distill-cache"
+    ],
+    [
+      "0.2.0",
+      "01d3a3f269e772558e0c008c197bbfd0bda9c68d",
+      "https://github.com/Rahulchaube1/blyx-distill-cache",
+      "0.3.0",
+      "d66b23bee9b59196e4950b48be6ea6ee84cbc7c6",
+      "https://github.com/Blyx-lang-space/blyx-distill-cache"
     ]
   ],
   "embedding_reindex": [
@@ -697,6 +1249,14 @@
       "0.1.1",
       "3720114efcc8de604dc791fa8c6f20d0d93b0437",
       "https://github.com/Rahulchaube1/blyx-embedding-reindex"
+    ],
+    [
+      "0.2.0",
+      "27f77f9abd66ee3327ea20c6d10493a4ee33209d",
+      "https://github.com/Rahulchaube1/blyx-embedding-reindex",
+      "0.3.0",
+      "3444e5968105b6e330d6f0852ad551f7e7f4c7f1",
+      "https://github.com/Blyx-lang-space/blyx-embedding-reindex"
     ]
   ],
   "pdf_signature_set": [
@@ -707,6 +1267,14 @@
       "0.1.1",
       "5c42583538354a6d312c63be54fed0c9e31f7acb",
       "https://github.com/Rahulchaube1/blyx-pdf-signature-set"
+    ],
+    [
+      "0.2.0",
+      "27dadbbbdb309ff93ecbd9e749b6854d3a0e3f54",
+      "https://github.com/Rahulchaube1/blyx-pdf-signature-set",
+      "0.3.0",
+      "3800846619d96789018db2d7c845b6b56ad8943a",
+      "https://github.com/Blyx-lang-space/blyx-pdf-signature-set"
     ]
   ],
   "print_imposition": [
@@ -717,6 +1285,14 @@
       "0.1.1",
       "fcde5d764ab889374d7a54ede6a62d6016bee67d",
       "https://github.com/Rahulchaube1/blyx-print-imposition"
+    ],
+    [
+      "0.2.0",
+      "bf7745289e56fbff08e954caf05fbf208a6553f1",
+      "https://github.com/Rahulchaube1/blyx-print-imposition",
+      "0.3.0",
+      "193842ea3777f42db78aa2fe11ad0bbd6dca7d91",
+      "https://github.com/Blyx-lang-space/blyx-print-imposition"
     ]
   ],
   "ocr_review": [
@@ -727,6 +1303,14 @@
       "0.1.1",
       "1a7d7aa2255d58b4fdbfa332774a70158e9addd8",
       "https://github.com/Rahulchaube1/blyx-ocr-review"
+    ],
+    [
+      "0.2.0",
+      "0b4b73203b058286aa0c6c659c20eb3fd62d0d96",
+      "https://github.com/Rahulchaube1/blyx-ocr-review",
+      "0.3.0",
+      "33d4f91b31aec661a8a87445d3c76523abf5bcfa",
+      "https://github.com/Blyx-lang-space/blyx-ocr-review"
     ]
   ],
   "outline_depth": [
@@ -737,6 +1321,14 @@
       "0.1.1",
       "51c76a5cfd21eba26de0aa32e7dc9f595eafc1b2",
       "https://github.com/Rahulchaube1/blyx-outline-depth"
+    ],
+    [
+      "0.2.0",
+      "5b420c3cb32032e1e69c044bcdf1374c5e850c25",
+      "https://github.com/Rahulchaube1/blyx-outline-depth",
+      "0.3.0",
+      "a23bcb728484d5f459e6df5f73ecacd02555c7c3",
+      "https://github.com/Blyx-lang-space/blyx-outline-depth"
     ]
   ],
   "accessible_images": [
@@ -747,6 +1339,14 @@
       "0.1.1",
       "bb7146b229be6c55a614a12b6185676a4e348e87",
       "https://github.com/Rahulchaube1/blyx-accessible-images"
+    ],
+    [
+      "0.2.0",
+      "29747c0d7147dfb87b9915468c7ab98c0ae4565a",
+      "https://github.com/Rahulchaube1/blyx-accessible-images",
+      "0.3.0",
+      "021d6153602597324777da7f1273d94e31a8b71f",
+      "https://github.com/Blyx-lang-space/blyx-accessible-images"
     ]
   ],
   "translation_memory": [
@@ -757,6 +1357,14 @@
       "0.1.1",
       "0f8b6fa81b316a70a182da7c19c3584fc80aff81",
       "https://github.com/Rahulchaube1/blyx-translation-memory"
+    ],
+    [
+      "0.2.0",
+      "25baf5ae83c9b5ca978945536222826bb05b973d",
+      "https://github.com/Rahulchaube1/blyx-translation-memory",
+      "0.3.0",
+      "71c273b4e35d6258af28c7628594c950f582cb47",
+      "https://github.com/Blyx-lang-space/blyx-translation-memory"
     ]
   ],
   "mail_merge_batch": [
@@ -767,6 +1375,14 @@
       "0.1.1",
       "648070bb4955514f39760ec324277545d90ccc0b",
       "https://github.com/Rahulchaube1/blyx-mail-merge-batch"
+    ],
+    [
+      "0.2.0",
+      "a98a2734eb190c2d71bb35cd8cc07817b92cb8ce",
+      "https://github.com/Rahulchaube1/blyx-mail-merge-batch",
+      "0.3.0",
+      "b5230c64693ae1dd2f8177c309696ca31ed438b2",
+      "https://github.com/Blyx-lang-space/blyx-mail-merge-batch"
     ]
   ],
   "sheet_recalc": [
@@ -777,6 +1393,14 @@
       "0.1.1",
       "916616581b968af20193947b361ad03f71fa98e8",
       "https://github.com/Rahulchaube1/blyx-sheet-recalc"
+    ],
+    [
+      "0.2.0",
+      "5837e62e11607b6b842ff3125e9ea25f2a541335",
+      "https://github.com/Rahulchaube1/blyx-sheet-recalc",
+      "0.3.0",
+      "939dff868de2a892f8f4bf8c58ba76d165964286",
+      "https://github.com/Blyx-lang-space/blyx-sheet-recalc"
     ]
   ],
   "archive_verify": [
@@ -787,6 +1411,14 @@
       "0.1.1",
       "0e2d8a790acf83e7d51c1e21ce1f5885a93a5f0e",
       "https://github.com/Rahulchaube1/blyx-archive-verify"
+    ],
+    [
+      "0.2.0",
+      "9773f563b9485ce414131782adc7d7280081ceef",
+      "https://github.com/Rahulchaube1/blyx-archive-verify",
+      "0.3.0",
+      "b665bbddf5e3b8e51ccc6d523457264a6f873319",
+      "https://github.com/Blyx-lang-space/blyx-archive-verify"
     ]
   ],
   "footnote_bind": [
@@ -797,6 +1429,14 @@
       "0.1.1",
       "5b2fc89ad38f6d31b96a819b53addb57d033933a",
       "https://github.com/Rahulchaube1/blyx-footnote-bind"
+    ],
+    [
+      "0.2.0",
+      "094e7bc6009cb95305328bba96f5db499ef81b6b",
+      "https://github.com/Rahulchaube1/blyx-footnote-bind",
+      "0.3.0",
+      "94a43803d68021734ac61cb1bbf72dbe1066e014",
+      "https://github.com/Blyx-lang-space/blyx-footnote-bind"
     ]
   ],
   "dock_appointments": [
@@ -807,6 +1447,14 @@
       "0.1.1",
       "e2594e8ecf62004588c33033c2c5e074d4047cb2",
       "https://github.com/Rahulchaube1/blyx-dock-appointments"
+    ],
+    [
+      "0.2.0",
+      "6151ddadcd6db0fc1dd58d5df3e3f1abd4a20008",
+      "https://github.com/Rahulchaube1/blyx-dock-appointments",
+      "0.3.0",
+      "a2e91db01809d454c2bf909209e01ed2783cdc55",
+      "https://github.com/Blyx-lang-space/blyx-dock-appointments"
     ]
   ],
   "pallet_break": [
@@ -817,6 +1465,14 @@
       "0.1.1",
       "b1e94f28d4ca139946b81274dd684a321ab269e3",
       "https://github.com/Rahulchaube1/blyx-pallet-break"
+    ],
+    [
+      "0.2.0",
+      "720fe6cf6edeeeb0ff6b226569bf1683edaad7cc",
+      "https://github.com/Rahulchaube1/blyx-pallet-break",
+      "0.3.0",
+      "7955ac64827d33467776dae503065f124c0631e4",
+      "https://github.com/Blyx-lang-space/blyx-pallet-break"
     ]
   ],
   "meter_rollover": [
@@ -827,6 +1483,14 @@
       "0.1.1",
       "872d328221d37bc8c6e9a7c534ae098735734833",
       "https://github.com/Rahulchaube1/blyx-meter-rollover"
+    ],
+    [
+      "0.2.0",
+      "92754b34d3e190aaf475557300acf9d193a7e0ce",
+      "https://github.com/Rahulchaube1/blyx-meter-rollover",
+      "0.3.0",
+      "c17105ae0804b704025201c3711b3061c9e50343",
+      "https://github.com/Blyx-lang-space/blyx-meter-rollover"
     ]
   ],
   "charge_session": [
@@ -837,6 +1501,14 @@
       "0.1.1",
       "f5f7ef4e08135e50f28f4aef90fc04272fcc7b57",
       "https://github.com/Rahulchaube1/blyx-charge-session"
+    ],
+    [
+      "0.2.0",
+      "2570c2465cb502cca54daf3a92c4a02549f369e1",
+      "https://github.com/Rahulchaube1/blyx-charge-session",
+      "0.3.0",
+      "3288791518826f63f9ded4eeb413d2d72a28836f",
+      "https://github.com/Blyx-lang-space/blyx-charge-session"
     ]
   ],
   "inspection_lot": [
@@ -847,6 +1519,14 @@
       "0.1.1",
       "02525001382195ead19e4c2bf45eefefe1fb3548",
       "https://github.com/Rahulchaube1/blyx-inspection-lot"
+    ],
+    [
+      "0.2.0",
+      "6ad7a9ce9125345a68a20713dcd88184a174e7a9",
+      "https://github.com/Rahulchaube1/blyx-inspection-lot",
+      "0.3.0",
+      "6431d3810aaf3de8a4834b8cf13863d06a0c3dd8",
+      "https://github.com/Blyx-lang-space/blyx-inspection-lot"
     ]
   ],
   "kit_assembly": [
@@ -857,6 +1537,14 @@
       "0.1.1",
       "8c42c8248bc4540bc33747805dec09d4f5f5db4c",
       "https://github.com/Rahulchaube1/blyx-kit-assembly"
+    ],
+    [
+      "0.2.0",
+      "e33043346bfa56b3d9d23e7acec25d6f1039a67c",
+      "https://github.com/Rahulchaube1/blyx-kit-assembly",
+      "0.3.0",
+      "a6715a197234f851e614586c6f433d2b44f3031d",
+      "https://github.com/Blyx-lang-space/blyx-kit-assembly"
     ]
   ],
   "dispatch_manifest": [
@@ -867,6 +1555,14 @@
       "0.1.1",
       "10191703a03e55243fe4451ce60d6a6a51a9ab6e",
       "https://github.com/Rahulchaube1/blyx-dispatch-manifest"
+    ],
+    [
+      "0.2.0",
+      "69993fcae5f8d34ea099ef0749af1a449251ddcf",
+      "https://github.com/Rahulchaube1/blyx-dispatch-manifest",
+      "0.3.0",
+      "ac0b498ead68754d2fea9d77e920eb80fb9cef6a",
+      "https://github.com/Blyx-lang-space/blyx-dispatch-manifest"
     ]
   ],
   "rental_turnaround": [
@@ -877,6 +1573,14 @@
       "0.1.1",
       "efb66980df7a80f9ab7e39b38fe4710bad964017",
       "https://github.com/Rahulchaube1/blyx-rental-turnaround"
+    ],
+    [
+      "0.2.0",
+      "ef711ea95d33c1fe4d6d6fcd78d672ad55a79ba7",
+      "https://github.com/Rahulchaube1/blyx-rental-turnaround",
+      "0.3.0",
+      "a23abffba5f147cce8ef76ab0db87a2f86ac2212",
+      "https://github.com/Blyx-lang-space/blyx-rental-turnaround"
     ]
   ],
   "tank_replenish": [
@@ -887,6 +1591,14 @@
       "0.1.1",
       "a3b84a6fc784ffb1f0edf92dcc879c742ace7982",
       "https://github.com/Rahulchaube1/blyx-tank-replenish"
+    ],
+    [
+      "0.2.0",
+      "7135e186592597ab681a154cf7a22ea6b1821066",
+      "https://github.com/Rahulchaube1/blyx-tank-replenish",
+      "0.3.0",
+      "ba42badc2ebf812f1a7e1c94d1a73385c11efe59",
+      "https://github.com/Blyx-lang-space/blyx-tank-replenish"
     ]
   ],
   "cycle_count": [
@@ -897,6 +1609,14 @@
       "0.1.1",
       "47e51a94c71a6e8f076fef8e7b583b47938dfaf5",
       "https://github.com/Rahulchaube1/blyx-cycle-count"
+    ],
+    [
+      "0.2.0",
+      "921e62d942008149a9521b4920109fbd6a604a7b",
+      "https://github.com/Rahulchaube1/blyx-cycle-count",
+      "0.3.0",
+      "4ef105c9b2cd671ff54fb8703c7b5bdb1c85f6b9",
+      "https://github.com/Blyx-lang-space/blyx-cycle-count"
     ]
   ],
   "drag_capture": [
@@ -907,6 +1627,14 @@
       "0.1.1",
       "c97f57928cd3f117368a5f6524c63aff8f6b234b",
       "https://github.com/Rahulchaube1/blyx-drag-capture"
+    ],
+    [
+      "0.2.0",
+      "f0829817f6d6bb3e6ccdf471711b21b332ebfdd8",
+      "https://github.com/Rahulchaube1/blyx-drag-capture",
+      "0.3.0",
+      "52c22c749e536a695558439c4ebe84b8b3c99c22",
+      "https://github.com/Blyx-lang-space/blyx-drag-capture"
     ]
   ],
   "undo_cursor": [
@@ -917,6 +1645,14 @@
       "0.1.1",
       "98176fc532c99b1a48efa9497672f3b9910116a3",
       "https://github.com/Rahulchaube1/blyx-undo-cursor"
+    ],
+    [
+      "0.2.0",
+      "03a5a8abca6e61de6125a362038f3d987d84c3aa",
+      "https://github.com/Rahulchaube1/blyx-undo-cursor",
+      "0.3.0",
+      "07e5469db4b1b3163a4c016135ec89cc35dba24d",
+      "https://github.com/Blyx-lang-space/blyx-undo-cursor"
     ]
   ],
   "scene_stream": [
@@ -927,6 +1663,14 @@
       "0.1.1",
       "07c98cfb49b0e58cf5cacd10293906e186493ee5",
       "https://github.com/Rahulchaube1/blyx-scene-stream"
+    ],
+    [
+      "0.2.0",
+      "35db8cb1d864e6e5fc7eb23d0d641434bea464ca",
+      "https://github.com/Rahulchaube1/blyx-scene-stream",
+      "0.3.0",
+      "0de2e0701185a4e587bbc0ec3436d477ae8b6be5",
+      "https://github.com/Blyx-lang-space/blyx-scene-stream"
     ]
   ],
   "focus_trap": [
@@ -937,6 +1681,14 @@
       "0.1.1",
       "27f336bdbeb0e849545dfdb5fa30ce3200099bb4",
       "https://github.com/Rahulchaube1/blyx-focus-trap"
+    ],
+    [
+      "0.2.0",
+      "ea92772cd00e9daa7105c80edc00fc2a46df9d62",
+      "https://github.com/Rahulchaube1/blyx-focus-trap",
+      "0.3.0",
+      "3fe0dd545bbcd5e925e644b818a42bfe08196c2f",
+      "https://github.com/Blyx-lang-space/blyx-focus-trap"
     ]
   ],
   "game_rounds": [
@@ -947,6 +1699,14 @@
       "0.1.1",
       "af44976d1c498244c68248daf7bdabdb23b70aa4",
       "https://github.com/Rahulchaube1/blyx-game-rounds"
+    ],
+    [
+      "0.2.0",
+      "531f587802b0339209b0b539f09b78f993d56b6d",
+      "https://github.com/Rahulchaube1/blyx-game-rounds",
+      "0.3.0",
+      "ef39cbc05370a844d5d39c2210a2e62bbfd6ab67",
+      "https://github.com/Blyx-lang-space/blyx-game-rounds"
     ]
   ],
   "device_pairing": [
@@ -957,6 +1717,14 @@
       "0.1.1",
       "48471f2683916c5e56ee0994048bba08228335a2",
       "https://github.com/Rahulchaube1/blyx-device-pairing"
+    ],
+    [
+      "0.2.0",
+      "177db31a359810ee655289734b4dada90c9e8168",
+      "https://github.com/Rahulchaube1/blyx-device-pairing",
+      "0.3.0",
+      "435dc8900ae48f09bb42a54e0129c25e2df1784a",
+      "https://github.com/Blyx-lang-space/blyx-device-pairing"
     ]
   ],
   "offline_drafts": [
@@ -967,6 +1735,14 @@
       "0.1.1",
       "f49355edb5e399ceb97955cdf7a9e2797352b756",
       "https://github.com/Rahulchaube1/blyx-offline-drafts"
+    ],
+    [
+      "0.2.0",
+      "b32aba6647f5e34ee513d20d0bba2a55ddcd8d53",
+      "https://github.com/Rahulchaube1/blyx-offline-drafts",
+      "0.3.0",
+      "8f84b98277b6c53993763c893b91646eb4ea9b59",
+      "https://github.com/Blyx-lang-space/blyx-offline-drafts"
     ]
   ],
   "gesture_hold": [
@@ -977,6 +1753,14 @@
       "0.1.1",
       "1704bdb3fc10914f8a2ef045958fd4529199d8c3",
       "https://github.com/Rahulchaube1/blyx-gesture-hold"
+    ],
+    [
+      "0.2.0",
+      "d4a2ca3c293fc52a38caabf4c3398aebc8837267",
+      "https://github.com/Rahulchaube1/blyx-gesture-hold",
+      "0.3.0",
+      "36b737fe9eebb85c34f3ddad3f4502b0b0baff88",
+      "https://github.com/Blyx-lang-space/blyx-gesture-hold"
     ]
   ],
   "animation_scrub": [
@@ -987,6 +1771,14 @@
       "0.1.1",
       "c43566384d0dc927f86a7dd10099d0711b75f52c",
       "https://github.com/Rahulchaube1/blyx-animation-scrub"
+    ],
+    [
+      "0.2.0",
+      "0ee1b1e950fdf364fff0e296216df8cdb1e9b90a",
+      "https://github.com/Rahulchaube1/blyx-animation-scrub",
+      "0.3.0",
+      "021b7866ec70582fd044b8371b624e7c5f659755",
+      "https://github.com/Blyx-lang-space/blyx-animation-scrub"
     ]
   ],
   "level_checkpoint": [
@@ -997,6 +1789,14 @@
       "0.1.1",
       "173b29a34dcee3181f8740c8a1a6e162c92c5263",
       "https://github.com/Rahulchaube1/blyx-level-checkpoint"
+    ],
+    [
+      "0.2.0",
+      "693ecd6a31c1adcd77d6fe837ecd3da63a39b5eb",
+      "https://github.com/Rahulchaube1/blyx-level-checkpoint",
+      "0.3.0",
+      "eb154f22279f7c0a3ea985c222a05c76fc73002a",
+      "https://github.com/Blyx-lang-space/blyx-level-checkpoint"
     ]
   ],
   "lower_bound_pos": [
@@ -1997,6 +2797,646 @@
       "0.1.1",
       "e37f000b3a94d2426617f692462eb0dc59ee7ca2",
       "https://github.com/Rahulchaube1/blyx-focus-next-enabled"
+    ]
+  ],
+  "albatross": [
+    [
+      "0.3.0",
+      "92726d18a1afef21129c68ca671784e81eec51be",
+      "https://github.com/Rahulchaube1/blyx-albatross",
+      "0.4.0",
+      "91881a2f674712a00546d8d8ff7c5b24b2e7b3d9",
+      "https://github.com/Blyx-lang-space/blyx-albatross"
+    ]
+  ],
+  "avocet": [
+    [
+      "0.2.0",
+      "a8b19d6fcf258fbbafb01b48f7f03d62dbbefbf2",
+      "https://github.com/Rahulchaube1/blyx-avocet",
+      "0.3.0",
+      "24d33aafc56489b7d42b9c807d78086036440925",
+      "https://github.com/Blyx-lang-space/blyx-avocet"
+    ]
+  ],
+  "backtest": [
+    [
+      "0.2.0",
+      "76ec2f6031f8c2dc5ffda8e1f154b820d9af2a1f",
+      "https://github.com/Rahulchaube1/blyx-backtest",
+      "0.3.0",
+      "e1e17e08467b6dd2fbf3c1601053e1a4f933325b",
+      "https://github.com/Blyx-lang-space/blyx-backtest"
+    ]
+  ],
+  "barnowl": [
+    [
+      "0.2.0",
+      "284520989e1164966f68b12f517a7454d7f2cfb4",
+      "https://github.com/Rahulchaube1/blyx-barnowl",
+      "0.3.0",
+      "0005dd2d4f9099f4c90a876af4c06f0abf091621",
+      "https://github.com/Blyx-lang-space/blyx-barnowl"
+    ]
+  ],
+  "bittern": [
+    [
+      "0.2.0",
+      "2bb8439b52f03c758c7cfd87894fca24aabe9e12",
+      "https://github.com/Rahulchaube1/blyx-bittern",
+      "0.3.0",
+      "66d4871a3f1cd5a6e23eba018d6b5c737fa66029",
+      "https://github.com/Blyx-lang-space/blyx-bittern"
+    ]
+  ],
+  "blackbird": [
+    [
+      "0.2.0",
+      "85b1c2688b11ffc6265ffabd2af34bf33db9a115",
+      "https://github.com/Rahulchaube1/blyx-blackbird",
+      "0.3.0",
+      "c5b80b8a2f8150b446fd367ab1d73be1f03397d8",
+      "https://github.com/Blyx-lang-space/blyx-blackbird"
+    ]
+  ],
+  "bowerbird": [
+    [
+      "0.2.0",
+      "760934c5238777a4295888fbf47f75a60f574d22",
+      "https://github.com/Rahulchaube1/blyx-bowerbird",
+      "0.3.0",
+      "8d8344adde0925cc4cbdbbd3c2ec3a1f2b8a8ae1",
+      "https://github.com/Blyx-lang-space/blyx-bowerbird"
+    ]
+  ],
+  "bulbul": [
+    [
+      "0.2.0",
+      "776d9be16147ee67e4216ae576eed8ba66452f82",
+      "https://github.com/Rahulchaube1/blyx-bulbul",
+      "0.3.0",
+      "dd583c55144d466bd0d16b3de2953156d2675aff",
+      "https://github.com/Blyx-lang-space/blyx-bulbul"
+    ]
+  ],
+  "bunting": [
+    [
+      "0.2.0",
+      "496db880a95ce896fc1391efce378ce7e8fa89b3",
+      "https://github.com/Rahulchaube1/blyx-bunting",
+      "0.3.0",
+      "0703bbe3cb107a6fe3e63ca80afabddf2c55b1d8",
+      "https://github.com/Blyx-lang-space/blyx-bunting"
+    ]
+  ],
+  "chaffinch": [
+    [
+      "0.3.0",
+      "9abfd981efba0e17e1244961101145e2a21bc2e0",
+      "https://github.com/Rahulchaube1/blyx-chaffinch",
+      "0.4.0",
+      "ecbddf92823514d3101a1bc2ec0f06c25fc47a4d",
+      "https://github.com/Blyx-lang-space/blyx-chaffinch"
+    ]
+  ],
+  "conformal": [
+    [
+      "0.2.0",
+      "23d06ed3af3b4dc21424a3e1d47f589d67591796",
+      "https://github.com/Rahulchaube1/blyx-conformal",
+      "0.3.0",
+      "4b7c196cc7265dc55f30e896e1ac65afaa740342",
+      "https://github.com/Blyx-lang-space/blyx-conformal"
+    ]
+  ],
+  "cormorant": [
+    [
+      "0.2.0",
+      "2c305af35b969a2aac8a5d8aaab8d75b6f5ce63b",
+      "https://github.com/Rahulchaube1/blyx-cormorant",
+      "0.3.0",
+      "215b6cde2ab506ab381e4181a9af4c47704d52fe",
+      "https://github.com/Blyx-lang-space/blyx-cormorant"
+    ]
+  ],
+  "curlew": [
+    [
+      "0.2.0",
+      "337efebf58ee5f1a4e4287f86fff25b8b4833f48",
+      "https://github.com/Rahulchaube1/blyx-curlew",
+      "0.3.0",
+      "a7f3075e7feb976b8ad17bcfc8e25c675aeeed8d",
+      "https://github.com/Blyx-lang-space/blyx-curlew"
+    ]
+  ],
+  "dipper": [
+    [
+      "0.2.0",
+      "7328a749a5f4f65cf8336f8a184281de994739c4",
+      "https://github.com/Rahulchaube1/blyx-dipper",
+      "0.3.0",
+      "11b8324cfcdbf04cd88194eb7b71090adcc61868",
+      "https://github.com/Blyx-lang-space/blyx-dipper"
+    ]
+  ],
+  "dunlin": [
+    [
+      "0.2.0",
+      "05201f5735217ae479d2d861b973bbd3bc007491",
+      "https://github.com/Rahulchaube1/blyx-dunlin",
+      "0.3.0",
+      "39701b67f6329a5f9280dcc2878fe85fbd81ed2c",
+      "https://github.com/Blyx-lang-space/blyx-dunlin"
+    ]
+  ],
+  "egret": [
+    [
+      "0.2.0",
+      "3e7c15d2797967b60349798ac52c723d5f52f18b",
+      "https://github.com/Rahulchaube1/blyx-egret",
+      "0.3.0",
+      "f266ecbabea4b98e3582192dfa5465d4f7bf5e65",
+      "https://github.com/Blyx-lang-space/blyx-egret"
+    ]
+  ],
+  "fantail": [
+    [
+      "0.2.0",
+      "73c92d0529aac441fd9561581b2eb51cb4d80431",
+      "https://github.com/Rahulchaube1/blyx-fantail",
+      "0.3.0",
+      "1c168a2e113953c36bccbdc71212c5d8b65d75d6",
+      "https://github.com/Blyx-lang-space/blyx-fantail"
+    ]
+  ],
+  "flamingo": [
+    [
+      "0.2.0",
+      "638f3b687581b8e0b648f0ea8ad4cc0c8e09d959",
+      "https://github.com/Rahulchaube1/blyx-flamingo",
+      "0.3.0",
+      "36c15cd860259181e2fc7441cb1b93694ab9023a",
+      "https://github.com/Blyx-lang-space/blyx-flamingo"
+    ]
+  ],
+  "fulmar": [
+    [
+      "0.2.0",
+      "a1c51ac4c98f520463de376ae14d2249e61f6472",
+      "https://github.com/Rahulchaube1/blyx-fulmar",
+      "0.3.0",
+      "fae834ee6b2496fccea2cebb225129ec9396f50b",
+      "https://github.com/Blyx-lang-space/blyx-fulmar"
+    ]
+  ],
+  "grebe": [
+    [
+      "0.2.0",
+      "28f35d003bb2c4ba199b5365d060969d4f291acb",
+      "https://github.com/Rahulchaube1/blyx-grebe",
+      "0.3.0",
+      "81efe9fb1d489023fe07ae43da6f3a8fc2a98828",
+      "https://github.com/Blyx-lang-space/blyx-grebe"
+    ]
+  ],
+  "harrier": [
+    [
+      "0.2.0",
+      "144d8fbed974a1a780b3a060ebf8e7ee83a782f3",
+      "https://github.com/Rahulchaube1/blyx-harrier",
+      "0.3.0",
+      "36ba72f4fa8aa289854d6ecd5f6ebe1be4702b66",
+      "https://github.com/Blyx-lang-space/blyx-harrier"
+    ]
+  ],
+  "heron": [
+    [
+      "0.2.0",
+      "ec3a43e6a1c7eb5425b32fe973f22463eaead348",
+      "https://github.com/Rahulchaube1/blyx-heron",
+      "0.3.0",
+      "8e89ae2a5e60f0b666e33d56e593b2c0281b2055",
+      "https://github.com/Blyx-lang-space/blyx-heron"
+    ]
+  ],
+  "hoopoe": [
+    [
+      "0.2.0",
+      "973a0488335ef73c548a77a6aefe665c7c2c223c",
+      "https://github.com/Rahulchaube1/blyx-hoopoe",
+      "0.3.0",
+      "e2c1ffa4283fa1b2baeebd8a35f7c4bb9ecc4247",
+      "https://github.com/Blyx-lang-space/blyx-hoopoe"
+    ]
+  ],
+  "ibis": [
+    [
+      "0.2.0",
+      "d1e87745b423ed842ce3217e34ce6e94656981e8",
+      "https://github.com/Rahulchaube1/blyx-ibis",
+      "0.3.0",
+      "76baee2d85317d98dc4ce3ebf03a79ff612f2455",
+      "https://github.com/Blyx-lang-space/blyx-ibis"
+    ]
+  ],
+  "jacana": [
+    [
+      "0.2.0",
+      "9a134e990d3dfbe798c5fd33c2fdf799ea74bcb9",
+      "https://github.com/Rahulchaube1/blyx-jacana",
+      "0.3.0",
+      "f537bc4345debc631d051afcfab27fdadffd6e06",
+      "https://github.com/Blyx-lang-space/blyx-jacana"
+    ]
+  ],
+  "kestrel": [
+    [
+      "0.2.0",
+      "7a3ab24a10bab7d9b4b4610acf45a410a9940835",
+      "https://github.com/Rahulchaube1/blyx-kestrel",
+      "0.3.0",
+      "56a81a37f1984f416a3d85a3067d4672d2fb3271",
+      "https://github.com/Blyx-lang-space/blyx-kestrel"
+    ]
+  ],
+  "kinglet": [
+    [
+      "0.3.0",
+      "01c3882a386653cb3e40c806e57202baaf4be5d9",
+      "https://github.com/Rahulchaube1/blyx-kinglet",
+      "0.4.0",
+      "5844950b02c7a8ccd2e89cc7d86b715fed27257c",
+      "https://github.com/Blyx-lang-space/blyx-kinglet"
+    ]
+  ],
+  "lapwing": [
+    [
+      "0.2.0",
+      "8dd76a074d4ea1392877a3a6b2a4679435ca6738",
+      "https://github.com/Rahulchaube1/blyx-lapwing",
+      "0.3.0",
+      "b23d0fd92e0258ed75bc2df5e4ce13d0abfddb7a",
+      "https://github.com/Blyx-lang-space/blyx-lapwing"
+    ]
+  ],
+  "linearfit": [
+    [
+      "0.3.0",
+      "db6f9307d8e1b3c461e3b89b72e24a02b5f49077",
+      "https://github.com/Rahulchaube1/blyx-linearfit",
+      "0.4.0",
+      "301ebcac257bc392a9c2b5ff2dbe68246d97c7fe",
+      "https://github.com/Blyx-lang-space/blyx-linearfit"
+    ]
+  ],
+  "linnet": [
+    [
+      "0.2.0",
+      "48e98bafe643428872fa04cefd54324b437eb5dc",
+      "https://github.com/Rahulchaube1/blyx-linnet",
+      "0.3.0",
+      "f042a3c7393b9d0d20f10bf0a4e1e86cc0d1efa9",
+      "https://github.com/Blyx-lang-space/blyx-linnet"
+    ]
+  ],
+  "magpie": [
+    [
+      "0.2.0",
+      "d3c35a234c713abed7ada8e372b17ca846069501",
+      "https://github.com/Rahulchaube1/blyx-magpie",
+      "0.3.0",
+      "16195822c6c63d81bdf7636b128a0471ea23ec14",
+      "https://github.com/Blyx-lang-space/blyx-magpie"
+    ]
+  ],
+  "martin": [
+    [
+      "0.2.0",
+      "860451e83e323b4c0ee330bd0a9e58fd66da7d69",
+      "https://github.com/Rahulchaube1/blyx-martin",
+      "0.3.0",
+      "13a1a2745d0cdca2134addb927271ef59f6a5457",
+      "https://github.com/Blyx-lang-space/blyx-martin"
+    ]
+  ],
+  "merganser": [
+    [
+      "0.2.0",
+      "47e49b48140c7b0f2b079362da9b165a03c24963",
+      "https://github.com/Rahulchaube1/blyx-merganser",
+      "0.3.0",
+      "a8101d4eb0d76773eea8765db2c6109fd64b1dea",
+      "https://github.com/Blyx-lang-space/blyx-merganser"
+    ]
+  ],
+  "modelgate": [
+    [
+      "0.2.0",
+      "e6decc8d23eab6453121bf7e29abf8594061a9d9",
+      "https://github.com/Rahulchaube1/blyx-modelgate",
+      "0.3.0",
+      "f15ce65f701a2540760affd142c8dca1aba4ab73",
+      "https://github.com/Blyx-lang-space/blyx-modelgate"
+    ]
+  ],
+  "nightingale": [
+    [
+      "0.2.0",
+      "d9d0edb7fa6583fc4f87fcd90c0d9914c255e228",
+      "https://github.com/Rahulchaube1/blyx-nightingale",
+      "0.3.0",
+      "de5f491ef86f13826905f7f113dd0cb2badda86c",
+      "https://github.com/Blyx-lang-space/blyx-nightingale"
+    ]
+  ],
+  "nuthatch": [
+    [
+      "0.2.0",
+      "a44516eff2bb3871d9441423ae91e67f372bd276",
+      "https://github.com/Rahulchaube1/blyx-nuthatch",
+      "0.3.0",
+      "aaaf51cc0eaaa3d98a070d1ac647242f65dcb277",
+      "https://github.com/Blyx-lang-space/blyx-nuthatch"
+    ]
+  ],
+  "oriole": [
+    [
+      "0.2.0",
+      "125da8fdf6d0cc51c988fba3fb87c2ddfa25233c",
+      "https://github.com/Rahulchaube1/blyx-oriole",
+      "0.3.0",
+      "0466eb330b657806ce1a09429e127f02b656a7f8",
+      "https://github.com/Blyx-lang-space/blyx-oriole"
+    ]
+  ],
+  "osprey": [
+    [
+      "0.2.0",
+      "4cc612822ec4fde53455ee8d79a6d146b3c7883d",
+      "https://github.com/Rahulchaube1/blyx-osprey",
+      "0.3.0",
+      "61d22c21159e125692c961407b1bd614fae1d85d",
+      "https://github.com/Blyx-lang-space/blyx-osprey"
+    ]
+  ],
+  "pelican": [
+    [
+      "0.2.0",
+      "96a384de6b63b1b290e187976dd8e54839e5b6d5",
+      "https://github.com/Rahulchaube1/blyx-pelican",
+      "0.3.0",
+      "7bc63debd54e095b274762cf54f3826b36f854b6",
+      "https://github.com/Blyx-lang-space/blyx-pelican"
+    ]
+  ],
+  "petrel": [
+    [
+      "0.2.0",
+      "10930860d386acca6d26bcd5e382f200bf15a5b3",
+      "https://github.com/Rahulchaube1/blyx-petrel",
+      "0.3.0",
+      "293dd3bcc15ba71e48770a71a38114880dc142ab",
+      "https://github.com/Blyx-lang-space/blyx-petrel"
+    ]
+  ],
+  "pintail": [
+    [
+      "0.2.0",
+      "0bff40f619b527714432b78c38f42b44de557096",
+      "https://github.com/Rahulchaube1/blyx-pintail",
+      "0.3.0",
+      "f41fe354033728397d2454abc05273a679635838",
+      "https://github.com/Blyx-lang-space/blyx-pintail"
+    ]
+  ],
+  "pipit": [
+    [
+      "0.2.0",
+      "05b5512d0f2fdb7e69c561609dc42e7143da838c",
+      "https://github.com/Rahulchaube1/blyx-pipit",
+      "0.3.0",
+      "706a7816e87fc5554fa1699413c5d75b6a1b5c72",
+      "https://github.com/Blyx-lang-space/blyx-pipit"
+    ]
+  ],
+  "plover": [
+    [
+      "0.2.0",
+      "8d4a4b3b6b031a9d92999e9e67665e793abe9089",
+      "https://github.com/Rahulchaube1/blyx-plover",
+      "0.3.0",
+      "39d4b492aa3a50e9e36cb162c30f97c2d6b94294",
+      "https://github.com/Blyx-lang-space/blyx-plover"
+    ]
+  ],
+  "quail": [
+    [
+      "0.2.0",
+      "35b97e13b3c969bf996063721ca92224dcb16fa8",
+      "https://github.com/Rahulchaube1/blyx-quail",
+      "0.3.0",
+      "7fe42b6e99872bb128e6f83a7e13a4af79935226",
+      "https://github.com/Blyx-lang-space/blyx-quail"
+    ]
+  ],
+  "raven": [
+    [
+      "0.2.0",
+      "bd9aa2f890d78ffeb0be4a4a562bb540fb6417d0",
+      "https://github.com/Rahulchaube1/blyx-raven",
+      "0.3.0",
+      "8e54406e9359ac21f89537b0dc29a5b3b86e365f",
+      "https://github.com/Blyx-lang-space/blyx-raven"
+    ]
+  ],
+  "redstart": [
+    [
+      "0.2.0",
+      "a3e7c10b6f4b9bc1dc39d372bafa5e12da9e96e3",
+      "https://github.com/Rahulchaube1/blyx-redstart",
+      "0.3.0",
+      "087768b04abc75af07464a30d3e4a1a7a84b536f",
+      "https://github.com/Blyx-lang-space/blyx-redstart"
+    ]
+  ],
+  "residualwatch": [
+    [
+      "0.2.0",
+      "25015e2b495e8bd0d41d71175c8ac4d3626293a6",
+      "https://github.com/Rahulchaube1/blyx-residualwatch",
+      "0.3.0",
+      "b22cfe31e7c6c7a3dd1bb11a56637c91d6070985",
+      "https://github.com/Blyx-lang-space/blyx-residualwatch"
+    ]
+  ],
+  "robin": [
+    [
+      "0.2.0",
+      "b169ee3098ffd1e930692e29a91c7118fe774f9a",
+      "https://github.com/Rahulchaube1/blyx-robin",
+      "0.3.0",
+      "eb12201db9a100c58cde3e4261a9446dd97e37b6",
+      "https://github.com/Blyx-lang-space/blyx-robin"
+    ]
+  ],
+  "sanderling": [
+    [
+      "0.2.0",
+      "6fb57006b5e9c31e708196718fcc11720f424367",
+      "https://github.com/Rahulchaube1/blyx-sanderling",
+      "0.3.0",
+      "84db427be58d4158e87a9d71cfe0f52cfafcce0e",
+      "https://github.com/Blyx-lang-space/blyx-sanderling"
+    ]
+  ],
+  "sandpiper": [
+    [
+      "0.2.0",
+      "a752b0a43d4261ae7953b831634fa49113a7dfc3",
+      "https://github.com/Rahulchaube1/blyx-sandpiper",
+      "0.3.0",
+      "d7204ea2f7582ea09b7ba72ab772b715a346a5bd",
+      "https://github.com/Blyx-lang-space/blyx-sandpiper"
+    ]
+  ],
+  "shrike": [
+    [
+      "0.2.0",
+      "ecbb12a0febef383676da480ba8d9fb0facc8a1a",
+      "https://github.com/Rahulchaube1/blyx-shrike",
+      "0.3.0",
+      "355ed50b87affb309348bd9242717ffc04669bb5",
+      "https://github.com/Blyx-lang-space/blyx-shrike"
+    ]
+  ],
+  "siskin": [
+    [
+      "0.2.0",
+      "4bfb2e5a7eeca32686bfee2b3871b49e99174664",
+      "https://github.com/Rahulchaube1/blyx-siskin",
+      "0.3.0",
+      "5e542dc46d2e4097877854f2226d9b4c202ebda0",
+      "https://github.com/Blyx-lang-space/blyx-siskin"
+    ]
+  ],
+  "skimmer": [
+    [
+      "0.2.0",
+      "6a53e5536a2f9f0f92895853a08d021a8021b098",
+      "https://github.com/Rahulchaube1/blyx-skimmer",
+      "0.3.0",
+      "e154b9df336736b2dd416f5095a986cd576967a9",
+      "https://github.com/Blyx-lang-space/blyx-skimmer"
+    ]
+  ],
+  "spoonbill": [
+    [
+      "0.2.0",
+      "7adfa41f9268bb8d76c29e708b62ac4e6a22b7f5",
+      "https://github.com/Rahulchaube1/blyx-spoonbill",
+      "0.3.0",
+      "1b8b011dd2d30827f74708dde18f48fab9027dcd",
+      "https://github.com/Blyx-lang-space/blyx-spoonbill"
+    ]
+  ],
+  "starling": [
+    [
+      "0.2.0",
+      "2a38bc7035d686f6ee77b196822ccc6310a0ac13",
+      "https://github.com/Rahulchaube1/blyx-starling",
+      "0.3.0",
+      "b569d380fdbe24298f5ab3209c2659257c6ceb74",
+      "https://github.com/Blyx-lang-space/blyx-starling"
+    ]
+  ],
+  "swallow": [
+    [
+      "0.2.0",
+      "5f724c4ad194c4a5392981cedcbdad4d0c347b1b",
+      "https://github.com/Rahulchaube1/blyx-swallow",
+      "0.3.0",
+      "bb0a1ead1c7985a8ef206a248ccf408533619311",
+      "https://github.com/Blyx-lang-space/blyx-swallow"
+    ]
+  ],
+  "swiftlet": [
+    [
+      "0.2.0",
+      "77504339e58e232c6779911a97aa2711137eaef4",
+      "https://github.com/Rahulchaube1/blyx-swiftlet",
+      "0.3.0",
+      "d2914a62d4e4719443056e325dafddf446d14eef",
+      "https://github.com/Blyx-lang-space/blyx-swiftlet"
+    ]
+  ],
+  "tanager": [
+    [
+      "0.2.0",
+      "40baed195a7093e5f22db807d6f38a4865af3222",
+      "https://github.com/Rahulchaube1/blyx-tanager",
+      "0.3.0",
+      "53e317f37c8a0af17943026df3d25978d73b93a1",
+      "https://github.com/Blyx-lang-space/blyx-tanager"
+    ]
+  ],
+  "towhee": [
+    [
+      "0.2.0",
+      "40ca3faef6141fe4059202178d1118d675236590",
+      "https://github.com/Rahulchaube1/blyx-towhee",
+      "0.3.0",
+      "b160eb431ad080db6a41075e16fbc02f93f3af86",
+      "https://github.com/Blyx-lang-space/blyx-towhee"
+    ]
+  ],
+  "turnstone": [
+    [
+      "0.2.0",
+      "1c6242cd84c4ac5fe79ad87cdfd27fe3b380bc29",
+      "https://github.com/Rahulchaube1/blyx-turnstone",
+      "0.3.0",
+      "64396b28e2b11681fd0301ade006c90d9940a596",
+      "https://github.com/Blyx-lang-space/blyx-turnstone"
+    ]
+  ],
+  "warbler": [
+    [
+      "0.2.0",
+      "d892e8d9d061edaa8c3fd7b58e1a916d41116941",
+      "https://github.com/Rahulchaube1/blyx-warbler",
+      "0.3.0",
+      "f1401bea43a91eb81a21854e229a04a572f273a7",
+      "https://github.com/Blyx-lang-space/blyx-warbler"
+    ]
+  ],
+  "waxwing": [
+    [
+      "0.2.0",
+      "b1849cb0be408974fa8f28e12b1c00b64e28ee09",
+      "https://github.com/Rahulchaube1/blyx-waxwing",
+      "0.3.0",
+      "a73bc7892922791a15d05ebd7fb5c941c973ede4",
+      "https://github.com/Blyx-lang-space/blyx-waxwing"
+    ]
+  ],
+  "weaver": [
+    [
+      "0.2.0",
+      "4014d8326366cc4b5fe3a3f258f7c05cc15b481a",
+      "https://github.com/Rahulchaube1/blyx-weaver",
+      "0.3.0",
+      "b979c841d783636f8ca28acc87f1fe4d9a0d6aee",
+      "https://github.com/Blyx-lang-space/blyx-weaver"
+    ]
+  ],
+  "wren": [
+    [
+      "0.2.0",
+      "33f6ff347f1e4596dce7680ce9802b7c65498404",
+      "https://github.com/Rahulchaube1/blyx-wren",
+      "0.3.0",
+      "49e3096109b1c4224b8ebf1c13d38319881e05c2",
+      "https://github.com/Blyx-lang-space/blyx-wren"
     ]
   ]
 }

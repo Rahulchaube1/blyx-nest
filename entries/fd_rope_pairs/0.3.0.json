@@ -1,0 +1,14 @@
+{
+  "slug": "fd_rope_pairs",
+  "version": "0.3.0",
+  "module": "rope_pairs",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck rope-pairs",
+  "description": "Rotate even and odd feature pairs with supplied sine and cosine tables and backpropagate to the input pair.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_rope_pairs",
+  "sha256": "e76cb84f6e3848ab450e9ea165216ec83010f92b6b2221f86582189ad615d7f7",
+  "size": 44937
+}

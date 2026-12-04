@@ -1,0 +1,14 @@
+{
+  "slug": "embedding_reindex",
+  "version": "0.3.0",
+  "module": "embedding_reindex",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-embedding-reindex",
+  "commit": "3444e5968105b6e330d6f0852ad551f7e7f4c7f1",
+  "title": "Embedding Reindex",
+  "description": "Build and verify a new embedding index without routing queries to partially ingested vectors.",
+  "license": "MIT",
+  "sourceDir": "vendor/embedding_reindex",
+  "sha256": "86cc261855abcf90905ae9208cc114fc8c96625ff1e74f81fa600699e96838f7",
+  "size": 60037
+}

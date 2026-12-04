@@ -1,0 +1,13 @@
+{
+  "slug": "sandpiper",
+  "version": "0.3.0",
+  "module": "sandpiper",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-sandpiper",
+  "commit": "d7204ea2f7582ea09b7ba72ab772b715a346a5bd",
+  "title": "Sandpiper",
+  "description": "Schedule a deterministic redelivery after both lease expiry and retry backoff.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "6363eee1787542fff6c0355e998e6c0d5cc7ba352f5b583a3d2227558cb30cd6",
+  "size": 91254
+}

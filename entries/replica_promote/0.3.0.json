@@ -1,0 +1,14 @@
+{
+  "slug": "replica_promote",
+  "version": "0.3.0",
+  "module": "replica_promote",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-replica-promote",
+  "commit": "53948c492352b382c943f55499a6b4c1339bb919",
+  "title": "Replica Promote",
+  "description": "Fence a replica promotion against its required log offset before announcing a new primary.",
+  "license": "MIT",
+  "sourceDir": "vendor/replica_promote",
+  "sha256": "93a9e6e067882f61e4d372efbd282885249bf5ea3da975744170447973f09523",
+  "size": 35988
+}

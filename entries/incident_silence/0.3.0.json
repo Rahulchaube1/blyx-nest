@@ -1,0 +1,14 @@
+{
+  "slug": "incident_silence",
+  "version": "0.3.0",
+  "module": "incident_silence",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-incident-silence",
+  "commit": "703faf25411b3e3b8a00d0f4ba6352c6f06b7a58",
+  "title": "Incident Silence",
+  "description": "Suppress repeated notifications until a quiet period expires while allowing severity escalation.",
+  "license": "MIT",
+  "sourceDir": "vendor/incident_silence",
+  "sha256": "6dc61339ce1ac3973c74f896771ba30c724333951f6fe1934c7d2dba454d0b81",
+  "size": 54789
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "swallow",
+  "version": "0.3.0",
+  "module": "swallow",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-swallow",
+  "commit": "bb0a1ead1c7985a8ef206a248ccf408533619311",
+  "title": "Swallow",
+  "description": "Validate an exported payload's declared spans and checksum, then locate a byte.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "304d3fd6fb67422c2b243dde3346d60ebfbfd4df0b6b2d4357130d72d49e0062",
+  "size": 75606
+}

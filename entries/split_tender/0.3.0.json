@@ -1,0 +1,14 @@
+{
+  "slug": "split_tender",
+  "version": "0.3.0",
+  "module": "split_tender",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-split-tender",
+  "commit": "1cdb7553dc92a3916605a549b6e9a902555913c0",
+  "title": "Split Tender",
+  "description": "Collect installments in minor units and prevent capture above the outstanding order balance.",
+  "license": "MIT",
+  "sourceDir": "vendor/split_tender",
+  "sha256": "4ee52524fbb5b552b2c3fe45aea6c459d849001ffa5b975ada7d3f9d95159792",
+  "size": 43266
+}

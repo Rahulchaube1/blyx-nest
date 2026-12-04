@@ -1,0 +1,14 @@
+{
+  "slug": "mail_merge_batch",
+  "version": "0.3.0",
+  "module": "mail_merge_batch",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-mail-merge-batch",
+  "commit": "b5230c64693ae1dd2f8177c309696ca31ed438b2",
+  "title": "Mail Merge Batch",
+  "description": "Track unsent records through merge, exclusion and validated spooling of an output batch.",
+  "license": "MIT",
+  "sourceDir": "vendor/mail_merge_batch",
+  "sha256": "39c90f5d41aeed9a5ba59a263844942d23413482cb2ca39aae7186c1e755e087",
+  "size": 39711
+}

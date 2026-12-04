@@ -1,0 +1,14 @@
+{
+  "slug": "gradient_barrier",
+  "version": "0.3.0",
+  "module": "gradient_barrier",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-gradient-barrier",
+  "commit": "4b06cfcb5258e60d4c1f9e6c44db1d887988bff3",
+  "title": "Gradient Barrier",
+  "description": "Coordinate a fixed count of host-deduplicated gradient contributions before a single optimizer step.",
+  "license": "MIT",
+  "sourceDir": "vendor/gradient_barrier",
+  "sha256": "ea8ccd22060466dfedd2854b162d6f1e33a3717a0c92e2da9f23b33e23deb0de",
+  "size": 43094
+}

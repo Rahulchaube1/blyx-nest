@@ -1,0 +1,13 @@
+{
+  "slug": "petrel",
+  "version": "0.3.0",
+  "module": "petrel",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-petrel",
+  "commit": "293dd3bcc15ba71e48770a71a38114880dc142ab",
+  "title": "Petrel",
+  "description": "Admit an immediate charge or report the wait a request can afford.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "8b7b2d9292078040be4aa023c340426a49d988356ab05e6c35c8916bfec1de58",
+  "size": 92413
+}

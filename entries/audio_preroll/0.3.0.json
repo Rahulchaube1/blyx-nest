@@ -1,0 +1,14 @@
+{
+  "slug": "audio_preroll",
+  "version": "0.3.0",
+  "module": "audio_preroll",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-audio-preroll",
+  "commit": "a3dbaedf6b5ba5a1a8a6f6d582a128e266c73b84",
+  "title": "Audio Preroll",
+  "description": "Prime a playback buffer and recover from underrun without emitting premature play commands.",
+  "license": "MIT",
+  "sourceDir": "vendor/audio_preroll",
+  "sha256": "2d2cbab8374cd2f72c6c39086315a27278169106a92811969fac15ebd5a86d12",
+  "size": 35368
+}

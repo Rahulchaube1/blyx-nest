@@ -1,0 +1,14 @@
+{
+  "slug": "tile_pyramid",
+  "version": "0.3.0",
+  "module": "tile_pyramid",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-tile-pyramid",
+  "commit": "bbd1c0e6580e9cfe5649ef4e47b262ee7c709c44",
+  "title": "Tile Pyramid",
+  "description": "Publish pyramid levels in descending zoom order and close only after zoom zero is complete.",
+  "license": "MIT",
+  "sourceDir": "vendor/tile_pyramid",
+  "sha256": "d70f7f5d72668d90353e33cdf88d577cdbb1b6c945ee025e15f065659c2a1aec",
+  "size": 49201
+}

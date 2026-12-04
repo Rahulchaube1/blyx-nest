@@ -1,0 +1,14 @@
+{
+  "slug": "fd_brier_fit",
+  "version": "0.3.0",
+  "module": "brier_fit",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck brier-fit",
+  "description": "Score binary probability calibration from logits with the Brier loss and its chain-rule gradient.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_brier_fit",
+  "sha256": "3a70b0a44e90e7cb2e6d649d38e7f5446ee79c6c53062dff19cb44a17cfe5200",
+  "size": 47465
+}

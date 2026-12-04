@@ -1,0 +1,14 @@
+{
+  "slug": "deadletter_replay",
+  "version": "0.3.0",
+  "module": "deadletter_replay",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-deadletter-replay",
+  "commit": "062fe86ca0a4434ad0e085cdf86e108da56fc109",
+  "title": "Deadletter Replay",
+  "description": "Replay a dead-letter batch with an explicit per-message attempt budget and manual escalation.",
+  "license": "MIT",
+  "sourceDir": "vendor/deadletter_replay",
+  "sha256": "b7101cbe525e8ce18fc2a5487dad902641f3a0c61294e8c30549fa467322d2ac",
+  "size": 40525
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "raven",
+  "version": "0.3.0",
+  "module": "raven",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-raven",
+  "commit": "8e54406e9359ac21f89537b0dc29a5b3b86e365f",
+  "title": "Raven",
+  "description": "Budget a bounded log buffer while preserving higher-severity events first.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "15074e693c323c46a2415ad0232c0eb573377d3cb4f23995a8a6c80df833add1",
+  "size": 101670
+}

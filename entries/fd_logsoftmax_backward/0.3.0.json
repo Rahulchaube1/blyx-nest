@@ -1,0 +1,14 @@
+{
+  "slug": "fd_logsoftmax_backward",
+  "version": "0.3.0",
+  "module": "logsoftmax_backward",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck logsoftmax-backward",
+  "description": "Compute stable log probabilities and propagate an upstream derivative through row log-softmax.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_logsoftmax_backward",
+  "sha256": "56e46fce6e0d10b8e1520e5986693e3bb8af86bb6687ad82987a1deab4d1374d",
+  "size": 51385
+}

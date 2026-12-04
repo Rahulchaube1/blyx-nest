@@ -1,0 +1,14 @@
+{
+  "slug": "backorder_fill",
+  "version": "0.3.0",
+  "module": "backorder_fill",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-backorder-fill",
+  "commit": "651ff9dcc7464e533cfd82fabb63adebc6ce0d0b",
+  "title": "Backorder Fill",
+  "description": "Release a backordered line only after cumulative inbound receipts satisfy its shortage.",
+  "license": "MIT",
+  "sourceDir": "vendor/backorder_fill",
+  "sha256": "7f4ad7cd6cc90ff1dc534028e4627ea9cb31141c389be55d50e76af24eab5053",
+  "size": 54922
+}

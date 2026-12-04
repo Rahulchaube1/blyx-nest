@@ -1,0 +1,14 @@
+{
+  "slug": "fd_rmsnorm_backward",
+  "version": "0.3.0",
+  "module": "rmsnorm_backward",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck rmsnorm-backward",
+  "description": "Apply row RMS normalization with per-feature gain and return the input gradient and per-row gain contribution.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_rmsnorm_backward",
+  "sha256": "6f286b6025b897cb69e4ac7472cfad64a8923715b0c4eff2b397d6937356fdaf",
+  "size": 74072
+}

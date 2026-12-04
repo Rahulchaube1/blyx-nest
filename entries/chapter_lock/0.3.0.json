@@ -1,0 +1,14 @@
+{
+  "slug": "chapter_lock",
+  "version": "0.3.0",
+  "module": "chapter_lock",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-chapter-lock",
+  "commit": "fa4ea336a945ab9e0297f7aa2b4dc97420c3b831",
+  "title": "Chapter Lock",
+  "description": "Prevent a book export from racing a new chapter edit by sealing a numbered manuscript snapshot.",
+  "license": "MIT",
+  "sourceDir": "vendor/chapter_lock",
+  "sha256": "c00c7eb5970912a91cdd05e7f6d45bd4f86ff094fdcfc6aa6b5837ac945f21e6",
+  "size": 65145
+}

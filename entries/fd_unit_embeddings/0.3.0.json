@@ -1,0 +1,14 @@
+{
+  "slug": "fd_unit_embeddings",
+  "version": "0.3.0",
+  "module": "unit_embeddings",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck unit-embeddings",
+  "description": "Normalize retrieval embeddings to near-unit length and differentiate a row objective through the normalization.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_unit_embeddings",
+  "sha256": "e4155b9d707747c1d2d60717816be4968db07be32857ca5b63f5d866b9762a7c",
+  "size": 43244
+}

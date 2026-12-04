@@ -1,0 +1,14 @@
+{
+  "slug": "newsletter_proof",
+  "version": "0.3.0",
+  "module": "newsletter_proof",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-newsletter-proof",
+  "commit": "c53138d615aae10d2202f3b86e31b1b136b98fb9",
+  "title": "Newsletter Proof",
+  "description": "Invalidate a newsletter proof after a revision and bind the send request to the approved proof.",
+  "license": "MIT",
+  "sourceDir": "vendor/newsletter_proof",
+  "sha256": "1d204326250ea5abbe2d01d8da2183b769e5b774eb0d2d3285f3dc178a70e725",
+  "size": 46353
+}

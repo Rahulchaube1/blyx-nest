@@ -1,0 +1,13 @@
+{
+  "slug": "residualwatch",
+  "version": "0.3.0",
+  "module": "residualwatch",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-residualwatch",
+  "commit": "b22cfe31e7c6c7a3dd1bb11a56637c91d6070985",
+  "title": "ResidualWatch",
+  "description": "Monitor prediction drift by detecting sustained upward or downward changes in errors against a frozen reference period.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "0c008a138d98dd5a74307dce7a981efe1549a702147764d997a1fcf737a08b2b",
+  "size": 99652
+}

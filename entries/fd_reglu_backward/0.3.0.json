@@ -1,0 +1,14 @@
+{
+  "slug": "fd_reglu_backward",
+  "version": "0.3.0",
+  "module": "reglu_backward",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck reglu-backward",
+  "description": "Route feed-forward activations through a ReLU gate. At a zero gate choose the zero subgradient.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_reglu_backward",
+  "sha256": "f36d9467126bc267a43600bec126d8631d366608b871fd967ffb97ab601adda2",
+  "size": 53930
+}

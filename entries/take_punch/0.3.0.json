@@ -1,0 +1,14 @@
+{
+  "slug": "take_punch",
+  "version": "0.3.0",
+  "module": "take_punch",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-take-punch",
+  "commit": "edb6e3cdb3d6e151d55f0254e8a5e66cb5ac7cfe",
+  "title": "Take Punch",
+  "description": "Punch a recording in and out on a monotonic sample clock and retain the captured duration.",
+  "license": "MIT",
+  "sourceDir": "vendor/take_punch",
+  "sha256": "6e4a13c5a1cb9a0d9c2db6a51e35316438659cbc5d43d48e4f973dac57f217cd",
+  "size": 33270
+}

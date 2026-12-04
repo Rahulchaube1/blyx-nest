@@ -1,0 +1,14 @@
+{
+  "slug": "fd_guidance_mix",
+  "version": "0.3.0",
+  "module": "guidance_mix",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck guidance-mix",
+  "description": "Apply classifier-free guidance and report the RMS size of the conditional correction relative to the unconditional prediction.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_guidance_mix",
+  "sha256": "7c4671746800d94943c1aa5475d13685f53aabb75654ba7a528c2ee5c08ad895",
+  "size": 40044
+}

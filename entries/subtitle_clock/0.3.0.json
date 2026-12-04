@@ -1,0 +1,14 @@
+{
+  "slug": "subtitle_clock",
+  "version": "0.3.0",
+  "module": "subtitle_clock",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-subtitle-clock",
+  "commit": "c85763a7a1fef7eab20401eaac8ebef5b7b52db8",
+  "title": "Subtitle Clock",
+  "description": "Accept nonoverlapping cues in timestamp order and mark the last closed cue for export.",
+  "license": "MIT",
+  "sourceDir": "vendor/subtitle_clock",
+  "sha256": "377bf17bf5ac7df9cbd5c151e849fa62aadeec30fab52f91e612267dee44ce76",
+  "size": 60386
+}

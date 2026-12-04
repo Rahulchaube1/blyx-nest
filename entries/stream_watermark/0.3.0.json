@@ -1,0 +1,14 @@
+{
+  "slug": "stream_watermark",
+  "version": "0.3.0",
+  "module": "stream_watermark",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-stream-watermark",
+  "commit": "329e487b03a39142fd8d1c74f872c682c0a79d99",
+  "title": "Stream Watermark",
+  "description": "Advance an event-time watermark monotonically and route late arrivals for correction.",
+  "license": "MIT",
+  "sourceDir": "vendor/stream_watermark",
+  "sha256": "17c48fb3884660847ee022dadd186b4bc94dc45915601c85f881338eeb582658",
+  "size": 43927
+}

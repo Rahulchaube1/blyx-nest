@@ -1,0 +1,14 @@
+{
+  "slug": "gesture_hold",
+  "version": "0.3.0",
+  "module": "gesture_hold",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-gesture-hold",
+  "commit": "36b737fe9eebb85c34f3ddad3f4502b0b0baff88",
+  "title": "Gesture Hold",
+  "description": "Recognize a long press on a logical clock and suppress it after sufficient movement or early release.",
+  "license": "MIT",
+  "sourceDir": "vendor/gesture_hold",
+  "sha256": "329cce1226e3bd5a76a14d4e3cabf7a5c1fb52a43b166b5b5de6fd0d4d04a76e",
+  "size": 51827
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "fd_adagrad_step",
+  "version": "0.3.0",
+  "module": "adagrad_step",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck adagrad-step",
+  "description": "Accumulate squared gradients and normalize each parameter update by its own history.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_adagrad_step",
+  "sha256": "00f7539f682a88cd51671521b71b912a19237178746e8a6bb30e0f27c9a04a8b",
+  "size": 53374
+}

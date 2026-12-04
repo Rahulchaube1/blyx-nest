@@ -1,0 +1,14 @@
+{
+  "slug": "drain_workers",
+  "version": "0.3.0",
+  "module": "drain_workers",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-drain-workers",
+  "commit": "251bc67e46742d90623be1452e55585ca92026de",
+  "title": "Drain Workers",
+  "description": "Stop new admissions before draining the known count of active workers and terminating a deployment.",
+  "license": "MIT",
+  "sourceDir": "vendor/drain_workers",
+  "sha256": "bd6a818b47e7078eca82402ebe7ee50efe2ff280d29fc290b2f3b3e0f7ffb721",
+  "size": 55218
+}

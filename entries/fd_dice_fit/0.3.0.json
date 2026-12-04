@@ -1,0 +1,14 @@
+{
+  "slug": "fd_dice_fit",
+  "version": "0.3.0",
+  "module": "dice_fit",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck dice-fit",
+  "description": "Compute smoothed soft Dice loss over a row and its probability-space gradient. Use targets and predictions in [0,1].",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_dice_fit",
+  "sha256": "52665af72f1efabb6c7315843f63e869720407ada9fee0473b3b052e985ee960",
+  "size": 47854
+}

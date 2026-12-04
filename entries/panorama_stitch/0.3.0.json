@@ -1,0 +1,14 @@
+{
+  "slug": "panorama_stitch",
+  "version": "0.3.0",
+  "module": "panorama_stitch",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-panorama-stitch",
+  "commit": "ff8dfc52a733f3cab98c1aac265d9e44fc589e16",
+  "title": "Panorama Stitch",
+  "description": "Track overlapping frame pairs and require a solved alignment before blending.",
+  "license": "MIT",
+  "sourceDir": "vendor/panorama_stitch",
+  "sha256": "dcdb95eff3eddf96abd7b9d401fcc1b763bd991207a1d051d804964a9faa23b7",
+  "size": 77592
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "fd_ternary_compress",
+  "version": "0.3.0",
+  "module": "ternary_compress",
+  "kind": "framework",
+  "repository": "https://github.com/Rahulchaube1/blyx-flightdeck",
+  "commit": "53ad491fbd682d00007388409a4f203b2502217d",
+  "title": "Flightdeck ternary-compress",
+  "description": "Threshold small gradient coordinates and reconstruct retained signs with their mean absolute magnitude. Supply a nonnegative per-row threshold.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_ternary_compress",
+  "sha256": "c816b0035219081b19e2dd3b9cfed88f331b4b7b01943328f744016083aacbd8",
+  "size": 47990
+}

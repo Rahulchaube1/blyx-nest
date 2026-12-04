@@ -1,0 +1,13 @@
+{
+  "slug": "fantail",
+  "version": "0.3.0",
+  "module": "fantail",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-fantail",
+  "commit": "1c168a2e113953c36bccbdc71212c5d8b65d75d6",
+  "title": "Fantail",
+  "description": "Resolve a layered setting and report where an invalid override came from.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "e05922d2d923d772869a36245381b265fb291de557fb55332fdac0defb63e06d",
+  "size": 113107
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "annotation_budget",
+  "version": "0.3.0",
+  "module": "annotation_budget",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-annotation-budget",
+  "commit": "931612db4f4dce6c7f452f6fbecbd477187f3646",
+  "title": "Annotation Budget",
+  "description": "Reserve a bounded labeling budget, route affordable tasks and close the campaign when funds run out.",
+  "license": "MIT",
+  "sourceDir": "vendor/annotation_budget",
+  "sha256": "2283e197d3a6d713907cf191976f8489f07a99650ae939986c88280432c0804b",
+  "size": 53439
+}

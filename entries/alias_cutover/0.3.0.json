@@ -1,0 +1,14 @@
+{
+  "slug": "alias_cutover",
+  "version": "0.3.0",
+  "module": "alias_cutover",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-alias-cutover",
+  "commit": "745f28f90d4466c79d2bb6073ef77def556b9212",
+  "title": "Alias Cutover",
+  "description": "Keep a canonical URL active until the replacement target passes a probe for the same revision.",
+  "license": "MIT",
+  "sourceDir": "vendor/alias_cutover",
+  "sha256": "d911048d82b6b836d94f4401daab219796ce0782c0e250b1da0be9e5cc4c1cd5",
+  "size": 35380
+}

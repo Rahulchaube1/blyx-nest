@@ -1,0 +1,14 @@
+{
+  "slug": "animation_scrub",
+  "version": "0.3.1",
+  "module": "animation_scrub",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-animation-scrub",
+  "commit": "c30e525379ae8ca4b1620f55406ff379179bd99e",
+  "title": "Animation Scrub",
+  "description": "Fence asynchronous preview callbacks to the most recently selected animation frame.",
+  "license": "MIT",
+  "sourceDir": "vendor/animation_scrub",
+  "sha256": "575bd4edbb2c299f4c91476236f0e8d78c1be8a28adb8300e23dac4c33717e7f",
+  "size": 50567
+}

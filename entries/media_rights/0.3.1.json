@@ -1,0 +1,14 @@
+{
+  "slug": "media_rights",
+  "version": "0.3.1",
+  "module": "media_rights",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-media-rights",
+  "commit": "96d2fb48bf871f4eb2ed8f1e409d2916017605cd",
+  "title": "Media Rights",
+  "description": "Track the expiry of a licensed asset and direct the host to withdraw an expired public copy.",
+  "license": "MIT",
+  "sourceDir": "vendor/media_rights",
+  "sha256": "c8e63a4006b2292951b229506efcd1e2e8411e4a16b89431740dac868b29bc43",
+  "size": 50656
+}

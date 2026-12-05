@@ -1,0 +1,14 @@
+{
+  "slug": "segment_roll",
+  "version": "0.3.1",
+  "module": "segment_roll",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-segment-roll",
+  "commit": "0cae9e6745bce1b764db7b94f4526c4a5c539556",
+  "title": "Segment Roll",
+  "description": "Roll bounded log segments without losing the append that triggered rotation.",
+  "license": "MIT",
+  "sourceDir": "vendor/segment_roll",
+  "sha256": "307cca74ae1b6b169059a0b69006db277386887d18749317f800d00e21bfb8c0",
+  "size": 38884
+}

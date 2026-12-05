@@ -1,0 +1,14 @@
+{
+  "slug": "fd_affine_quantize",
+  "version": "0.4.0",
+  "module": "affine_quantize",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-flightdeck",
+  "commit": "a58a2fdad46a91132065dd4a9fcbe4e2635201f4",
+  "title": "Flightdeck affine-quantize",
+  "description": "Simulate 8-bit asymmetric activation quantization with zero included in the range and integer zero point. Outputs use FP32 storage.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_affine_quantize",
+  "sha256": "4f26d2713bc9106180eea562f8ed6a1416bd2533f6774372f801684acb82940d",
+  "size": 42347
+}

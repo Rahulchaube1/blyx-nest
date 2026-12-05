@@ -1,0 +1,13 @@
+{
+  "slug": "starling",
+  "version": "0.3.1",
+  "module": "starling",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-starling",
+  "commit": "0cf07ce72fd1a64138eddec64d16e3578869c737",
+  "title": "Starling",
+  "description": "Estimate resource capacity and actual occupied time from a booking schedule.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "ccdfc6daefeb06ddbca1204879313716564f52cd3b1d8d7ecf77880b90ae2a19",
+  "size": 94836
+}

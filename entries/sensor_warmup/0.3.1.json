@@ -1,0 +1,14 @@
+{
+  "slug": "sensor_warmup",
+  "version": "0.3.1",
+  "module": "sensor_warmup",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-sensor-warmup",
+  "commit": "b9e4e8004540e496757a304425f867bba982e137",
+  "title": "Sensor Warmup",
+  "description": "Hold measurements during a sensor warm-up countdown and restart calibration after a reset.",
+  "license": "MIT",
+  "sourceDir": "vendor/sensor_warmup",
+  "sha256": "7016acbda8a26a10d37605ee1fe9b06d3bcd43815b749d9c69260b9996a0f503",
+  "size": 59852
+}

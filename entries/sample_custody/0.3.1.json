@@ -1,0 +1,14 @@
+{
+  "slug": "sample_custody",
+  "version": "0.3.1",
+  "module": "sample_custody",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-sample-custody",
+  "commit": "16b6918571e2b239d5703161a2baa826b782d07b",
+  "title": "Sample Custody",
+  "description": "Track custody of a field sample across dispatch and receipt with a matching seal number.",
+  "license": "MIT",
+  "sourceDir": "vendor/sample_custody",
+  "sha256": "2317d9b33af30efbe1a0a60026fd30152b66999cf19b227a25c357702507ac3d",
+  "size": 43678
+}

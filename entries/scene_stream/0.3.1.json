@@ -1,0 +1,14 @@
+{
+  "slug": "scene_stream",
+  "version": "0.3.1",
+  "module": "scene_stream",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-scene-stream",
+  "commit": "45cbd2fbda5b5d6893e2ef53e6a81182adc44056",
+  "title": "Scene Stream",
+  "description": "Load a destination game scene before detaching the current scene and discard stale load callbacks.",
+  "license": "MIT",
+  "sourceDir": "vendor/scene_stream",
+  "sha256": "89b7d6a7b279f1781a3372a75edbbd00e73fd4078491e5a25b1878a90a00e0e9",
+  "size": 79967
+}

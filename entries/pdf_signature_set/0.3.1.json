@@ -1,0 +1,14 @@
+{
+  "slug": "pdf_signature_set",
+  "version": "0.3.1",
+  "module": "pdf_signature_set",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-pdf-signature-set",
+  "commit": "6124c337683bb8fd13e9b4cd7407bbcf5eae3824",
+  "title": "Pdf Signature Set",
+  "description": "Collect signature fields for a PDF packet and prevent flattening while fields remain empty.",
+  "license": "MIT",
+  "sourceDir": "vendor/pdf_signature_set",
+  "sha256": "db690e99bcec18172cc7171021098a887840373a9f9576aa5cb12ded2fb0ff10",
+  "size": 54473
+}

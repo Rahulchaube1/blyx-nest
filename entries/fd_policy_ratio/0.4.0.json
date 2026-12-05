@@ -1,0 +1,14 @@
+{
+  "slug": "fd_policy_ratio",
+  "version": "0.4.0",
+  "module": "policy_ratio",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-flightdeck",
+  "commit": "a58a2fdad46a91132065dd4a9fcbe4e2635201f4",
+  "title": "Flightdeck policy-ratio",
+  "description": "Compute the clipped PPO surrogate and clipping fraction using sampled-token log probabilities. Supply a fixed positive clip radius in each row.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_policy_ratio",
+  "sha256": "afdf0dea88f0d56c8078fdace1a1eabb889493cf732232963010aa7886d4f85b",
+  "size": 49409
+}

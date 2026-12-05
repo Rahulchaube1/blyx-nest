@@ -1,0 +1,13 @@
+{
+  "slug": "egret",
+  "version": "0.3.1",
+  "module": "egret",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-egret",
+  "commit": "9aa15e6f066fe83963fb01e9d19a75f2a7f17ca6",
+  "title": "Egret",
+  "description": "Summarize richness, singletons and dominance in an ecological field survey.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "6f35884c42f37ba3ebed77a2737a909eac4c126478e6905f36c868c78993e3b5",
+  "size": 95893
+}

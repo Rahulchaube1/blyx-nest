@@ -1,0 +1,14 @@
+{
+  "slug": "print_imposition",
+  "version": "0.3.1",
+  "module": "print_imposition",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-print-imposition",
+  "commit": "399b1c92662ffa3074e04bb7d74a3c4dfe1265b2",
+  "title": "Print Imposition",
+  "description": "Complete paired front and back impressions before counting a duplex sheet as finished.",
+  "license": "MIT",
+  "sourceDir": "vendor/print_imposition",
+  "sha256": "4930778db4789f92e4a277dee917a9585d4b78fd176402b87a6a29558b29b046",
+  "size": 64281
+}

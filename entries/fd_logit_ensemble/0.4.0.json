@@ -1,0 +1,14 @@
+{
+  "slug": "fd_logit_ensemble",
+  "version": "0.4.0",
+  "module": "logit_ensemble",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-flightdeck",
+  "commit": "a58a2fdad46a91132065dd4a9fcbe4e2635201f4",
+  "title": "Flightdeck logit-ensemble",
+  "description": "Ensemble two model distributions by a probability-space mixture. Supply a row-constant mixing weight in [0,1].",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_logit_ensemble",
+  "sha256": "1097137aee6ef586baa27f4522729e6f6dd7051f42813bfd9d91d015be9a7c7c",
+  "size": 48596
+}

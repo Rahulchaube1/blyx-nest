@@ -1,0 +1,14 @@
+{
+  "slug": "dock_appointments",
+  "version": "0.3.1",
+  "module": "dock_appointments",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-dock-appointments",
+  "commit": "73a36b038a80ed6380156fd4d2798bf97204430e",
+  "title": "Dock Appointments",
+  "description": "Keep a loading bay available until its booked arrival time and account for late arrivals.",
+  "license": "MIT",
+  "sourceDir": "vendor/dock_appointments",
+  "sha256": "6898d30bea5ff8a7bfd14bb7a128362ef5fcff485439f6a0078cc7f666107aca",
+  "size": 39584
+}

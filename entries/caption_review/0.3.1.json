@@ -1,0 +1,14 @@
+{
+  "slug": "caption_review",
+  "version": "0.3.1",
+  "module": "caption_review",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-caption-review",
+  "commit": "164277ad15ab56f815cfa51516cb7a5e6ef7a6fc",
+  "title": "Caption Review",
+  "description": "Track outstanding subtitle corrections and return a corrected track for listening approval.",
+  "license": "MIT",
+  "sourceDir": "vendor/caption_review",
+  "sha256": "9e9cd1203c426ffe1d1062be23e1246384c652530c137cf3d2c1c9c98321d1ac",
+  "size": 35809
+}

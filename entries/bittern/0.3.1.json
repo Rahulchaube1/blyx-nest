@@ -1,0 +1,13 @@
+{
+  "slug": "bittern",
+  "version": "0.3.1",
+  "module": "bittern",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-bittern",
+  "commit": "055d8ccf4b6c027dc7a1f9478b3ddfb8273b5332",
+  "title": "Bittern",
+  "description": "Plan the next migration only after history, fingerprints and dirty state agree.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "62557185ff61eb18f21785e95aab2167786b566ae665178d8421311f57df125f",
+  "size": 88278
+}

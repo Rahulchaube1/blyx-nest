@@ -1,0 +1,14 @@
+{
+  "slug": "fd_adaptive_clip",
+  "version": "0.4.0",
+  "module": "adaptive_clip",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-flightdeck",
+  "commit": "a58a2fdad46a91132065dd4a9fcbe4e2635201f4",
+  "title": "Flightdeck adaptive-clip",
+  "description": "Clip a gradient relative to the parameter-row norm. Supply a positive clipping factor fixed within the row.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_adaptive_clip",
+  "sha256": "ab2ca97dfca5ffe88c13b476b802ddecdde34db019392640bad1f9c315b35422",
+  "size": 57972
+}

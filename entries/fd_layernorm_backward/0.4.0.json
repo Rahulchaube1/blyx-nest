@@ -1,0 +1,14 @@
+{
+  "slug": "fd_layernorm_backward",
+  "version": "0.4.0",
+  "module": "layernorm_backward",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-flightdeck",
+  "commit": "a58a2fdad46a91132065dd4a9fcbe4e2635201f4",
+  "title": "Flightdeck layernorm-backward",
+  "description": "Normalize each embedding row, add affine gain and bias, and propagate an upstream derivative. Sum gain contributions across rows externally.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_layernorm_backward",
+  "sha256": "e22795f804c2795fa318b18ea066d18ccef1ac2bd62efc558e2aa0614509f25a",
+  "size": 55982
+}

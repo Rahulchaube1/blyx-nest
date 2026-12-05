@@ -1,0 +1,14 @@
+{
+  "slug": "dispatch_manifest",
+  "version": "0.3.1",
+  "module": "dispatch_manifest",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-dispatch-manifest",
+  "commit": "0702c137511c4b57c11aae311f4175fc1820916d",
+  "title": "Dispatch Manifest",
+  "description": "Seal one route manifest only after all listed stops have been scanned or explicitly removed.",
+  "license": "MIT",
+  "sourceDir": "vendor/dispatch_manifest",
+  "sha256": "20fc487627da39b3494b81238fbe0c5eaba85bc6f80afd2da85706cac3f240b0",
+  "size": 48032
+}

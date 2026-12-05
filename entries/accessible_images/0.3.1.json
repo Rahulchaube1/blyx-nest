@@ -1,0 +1,14 @@
+{
+  "slug": "accessible_images",
+  "version": "0.3.1",
+  "module": "accessible_images",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-accessible-images",
+  "commit": "17c3f2639074d54608d19c4014cb9023741bc261",
+  "title": "Accessible Images",
+  "description": "Track unresolved image alternatives and count explicitly decorative images as reviewed.",
+  "license": "MIT",
+  "sourceDir": "vendor/accessible_images",
+  "sha256": "f21837b98a9371b23ca2ac7a24f98b615245cdf1fd49373f01429d42f5d46151",
+  "size": 40513
+}

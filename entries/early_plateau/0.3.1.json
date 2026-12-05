@@ -1,0 +1,14 @@
+{
+  "slug": "early_plateau",
+  "version": "0.3.1",
+  "module": "early_plateau",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-early-plateau",
+  "commit": "c450ba803bb83250d08301b28a075c36257d9d98",
+  "title": "Early Plateau",
+  "description": "Track consecutive unimproved evaluations against a caller-selected patience budget.",
+  "license": "MIT",
+  "sourceDir": "vendor/early_plateau",
+  "sha256": "59ee8cc4a40696ed055236eaa5cc6b77d745241acd10001aab3413d3d966ca6b",
+  "size": 48063
+}

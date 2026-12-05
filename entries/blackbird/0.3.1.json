@@ -1,0 +1,13 @@
+{
+  "slug": "blackbird",
+  "version": "0.3.1",
+  "module": "blackbird",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-blackbird",
+  "commit": "567400460262c14f0bfc1baf33b46eefe5554f43",
+  "title": "Blackbird",
+  "description": "Resolve a wall-clock timestamp at a known gap or fold without guessing its offset.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "ad22804d4142e7042a1196cacc3624108d773b8df90dfd7b73bd6f2b1172ab1e",
+  "size": 94006
+}

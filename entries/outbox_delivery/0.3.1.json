@@ -1,0 +1,14 @@
+{
+  "slug": "outbox_delivery",
+  "version": "0.3.1",
+  "module": "outbox_delivery",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-outbox-delivery",
+  "commit": "bc54f0130746db4282fea2a593095ae1a6daea39",
+  "title": "Outbox Delivery",
+  "description": "Coordinate durable outbox insertion, delivery and acknowledgement with a stable message ID.",
+  "license": "MIT",
+  "sourceDir": "vendor/outbox_delivery",
+  "sha256": "ea14c8ec0a3d5c87c8b8bd59e32726daad7fa87328c64a4d39e43b714335213d",
+  "size": 63893
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "compaction_swap",
+  "version": "0.3.1",
+  "module": "compaction_swap",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-compaction-swap",
+  "commit": "8f03d8dc713daa8a127216cf13bae0ab90c751e7",
+  "title": "Compaction Swap",
+  "description": "Retain old table segments until the replacement file has the expected record count and readers drain.",
+  "license": "MIT",
+  "sourceDir": "vendor/compaction_swap",
+  "sha256": "5a491d121a64d4ce7c3be32957c8ab4faea5be51a23a9e4cfa8c55999b37fd6e",
+  "size": 40821
+}

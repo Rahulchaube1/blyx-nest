@@ -1,0 +1,13 @@
+{
+  "slug": "flamingo",
+  "version": "0.3.1",
+  "module": "flamingo",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-flamingo",
+  "commit": "958c56bec89afd0e8085a0a2b914a243138d346b",
+  "title": "Flamingo",
+  "description": "Produce chart-ready axis limits and labeled tick spacing from raw data.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "f34a788897a0dacca55c2babf90b9a0ed635130498552a56f53dfb04fa7592df",
+  "size": 98003
+}

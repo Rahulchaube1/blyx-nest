@@ -1,0 +1,14 @@
+{
+  "slug": "tank_replenish",
+  "version": "0.3.1",
+  "module": "tank_replenish",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-tank-replenish",
+  "commit": "ed46e2e9309a2bab604ff6a85cdef6360d3f5e04",
+  "title": "Tank Replenish",
+  "description": "Request a refill below a low-water mark and close the order only after level recovery.",
+  "license": "MIT",
+  "sourceDir": "vendor/tank_replenish",
+  "sha256": "4bdddd01fb95123d00288176eef2987785ae6e9ad1c9c967ec15fbd832916b26",
+  "size": 44942
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "pintail",
+  "version": "0.3.1",
+  "module": "pintail",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-pintail",
+  "commit": "adad3eadee1e7866937c95d4255ade7b16999fcf",
+  "title": "Pintail",
+  "description": "Compare long-only portfolio snapshots under a one-way turnover budget.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "a96d76f4f4cfee1542182ca133e07c97a9d0ebfada8dcd83292b3389d9b5d23a",
+  "size": 88367
+}

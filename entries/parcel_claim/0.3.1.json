@@ -1,0 +1,14 @@
+{
+  "slug": "parcel_claim",
+  "version": "0.3.1",
+  "module": "parcel_claim",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-parcel-claim",
+  "commit": "696e15a9a69a01d938d7dee778730111b2d1d7aa",
+  "title": "Parcel Claim",
+  "description": "Hold a lost-parcel claim during carrier investigation and cancel compensation when delivery wins the race.",
+  "license": "MIT",
+  "sourceDir": "vendor/parcel_claim",
+  "sha256": "d92371adb24de1d19fb90b82aef076cb2c4d3c282f94dd659ff4d1f5d6c6d960",
+  "size": 55205
+}

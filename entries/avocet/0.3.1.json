@@ -1,0 +1,13 @@
+{
+  "slug": "avocet",
+  "version": "0.3.1",
+  "module": "avocet",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-avocet",
+  "commit": "f97e13ac9df257959d9745debdad05bfe7a6560c",
+  "title": "Avocet",
+  "description": "Plan replenishment after existing reservations and supplier lot sizes.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "85170427a55fd4c33a4c856469f815c6c1cb27b813b59ec1886c1741b65d14fa",
+  "size": 81860
+}

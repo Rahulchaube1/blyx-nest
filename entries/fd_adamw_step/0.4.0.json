@@ -1,0 +1,14 @@
+{
+  "slug": "fd_adamw_step",
+  "version": "0.4.0",
+  "module": "adamw_step",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-flightdeck",
+  "commit": "a58a2fdad46a91132065dd4a9fcbe4e2635201f4",
+  "title": "Flightdeck adamw-step",
+  "description": "Apply AdamW with decoupled decay, beta1=0.9 and beta2=0.999. Pass bias denominators 1-beta^step and nonnegative second moments.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_adamw_step",
+  "sha256": "2ed954be0fcce7ffcd2afd723115fc1995b10ae082c75097de6d0a0edd72de75",
+  "size": 38180
+}

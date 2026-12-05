@@ -1,0 +1,14 @@
+{
+  "slug": "label_consensus",
+  "version": "0.3.1",
+  "module": "label_consensus",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-label-consensus",
+  "commit": "47d787d77da71eb6cebf58ff9fa5bf7d471cb89c",
+  "title": "Label Consensus",
+  "description": "Require a second independent host-provided label to agree or route the sample for adjudication.",
+  "license": "MIT",
+  "sourceDir": "vendor/label_consensus",
+  "sha256": "832cdf8a82c541feb8f8116cbe9407ac804db2aae2342efb4ca48c934a9e4e9d",
+  "size": 47994
+}

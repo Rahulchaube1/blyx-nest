@@ -1,0 +1,13 @@
+{
+  "slug": "wren",
+  "version": "0.3.1",
+  "module": "wren",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-wren",
+  "commit": "78a6146e92609032bfd8e4d8ca3b1c6daa535cc3",
+  "title": "Wren",
+  "description": "Run named checks and skips, compare floating-point measurements, and report a TAP 13 stream and a process exit status for CI.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "7e004919cc74372b81a94898c762cb8125e2b960b40fafc14f507019e202de8d",
+  "size": 105252
+}

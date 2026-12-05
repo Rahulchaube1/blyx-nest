@@ -1,0 +1,14 @@
+{
+  "slug": "fd_adadelta_step",
+  "version": "0.4.0",
+  "module": "adadelta_step",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-flightdeck",
+  "commit": "a58a2fdad46a91132065dd4a9fcbe4e2635201f4",
+  "title": "Flightdeck adadelta-step",
+  "description": "Track gradient and update energies for AdaDelta with decay 0.95. Return both histories for the next batch.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_adadelta_step",
+  "sha256": "3d71167be1b5fd3c90331c8cd5841ea4c8fd4931f12089acbeb9e78379ed4127",
+  "size": 59243
+}

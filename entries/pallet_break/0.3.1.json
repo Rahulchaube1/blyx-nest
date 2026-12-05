@@ -1,0 +1,14 @@
+{
+  "slug": "pallet_break",
+  "version": "0.3.1",
+  "module": "pallet_break",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-pallet-break",
+  "commit": "1551c26ed421327461494c224eb6545c12bb18ea",
+  "title": "Pallet Break",
+  "description": "Pick whole cases from a pallet and direct residual loose units to repacking.",
+  "license": "MIT",
+  "sourceDir": "vendor/pallet_break",
+  "sha256": "927931b28fd4dea78bce7125ef85692a43f58d83a72578c64bd3c5423a22dc3f",
+  "size": 53034
+}

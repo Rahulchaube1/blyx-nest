@@ -1,0 +1,14 @@
+{
+  "slug": "fd_error_feedback",
+  "version": "0.4.0",
+  "module": "error_feedback",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-flightdeck",
+  "commit": "a58a2fdad46a91132065dd4a9fcbe4e2635201f4",
+  "title": "Flightdeck error-feedback",
+  "description": "Compress a gradient to one sign and one row scale and carry the untransmitted residual to the next step.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_error_feedback",
+  "sha256": "ced8ab5b803ea570cfe020ba08d5e20d1332b2b20224b6919c6808e2d7500dd6",
+  "size": 43081
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "fd_softmax_backward",
+  "version": "0.4.0",
+  "module": "softmax_backward",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-flightdeck",
+  "commit": "a58a2fdad46a91132065dd4a9fcbe4e2635201f4",
+  "title": "Flightdeck softmax-backward",
+  "description": "Normalize attention scores along each row and compute the softmax vector-Jacobian product.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_softmax_backward",
+  "sha256": "298e12dd5c767ad563e65ba34d3d38274e47b45611e25f8cad1702a3d4fc7c63",
+  "size": 36635
+}

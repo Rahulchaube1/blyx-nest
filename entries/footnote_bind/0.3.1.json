@@ -1,0 +1,14 @@
+{
+  "slug": "footnote_bind",
+  "version": "0.3.1",
+  "module": "footnote_bind",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-footnote-bind",
+  "commit": "96e51d3a8e8740a2db8dd72ec222f1a350c728ed",
+  "title": "Footnote Bind",
+  "description": "Resolve forward footnote references and block typesetting while the outstanding count is positive.",
+  "license": "MIT",
+  "sourceDir": "vendor/footnote_bind",
+  "sha256": "2002608a316230df6b58892a509245cc884fda728dbb357fefcb0b96c7f1c32c",
+  "size": 49932
+}

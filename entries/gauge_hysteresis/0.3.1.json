@@ -1,0 +1,14 @@
+{
+  "slug": "gauge_hysteresis",
+  "version": "0.3.1",
+  "module": "gauge_hysteresis",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-gauge-hysteresis",
+  "commit": "40ecc3ce9b9c791628393133325a82b717c9c63e",
+  "title": "Gauge Hysteresis",
+  "description": "Raise and clear a flood-gauge advisory with a lower reset band using integer level units.",
+  "license": "MIT",
+  "sourceDir": "vendor/gauge_hysteresis",
+  "sha256": "4ed32e980c51b7ae49086eda656c434b34e924b49951772b88ac5e022ad10518",
+  "size": 40195
+}

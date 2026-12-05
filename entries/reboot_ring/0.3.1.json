@@ -1,0 +1,14 @@
+{
+  "slug": "reboot_ring",
+  "version": "0.3.1",
+  "module": "reboot_ring",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-reboot-ring",
+  "commit": "2f844e70f31ce266d19ad3bbd503a67fd97ea29b",
+  "title": "Reboot Ring",
+  "description": "Admit nodes to a rolling reboot one at a time and wait for each health check before the next node.",
+  "license": "MIT",
+  "sourceDir": "vendor/reboot_ring",
+  "sha256": "c07ea55d51c33cdabb5a90ecb2a03d531592b4f6ea87696ec3a5ae2603e6f71f",
+  "size": 33291
+}

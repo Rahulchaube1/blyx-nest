@@ -1,0 +1,13 @@
+{
+  "slug": "nightingale",
+  "version": "0.3.1",
+  "module": "nightingale",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-nightingale",
+  "commit": "7cff6507e6f2bd688731182be9312ae01f166097",
+  "title": "Nightingale",
+  "description": "Bound a percentile from histogram counts without inventing a within-bin value.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "99dcc2fe7e68266da7c2943304fbd19cd8e5a5e302e2b0273cb9ae1394df5cf3",
+  "size": 107981
+}

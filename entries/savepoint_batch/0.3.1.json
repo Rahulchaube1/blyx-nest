@@ -1,0 +1,14 @@
+{
+  "slug": "savepoint_batch",
+  "version": "0.3.1",
+  "module": "savepoint_batch",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-savepoint-batch",
+  "commit": "75a192877561fef5db3a1dc1272594e8a10b76ed",
+  "title": "Savepoint Batch",
+  "description": "Control a nested transaction using a savepoint depth and reject outer commit before nested scopes close.",
+  "license": "MIT",
+  "sourceDir": "vendor/savepoint_batch",
+  "sha256": "a7a9827ef35ec0a369e11d8fa168fb9dd9880beddc55c6ad5270cd2185ceb95f",
+  "size": 38670
+}

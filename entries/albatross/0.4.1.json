@@ -1,0 +1,13 @@
+{
+  "slug": "albatross",
+  "version": "0.4.1",
+  "module": "albatross",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-albatross",
+  "commit": "5c48ab975d31aeb0f8aaed3883c734fd486102bb",
+  "title": "Albatross",
+  "description": "Size balanced model-state shards across workers and find the fewest ranks that meet a device memory budget.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "b8b992e1694218ae3260a4496ad3a6159668907a5e462fe322f5ce1adccea5b5",
+  "size": 90751
+}

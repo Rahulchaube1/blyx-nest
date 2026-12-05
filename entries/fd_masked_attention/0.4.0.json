@@ -1,0 +1,14 @@
+{
+  "slug": "fd_masked_attention",
+  "version": "0.4.0",
+  "module": "masked_attention",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-flightdeck",
+  "commit": "a58a2fdad46a91132065dd4a9fcbe4e2635201f4",
+  "title": "Flightdeck masked-attention",
+  "description": "Normalize only unmasked attention scores and propagate through allowed positions. Fully masked rows return zeros. Use a binary mask.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_masked_attention",
+  "sha256": "68c4b1359f416fcc785798332ddca22d5316867fb0a55e8255bdc2c082a4e6d7",
+  "size": 51709
+}

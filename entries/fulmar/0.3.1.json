@@ -1,0 +1,13 @@
+{
+  "slug": "fulmar",
+  "version": "0.3.1",
+  "module": "fulmar",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-fulmar",
+  "commit": "28393f7cac6df190d1eea46aae24ba733b36917b",
+  "title": "Fulmar",
+  "description": "Choose a contiguous commit offset from an out-of-order delivery trace.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "ed5afecbdf8d5dfa8561c7409d18fc45306e0b7e9701881cfe9cf50fd9764e65",
+  "size": 77392
+}

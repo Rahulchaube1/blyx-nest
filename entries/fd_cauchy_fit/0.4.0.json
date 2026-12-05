@@ -1,0 +1,14 @@
+{
+  "slug": "fd_cauchy_fit",
+  "version": "0.4.0",
+  "module": "cauchy_fit",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-flightdeck",
+  "commit": "a58a2fdad46a91132065dd4a9fcbe4e2635201f4",
+  "title": "Flightdeck cauchy-fit",
+  "description": "Downweight large regression residuals using a unit-scale Cauchy objective.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_cauchy_fit",
+  "sha256": "c49f978c871292e187d23af790463429188120ba00b7ce66aae833d46c567db0",
+  "size": 49619
+}

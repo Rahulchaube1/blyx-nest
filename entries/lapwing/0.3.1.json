@@ -1,0 +1,13 @@
+{
+  "slug": "lapwing",
+  "version": "0.3.1",
+  "module": "lapwing",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-lapwing",
+  "commit": "1677a2f565284260759c90ed42f6697f16c857fb",
+  "title": "Lapwing",
+  "description": "Preflight fixed-line document pagination with indivisible paragraphs.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "388f405960d9da95f3b53c03d47fda614401f614f3123be08bfc873a7c09d7ee",
+  "size": 90252
+}

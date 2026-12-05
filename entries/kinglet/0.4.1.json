@@ -1,0 +1,13 @@
+{
+  "slug": "kinglet",
+  "version": "0.4.1",
+  "module": "kinglet",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-kinglet",
+  "commit": "031920842624751d3b88e2aab3268f5293600fa2",
+  "title": "Kinglet",
+  "description": "Map a checkpoint tensor slice to exact, shard-local byte ranges for storage or HTTP range readers.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "d2de982cbcfe5be7d1543def2a006888a26ef13f705c2131637e5319d0e749ad",
+  "size": 118094
+}

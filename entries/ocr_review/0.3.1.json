@@ -1,0 +1,14 @@
+{
+  "slug": "ocr_review",
+  "version": "0.3.1",
+  "module": "ocr_review",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-ocr-review",
+  "commit": "1f93940f6559abcb30905e8a0e3f19b1d810bb31",
+  "title": "Ocr Review",
+  "description": "Route pages below a caller-provided confidence cutoff to human correction before indexing.",
+  "license": "MIT",
+  "sourceDir": "vendor/ocr_review",
+  "sha256": "2e54beffbe16b244d0cefcc63aaeac53f58aca0aeb75cc68142501fc14d08cd2",
+  "size": 39690
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "sprite_sheet",
+  "version": "0.3.1",
+  "module": "sprite_sheet",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-sprite-sheet",
+  "commit": "8e6df28e8ba5dde7117a39616c1ab52dd8a0d324",
+  "title": "Sprite Sheet",
+  "description": "Assign frames into a fixed-capacity sprite atlas and reject an incomplete finalization.",
+  "license": "MIT",
+  "sourceDir": "vendor/sprite_sheet",
+  "sha256": "148c699957c6c4b390359a8c9e014ef5c8577e47b9be67f94278692d37e42a38",
+  "size": 52367
+}

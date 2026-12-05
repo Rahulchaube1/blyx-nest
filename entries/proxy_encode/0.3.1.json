@@ -1,0 +1,14 @@
+{
+  "slug": "proxy_encode",
+  "version": "0.3.1",
+  "module": "proxy_encode",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-proxy-encode",
+  "commit": "234d9468cb3ffd2f9d5887361fae003ca457729b",
+  "title": "Proxy Encode",
+  "description": "Bind a low-resolution editing proxy to an original asset ID and support regeneration after rejection.",
+  "license": "MIT",
+  "sourceDir": "vendor/proxy_encode",
+  "sha256": "63d5545b02908ed47d70f073a2d17f18ce09c1a024f863f40be67ff2fb6880a2",
+  "size": 61042
+}

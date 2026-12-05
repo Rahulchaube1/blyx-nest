@@ -1,0 +1,14 @@
+{
+  "slug": "fd_pairwise_rank",
+  "version": "0.4.0",
+  "module": "pairwise_rank",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-flightdeck",
+  "commit": "a58a2fdad46a91132065dd4a9fcbe4e2635201f4",
+  "title": "Flightdeck pairwise-rank",
+  "description": "Train a pairwise ranker on preferred and rejected scores and return both gradients.",
+  "license": "MIT OR Apache-2.0",
+  "sourceDir": "packages/fd_pairwise_rank",
+  "sha256": "c280847b22b842ef1bc9fa826c9504303d460de6db2f3540f0bbfc20e2c1df69",
+  "size": 37579
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "translation_memory",
+  "version": "0.3.1",
+  "module": "translation_memory",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-translation-memory",
+  "commit": "b4954f9b60f12a51eac6547fe06ee67734802b4a",
+  "title": "Translation Memory",
+  "description": "Associate one segment revision with a translation candidate and reject stale approval after source edits.",
+  "license": "MIT",
+  "sourceDir": "vendor/translation_memory",
+  "sha256": "91bfc93f5e7bb984a3b7929768a339b7365ea25d7674f3d8fdf40630ab730aa5",
+  "size": 56527
+}

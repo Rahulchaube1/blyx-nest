@@ -1,0 +1,13 @@
+{
+  "slug": "dunlin",
+  "version": "0.3.1",
+  "module": "dunlin",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-dunlin",
+  "commit": "99af2920d5120b8bb1e0ff4bf2649fe674512176",
+  "title": "Dunlin",
+  "description": "Audit a table export for duplicate parents and orphaned child rows.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "7c3ab1fed224fc03a555e5252630f6c413d22b59980f687e1ee364d13ae01ce4",
+  "size": 87035
+}

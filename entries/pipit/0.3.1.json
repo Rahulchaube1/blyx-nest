@@ -1,0 +1,13 @@
+{
+  "slug": "pipit",
+  "version": "0.3.1",
+  "module": "pipit",
+  "kind": "framework",
+  "repository": "https://github.com/Blyx-lang-space/blyx-pipit",
+  "commit": "cda191b312b71e6f400f76260e34146ae9244689",
+  "title": "Pipit",
+  "description": "Plan the next CLI batch from child exit codes and a failure allowance.",
+  "license": "MIT OR Apache-2.0",
+  "sha256": "aca148cb70875365b6c93e99ba2078bbff7f2ae6474e182e0dc4036dbfde7655",
+  "size": 99200
+}

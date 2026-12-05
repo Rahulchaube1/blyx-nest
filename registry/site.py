@@ -5,7 +5,9 @@ from datetime import datetime, timezone
 from html import escape as esc
 import json
 from pathlib import Path
+import re
 import shutil
+from urllib.parse import urlsplit
 from artwork import BLYX_SITE, read_catalog_artwork, store_icon, write_icon
 from inventory import release_inventory
 from package import ROOT, SLUG, check_metadata, decode_archive, require, write_json
@@ -62,6 +64,22 @@ def code(text):
 
 def copy_command(cmd):
     return '<div class="cmd"><code>'+esc(cmd)+'</code><button type="button" data-copy="'+esc(cmd,quote=True)+'" aria-label="Copy command" hidden>Copy</button></div>'
+
+
+def tool_downloads(tool):
+    rows = []
+    for archive in tool.get('downloads', []):
+        url = urlsplit(archive['url'])
+        require(url.scheme == 'https' and url.hostname, 'Invalid tool download URL')
+        require(type(archive['bytes']) is int and archive['bytes'] > 0, 'Invalid tool archive size')
+        require(re.fullmatch(r'[0-9a-f]{64}', archive['sha256']), 'Invalid tool archive digest')
+        rows.append(f'<tr><th scope="row">{anchor(archive["url"], archive["platform"])}</th>'
+                    f'<td>{archive["bytes"]:,}</td><td><code class="digest">{archive["sha256"]}</code></td></tr>')
+    if not rows:
+        return ''
+    return ('<section><h2>Release files</h2><div class="table"><table><thead><tr>'
+            '<th>Platform</th><th>Bytes</th><th>SHA-256</th></tr></thead><tbody>'
+            + ''.join(rows) + '</tbody></table></div></section>')
 
 
 def activity_strip(stats):
@@ -345,7 +363,7 @@ def build(artwork_dir=None):
 <div class="kicker">Blyx tool · v{esc(t['version'])}</div><h1>{esc(t['title'])}</h1>
 <p class="lede">{esc(t['description'])}</p>{usage}{license_info}
 <div class="links">{anchor(t['guide'], 'Install ' + t['title'], 'button')}
-{anchor(t['release'], 'Versioned downloads')}{anchor(t['repository'], 'Source repository')}</div></article>'''
+{anchor(t['release'], 'Versioned downloads')}{anchor(t['repository'], 'Source repository')}</div></article>{tool_downloads(t)}'''
         write(loc,page(loc,t['title']+' · Blyx Nest',t['description'],content))
     write_json(OUT/'api/v1/index.json',{'schema':1,'packages':index,'tools':tools})
     stats = statistics(index,tools,counts,file_types)

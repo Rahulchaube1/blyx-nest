@@ -2,6 +2,8 @@
 
 Blyx Nest is the package registry for the Blyx programming language. Browse native Blyx frameworks and libraries by task, look up Blyx developer tools, or install the exact source used by a published example. [Registry](https://nest.blyx-lang.space/) · [Registry on the Blyx website](https://www.blyx-lang.space/nest/index.html) · [Install the client](https://www.blyx-lang.space/nest/install.html)
 
+The main Blyx compiler, `blyxc`, checks and runs Blyx programs and builds native executables. Find the platform archives and their SHA-256 checksums on the compiler page, or read their URLs, byte sizes and digests from the `downloads` array in its JSON record. [Blyx Compiler in Nest](https://nest.blyx-lang.space/tools/blyxc.html) · [Compiler JSON](https://nest.blyx-lang.space/api/v1/tools/blyxc.json)
+
 For native x86-64 programs on Windows and Linux, Blyx Direct ships the compiler and the Blyx source that rebuilds it. Its registry entry links to the install guide and versioned downloads. [Blyx Direct in Nest](https://nest.blyx-lang.space/tools/blyxc_direct.html)
 
 Flightdeck exports the 50 tensor workflows in the registry. Run `flightdeck plan adamw-step 2 3` to inspect the FP32 graph signature. Its eight inputs occupy 192 bytes and its three outputs occupy 72 bytes. The `bundle` command exports several tensor shapes in one StableHLO module. Each individual workflow also installs as a Blyx package. [Flightdeck exporter in Nest](https://nest.blyx-lang.space/tools/flightdeck.html) · [Browse the workflows](https://www.blyx-lang.space/frameworks/flightdeck)

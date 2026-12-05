@@ -45,9 +45,13 @@ jobs:
       - name: Verify the released compiler
         run: |
           cd "$RUNNER_TEMP"
-          curl -fsSL --retry 3 https://github.com/Rahulchaube1/blyxxxx/releases/download/v0.4.0/blyx-v0.4.0-x86_64-unknown-linux-gnu.tar.gz -o compiler.tar.gz
-          echo '25b69ebad6d671d60264e17113a73fc8630c40b166d49075528f3baa916642f1  compiler.tar.gz' | sha256sum -c -
-          tar -xzf compiler.tar.gz blyxc
+          curl -fsSL --retry 3 https://github.com/Rahulchaube1/blyxxxx/releases/download/v0.5.0/blyx-v0.5.0-x86_64-unknown-linux-gnu.tar.gz -o compiler.tar.gz
+          echo 'de79737556858ff410e084c03235d86d52827742a538bee50270ce43cf234360  compiler.tar.gz' | sha256sum -c -
+          tar -xzf compiler.tar.gz
+          test "$(./blyxc --version)" = 'blyxc 0.5.0'
+          printf '%s\n' 'fn main() { println!(6 * 7); }' > compiler-smoke.blyx
+          ./blyxc build --backend selfhost compiler-smoke.blyx -o compiler-smoke
+          test "$(./compiler-smoke)" = 42
       - name: Parse submitted Blyx modules and entry points
         run: python3 registry/check_syntax.py "$RUNNER_TEMP/blyxc"
       - name: Install and run every reviewed Blyx project

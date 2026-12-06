@@ -30,7 +30,7 @@ func fixture(t *testing.T) ([]byte, release) {
 		t.Fatal(err)
 	}
 	blob := out.Bytes()
-	return blob, release{"1.0.0", fmt.Sprintf("%x", sha256.Sum256(blob)), int64(len(blob))}
+	return blob, release{Version: "1.0.0", SHA256: fmt.Sprintf("%x", sha256.Sum256(blob)), Size: int64(len(blob))}
 }
 
 func TestInstallAndRestore(t *testing.T) {

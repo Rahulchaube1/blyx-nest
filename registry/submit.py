@@ -11,7 +11,7 @@ def git(repo, *args):
     return subprocess.check_output(['git','-C',str(repo),*args])
 
 
-def prepare(args):
+def prepare(args, output_root=ROOT):
     source = args.source.resolve()
     commit = git(source, 'rev-parse', '--verify', args.ref+'^{commit}').decode().strip()
     tracked = git(source, 'ls-tree', '-r', '-z', commit).decode().split('\0')
@@ -57,8 +57,9 @@ def prepare(args):
         archive=encode_archive(record,files)
         print(f'Validated {slug}@{record["version"]}: {len(files)} files, {len(archive)} archive bytes.')
         return
-    publish_files(record,files)
-    print('Prepared',slug+'@'+record['version'],'under entries/ and archives/. Open a pull request for review.')
+    publish_files(record,files,root=output_root)
+    if output_root == ROOT:
+        print('Prepared',slug+'@'+record['version'],'under entries/ and archives/. Open a pull request for review.')
 
 
 if __name__=='__main__':

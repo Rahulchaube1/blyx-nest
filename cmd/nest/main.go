@@ -22,7 +22,7 @@ import (
 	"time"
 )
 
-const version = "0.1.0"
+const version = "0.2.0"
 const primary = "https://nest.blyx-lang.space"
 const alternate = "https://www.blyx-lang.space/nest"
 const maxArchive = 16 << 20
@@ -35,10 +35,12 @@ var partPattern = regexp.MustCompile("^[a-zA-Z0-9_-][a-zA-Z0-9_. -]{0,119}$")
 
 type item struct{ Slug, Title, Kind, Description, Latest, Module string }
 type release struct {
+	Yanked          string `json:"yanked,omitempty"`
 	Version, SHA256 string
 	Size            int64
 }
 type metadata struct {
+	Deprecated string
 	item
 	Versions []release
 }
@@ -117,6 +119,9 @@ func (r *registry) resolve(slug, ver string) (metadata, release, error) {
 	}
 	if ver == "" {
 		ver = m.Latest
+		if ver == "" {
+			return m, release{}, fmt.Errorf("%s has no active releases", slug)
+		}
 	}
 	for _, v := range m.Versions {
 		if v.Version == ver && verPattern.MatchString(ver) && hashPattern.MatchString(v.SHA256) && v.Size > 0 && v.Size <= maxArchive {
@@ -218,41 +223,6 @@ func directory(name string) error {
 	return nil
 }
 
-// Pin files are independently committed. Concurrent adds cannot replace someone else's pin.
-func savePin(dir string, p pin) error {
-	if err := directory(dir); err != nil {
-		return err
-	}
-	target := filepath.Join(dir, p.Slug+".json")
-	file, err := os.CreateTemp(dir, ".pin-")
-	if err != nil {
-		return err
-	}
-	defer os.Remove(file.Name())
-	err = json.NewEncoder(file).Encode(p)
-	closeErr := file.Close()
-	if err != nil {
-		return err
-	}
-	if closeErr != nil {
-		return closeErr
-	}
-	if err = os.Link(file.Name(), target); err == nil {
-		return nil
-	}
-	if !os.IsExist(err) {
-		return err
-	}
-	original, err := readPin(target)
-	if err != nil {
-		return err
-	}
-	if original != p {
-		return fmt.Errorf("a different %s release is locked in %s", p.Slug, target)
-	}
-	return nil
-}
-
 func readPin(name string) (pin, error) {
 	var p pin
 	info, err := os.Lstat(name)
@@ -269,7 +239,7 @@ func readPin(name string) (pin, error) {
 	if err = json.Unmarshal(body, &p); err != nil {
 		return p, err
 	}
-	if filepath.Base(name) != p.Slug+".json" || !idPattern.MatchString(p.Slug) || !verPattern.MatchString(p.Version) || !hashPattern.MatchString(p.SHA256) {
+	if filepath.Base(name) != p.Slug+".json" || !p.valid() {
 		return p, errors.New("invalid package pin")
 	}
 	return p, nil
@@ -317,10 +287,16 @@ func sameDirectory(expected, actual string) error {
 	})
 }
 
-func (r *registry) install(slug, ver string, wanted *pin, demo bool) error {
+func (r *registry) install(slug, ver string, wanted *pin, demo bool, pins map[string]pin, hadLock bool) error {
 	m, v, err := r.resolve(slug, ver)
 	if err != nil {
 		return err
+	}
+	if v.Yanked != "" && wanted == nil {
+		return fmt.Errorf("%s@%s was yanked: %s", slug, v.Version, v.Yanked)
+	}
+	if m.Deprecated != "" {
+		fmt.Fprintf(os.Stderr, "%s is deprecated: %s\n", slug, m.Deprecated)
 	}
 	p := pin{slug, v.Version, v.SHA256}
 	if wanted != nil && p != *wanted {
@@ -368,8 +344,11 @@ func (r *registry) install(slug, ver string, wanted *pin, demo bool) error {
 	} else if !os.IsNotExist(err) {
 		return err
 	}
-	if err = savePin("nest.lock", p); err != nil {
-		return err
+	if wanted == nil || !hadLock {
+		pins[slug] = p
+		if err = writeLock(pins); err != nil {
+			return err
+		}
 	}
 	if !exists {
 		if err = os.Rename(source, target); err != nil {
@@ -383,30 +362,30 @@ func (r *registry) install(slug, ver string, wanted *pin, demo bool) error {
 }
 
 func (r *registry) restore() error {
-	info, err := os.Lstat("nest.lock")
-	if err != nil {
-		return err
-	}
-	if !info.IsDir() {
-		return errors.New("nest.lock must be a directory")
-	}
-	entries, err := os.ReadDir("nest.lock")
-	if err != nil {
-		return err
-	}
-	for _, entry := range entries {
-		if !strings.HasSuffix(entry.Name(), ".json") {
-			continue
+	return withProjectLock(func(pins map[string]pin, exists bool) error {
+		if !exists && len(pins) == 0 {
+			return errors.New("no locked packages; use nest add first")
 		}
-		p, err := readPin(filepath.Join("nest.lock", entry.Name()))
-		if err != nil {
-			return err
+		for _, p := range orderedPins(pins) {
+			if err := r.install(p.Slug, p.Version, &p, false, pins, exists); err != nil {
+				return err
+			}
+			exists = true
 		}
-		if err = r.install(p.Slug, p.Version, &p, false); err != nil {
-			return err
+		return nil
+	})
+}
+
+func (r *registry) add(slug, ver string) error {
+	return withProjectLock(func(pins map[string]pin, exists bool) error {
+		if saved, ok := pins[slug]; ok {
+			if ver != "" && ver != saved.Version {
+				return fmt.Errorf("%s@%s already locked", slug, saved.Version)
+			}
+			return r.install(slug, saved.Version, &saved, false, pins, exists)
 		}
-	}
-	return nil
+		return r.install(slug, ver, nil, false, pins, exists)
+	})
 }
 
 func (r *registry) search(query string) error {
@@ -428,7 +407,7 @@ func (r *registry) search(query string) error {
 	return nil
 }
 
-const usage = "nest search [terms] | info ID | add ID[@VERSION] | install | demo ID[@VERSION] | --version"
+const usage = "nest search [terms] | info ID | add ID[@VERSION] | install | demo ID[@VERSION] | publish [--dry-run] | --version"
 
 func run(args []string) error {
 	if len(args) == 0 || args[0] == "--help" || args[0] == "help" {
@@ -438,6 +417,9 @@ func run(args []string) error {
 	if len(args) == 1 && args[0] == "--version" {
 		fmt.Println("nest " + version)
 		return nil
+	}
+	if args[0] == "publish" {
+		return requestPublication(args[1:])
 	}
 	r, err := registryClient()
 	if err != nil {
@@ -483,7 +465,10 @@ func run(args []string) error {
 		if slug == "nest" || slug == "blyxc" {
 			return fmt.Errorf("use nest info %s for this tool's downloads", slug)
 		}
-		return r.install(slug, ver, nil, args[0] == "demo")
+		if args[0] == "demo" {
+			return r.install(slug, ver, nil, true, nil, false)
+		}
+		return r.add(slug, ver)
 	}
 	return errors.New(usage)
 }

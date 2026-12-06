@@ -22,9 +22,9 @@ nest add moments@0.1.0
 nest install
 ```
 
-Each file in `nest.lock/` pins one dependency to an exact version and digest. Commit this directory to let collaborators restore those releases. Nest preserves existing files and reports conflicting pins. Packages ship their build-time Blyx dependencies inside their own vendor tree.
+Commit `Blyx.lock` to restore the exact versions and SHA-256 digests. Nest 0.2 reads older `nest.lock/` projects and writes their pins into the new lockfile on the next successful add or install. The local `.nest/` directory coordinates concurrent writes and can be ignored by Git. Nest preserves existing files and reports conflicting pins. Packages ship their build-time Blyx dependencies inside their own vendor tree.
 
-To try Moments in a new directory, install the Blyx compiler, Rust and a host linker, then run the example. Its output is 3, 12 and 2 on separate lines. [Blyx compiler](https://www.blyx-lang.space/download)
+With the released Blyx CLI 0.5.0, the Moments example uses the native backend and requires Rust and a host linker. Its output is 3, 12 and 2 on separate lines. [Blyx compiler](https://www.blyx-lang.space/download)
 
 ```sh
 nest demo moments@0.1.0
@@ -32,6 +32,17 @@ blyxc native-run moments-demo/main.blyx
 ```
 
 ## Publish
+
+Nest 0.2 can open a release pull request from a committed Blyx package. The published archive contains the exact Git revision and an example with its expected output. Add `name`, `version`, `description`, `license`, and a public GitHub `repository` to the `[package]` table in `Blyx.toml`. The optional `[nest]` table supports `module`, `kind` (library or framework), `title`, `example` and `expected`. The defaults for the last two are `examples/main.blyx` and `examples/expected.txt`. Commit both files and your license before preparing a release.
+
+```sh
+nest publish --dry-run
+nest publish
+```
+
+Preparation requires Git and Python 3.11+. The dry run operates offline. For submission, sign in to GitHub CLI or configure a GitHub credential privately for the public source and your fork. Nest opens an authenticated pull request for review and reuses an identical pending submission. The PR author must own the canonical source repository or appear in its default branch file `.github/blyx-publishers.json` in the form `{"github":["maintainer-login"]}`. Reviewers verify the example and digest before merge.
+
+A maintainer can withdraw a version or deprecate a project through a reviewed change to `registry/release-policy.json`. A project entry such as `{"sample":{"yanked":{"1.0.1":"Incorrect output on empty input."},"deprecated":"Use successor for new projects."}}` preserves the source archive and records the reason. New installations skip withdrawn versions. Existing, checksum-pinned projects can restore them.
 
 Package authors submit versioned source releases by pull request. Prepare one from a checkout of this repository with Python 3.11 or newer and Git. The command reads committed source at the selected ref and writes a release record and ZIP. Use an example that imports the package through `vendor::<id>::<module>`. [Submission guide](https://www.blyx-lang.space/nest/publish.html)
 

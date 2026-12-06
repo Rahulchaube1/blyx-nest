@@ -28,6 +28,7 @@ jobs:
         if: github.event_name == 'pull_request'
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
+          NEST_PR_AUTHOR: ${{ github.event.pull_request.user.login }}
         run: |
           changes=$(git diff --name-status --no-renames "$BASE"...HEAD -- archives entries)
           if printf '%s\n' "$changes" | grep -E '^[^A[:space:]]'; then
@@ -39,6 +40,9 @@ jobs:
       - run: python3 registry/test_submission.py
       - run: python3 registry/test_artwork.py
       - run: python3 registry/test_inventory.py
+      - run: python3 registry/test_release_policy.py
+      - run: python3 registry/test_publishers.py
+      - run: python3 registry/test_publish_cli.py
       - run: go build -trimpath -o "$RUNNER_TEMP/nest" ./cmd/nest
       - name: Validate Blyx packages and build the public API
         run: python3 registry/site.py

@@ -1,6 +1,7 @@
 """Verify newly proposed vendored files against the stated public Git commit."""
 import io
 import json
+import os
 from pathlib import Path
 import stat
 import subprocess
@@ -15,6 +16,10 @@ changed = subprocess.check_output(['git','diff','--name-only','--diff-filter=A',
 for filename in changed:
     rec=json.loads((ROOT/filename).read_bytes())
     check_metadata(rec)
+    actor = os.environ.get('NEST_PR_AUTHOR')
+    if actor:
+        from publishers import authorised, public_file
+        require(authorised(rec, actor, public_file), "The source owner must submit or list the GitHub login in .github/blyx-publishers.json on its default branch.")
     full=canonical_repository(rec['repository']).split('github.com/')[1]
     url=f'https://codeload.github.com/{full}/zip/{rec["commit"]}'
     with urllib.request.urlopen(url,timeout=40) as response:

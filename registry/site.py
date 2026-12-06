@@ -269,7 +269,7 @@ def docs_pages(client_version):
 def build(artwork_dir=None):
     artwork = read_catalog_artwork(artwork_dir)
     OUT.mkdir(exist_ok=True)
-    for file in ('style.css','nest.js','nest-sdk.mjs','packaging-benchmark.json','blyx.png'):
+    for file in ('style.css','nest.js','nest-sdk.mjs','packaging-benchmark.json','blyx.png','BingSiteAuth.xml'):
         shutil.copyfile(ROOT/'web'/file,OUT/file)
     write('.nojekyll','')
     moves = json.loads((ROOT / "registry/approved-project-moves.json").read_bytes())

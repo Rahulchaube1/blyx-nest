@@ -2,31 +2,43 @@
   {
     "slug": "blyxc",
     "title": "Blyx Compiler",
-    "version": "0.5.0",
-    "description": "Run Blyx programs and build native executables. The Windows x64 and Linux x86-64 archives include the self-hosted compiler. Linux x86-64 also supports the native ELF backend.",
+    "version": "0.6.0",
+    "description": "Create, check, run, test and build Blyx projects with the unified CLI. Download a native compiler and toolchain manager for Windows, Linux or macOS.",
     "repository": "https://github.com/Rahulchaube1/blyxxxx",
-    "release": "https://github.com/Rahulchaube1/blyxxxx/releases/tag/v0.5.0",
+    "release": "https://github.com/Rahulchaube1/blyxxxx/releases/tag/v0.6.0",
     "guide": "https://www.blyx-lang.space/download",
-    "example": "blyxc build --backend selfhost main.blyx",
+    "example": "blyx new hello",
     "license": "MIT OR Apache-2.0",
     "downloads": [
       {
         "platform": "Windows x64",
-        "url": "https://github.com/Rahulchaube1/blyxxxx/releases/download/v0.5.0/blyx-v0.5.0-x86_64-pc-windows-msvc.zip",
-        "bytes": 425331,
-        "sha256": "bd7237c0c2a2d8a5e647ac4ef0ae7e0bba0367ae383a54f63013d0333dcd5d3b"
+        "url": "https://github.com/Rahulchaube1/blyxxxx/releases/download/v0.6.0/blyx-v0.6.0-x86_64-pc-windows-msvc.zip",
+        "bytes": 1769755,
+        "sha256": "7efead41d2b59b7cf8527acce4dba4f6c5bb368e6d0f1cec1dcaecbd89b75c56"
       },
       {
         "platform": "Linux x86-64",
-        "url": "https://github.com/Rahulchaube1/blyxxxx/releases/download/v0.5.0/blyx-v0.5.0-x86_64-unknown-linux-gnu.tar.gz",
-        "bytes": 573909,
-        "sha256": "de79737556858ff410e084c03235d86d52827742a538bee50270ce43cf234360"
+        "url": "https://github.com/Rahulchaube1/blyxxxx/releases/download/v0.6.0/blyx-v0.6.0-x86_64-unknown-linux-gnu.tar.gz",
+        "bytes": 2277439,
+        "sha256": "a1606851fff3fc83eac3d6c5d1bf696151b92c20a257795b137d97aa11236296"
+      },
+      {
+        "platform": "Linux ARM64",
+        "url": "https://github.com/Rahulchaube1/blyxxxx/releases/download/v0.6.0/blyx-v0.6.0-aarch64-unknown-linux-gnu.tar.gz",
+        "bytes": 1862853,
+        "sha256": "c817a99c4862472bbc661f645538365a7c7ccac45b854dab905529574fd7825e"
       },
       {
         "platform": "macOS Apple Silicon",
-        "url": "https://github.com/Rahulchaube1/blyxxxx/releases/download/v0.5.0/blyx-v0.5.0-aarch64-apple-darwin.tar.gz",
-        "bytes": 335917,
-        "sha256": "82699848236b455c3cf26059197d959af4d9c2827e10a0adaa936cb7c372d83d"
+        "url": "https://github.com/Rahulchaube1/blyxxxx/releases/download/v0.6.0/blyx-v0.6.0-aarch64-apple-darwin.tar.gz",
+        "bytes": 1695495,
+        "sha256": "c3c7080e8ecbd89bdc384721fd2353e7800f543dfd309e350ced9b35f15b72f9"
+      },
+      {
+        "platform": "macOS Intel",
+        "url": "https://github.com/Rahulchaube1/blyxxxx/releases/download/v0.6.0/blyx-v0.6.0-x86_64-apple-darwin.tar.gz",
+        "bytes": 1823045,
+        "sha256": "a294dc22babe3e0871de0d70ad083dbbb97ddc9f34222fe5ce555658f639e16f"
       }
     ]
   },

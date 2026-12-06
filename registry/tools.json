@@ -67,11 +67,45 @@
   {
     "slug": "nest",
     "title": "Nest CLI",
-    "version": "0.1.0",
-    "description": "Search Blyx packages, add a pinned release to a project and restore locked dependencies.",
+    "version": "0.2.0",
+    "description": "Install checksum-pinned Blyx packages, restore Blyx.lock and submit source packages for review.",
     "repository": "https://github.com/Rahulchaube1/blyx-nest",
-    "release": "https://github.com/Rahulchaube1/blyx-nest/releases/tag/v0.1.0",
-    "guide": "install.html"
+    "release": "https://github.com/Rahulchaube1/blyx-nest/releases/tag/v0.2.0",
+    "guide": "install.html",
+    "example": "nest add moments",
+    "license": "MIT",
+    "downloads": [
+      {
+        "platform": "macOS Intel",
+        "url": "https://github.com/Rahulchaube1/blyx-nest/releases/download/v0.2.0/nest-0.2.0-darwin-amd64.tar.gz",
+        "bytes": 2761184,
+        "sha256": "7d1e0c8187dd3870f26080db84f730bffe341061a82ca9d8252b9aa99c5e3ac3"
+      },
+      {
+        "platform": "macOS Apple Silicon",
+        "url": "https://github.com/Rahulchaube1/blyx-nest/releases/download/v0.2.0/nest-0.2.0-darwin-arm64.tar.gz",
+        "bytes": 2552433,
+        "sha256": "17794dbcd3b96f5a28dd150a719852455c3c67d72ee06f113810d677979f2f4c"
+      },
+      {
+        "platform": "Linux x86-64",
+        "url": "https://github.com/Rahulchaube1/blyx-nest/releases/download/v0.2.0/nest-0.2.0-linux-amd64.tar.gz",
+        "bytes": 2735822,
+        "sha256": "548b9483f90801ea7af3cc366952f2dddff74cc5b24c133a51300b1fa49a71d0"
+      },
+      {
+        "platform": "Linux ARM64",
+        "url": "https://github.com/Rahulchaube1/blyx-nest/releases/download/v0.2.0/nest-0.2.0-linux-arm64.tar.gz",
+        "bytes": 2477379,
+        "sha256": "2ea4f743732fd41a211d4c32ec08c5e49edd5787332ba75d9e341c4902ea272f"
+      },
+      {
+        "platform": "Windows x64",
+        "url": "https://github.com/Rahulchaube1/blyx-nest/releases/download/v0.2.0/nest-0.2.0-windows-amd64.zip",
+        "bytes": 2820789,
+        "sha256": "fb01db8133acef1f463280bfa5ea15145743f6b49d8d211b85e82d7e1a54d2ff"
+      }
+    ]
   },
   {
     "slug": "nest_js",

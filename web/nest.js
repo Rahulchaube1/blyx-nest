@@ -1,3 +1,10 @@
+function revealIcon(img) {
+    if (img.complete && img.naturalWidth) img.parentElement.dataset.ready = "true";
+}
+document.querySelectorAll(".entry-icon img").forEach(revealIcon);
+document.addEventListener("load", event => {
+    if (event.target instanceof HTMLImageElement && event.target.closest(".entry-icon")) revealIcon(event.target);
+}, true);
 for (const button of document.querySelectorAll("[data-copy]")) {
     if (!navigator.clipboard) continue;
     button.hidden = false;
@@ -46,10 +53,16 @@ if (form) {
         article.removeAttribute("data-search");
         article.dataset.kind = p.kind;
         article.querySelector("a").href = (p.kind === "tool" ? "tools/" : "packages/") + p.slug + ".html";
-        article.querySelector("img").src = p.icon;
+        const icon = article.querySelector(".entry-icon");
+        delete icon.dataset.ready;
+        icon.querySelector("span").textContent = p.title.slice(0, 2).toUpperCase();
+        const image = icon.querySelector("img");
+        image.src = p.icon;
+        image.loading = "eager";
+        revealIcon(image);
         const meta = article.querySelector(".entry-meta");
         meta.firstChild.textContent = p.kind[0].toUpperCase() + p.kind.slice(1);
-        meta.querySelector("span").textContent = "v" + p.latest;
+        meta.querySelector("span").textContent = p.latest ? "v" + p.latest : "All versions withdrawn";
         article.querySelector("h3").textContent = p.title;
         article.querySelector("p").textContent = p.description;
         return article;
@@ -141,8 +154,10 @@ if (strip) {
                     return row;
                 });
                 document.querySelector(".file-bars")?.replaceChildren(...bars);
+                const metrics = {entries: data.packages + data.tools, ...data};
                 for (const el of document.querySelectorAll("[data-metric]")) {
-                    el.textContent = data[el.dataset.metric].toLocaleString();
+                    const count = metrics[el.dataset.metric];
+                    if (Number.isSafeInteger(count) && count >= 0) el.textContent = count.toLocaleString();
                 }
                 strip.dataset.releaseStamp = data.publishedAt;
                 if (snapshot) snapshot.querySelector("time").textContent = data.publishedAt;
@@ -157,13 +172,12 @@ if (strip) {
             const {active: count, observed} = await r.json();
             const age = Date.now() - Date.parse(observed);
             if (!Number.isSafeInteger(count) || count < 0 || !(age >= -60000 && age < 180000)) throw new Error();
+            active.parentElement.hidden = false;
             active.textContent = count.toLocaleString();
             active.removeAttribute("aria-label");
             active.title = "Observed " + observed;
         } catch {
-            active.textContent = "Unavailable";
-            active.removeAttribute("aria-label");
-            active.title = "A recent playground sample could not be retrieved.";
+            active.parentElement.hidden = true;
         }
     }
     let checking = false;

@@ -33,11 +33,25 @@
   {
     "slug": "blyxc_direct",
     "title": "Blyx Direct",
-    "version": "0.5.0",
-    "description": "Compile Blyx directly to Windows x64 and Linux x64 executables. Run signed integer range loops and reuse stack space across lexical scopes.",
+    "version": "0.6.0",
+    "description": "Compile integer and control-flow programs directly to Windows x64 or Linux x64 executables using a compiler written in Blyx.",
     "repository": "https://github.com/Blyx-lang-space/blyx-direct",
-    "release": "https://github.com/Blyx-lang-space/blyx-direct/releases/tag/v0.5.0",
-    "guide": "https://doc.blyx-lang.space/guide/native-builds"
+    "release": "https://github.com/Blyx-lang-space/blyx-direct/releases/tag/v0.6.0",
+    "guide": "https://doc.blyx-lang.space/guide/native-builds",
+    "downloads": [
+      {
+        "platform": "Windows x64",
+        "url": "https://github.com/Blyx-lang-space/blyx-direct/releases/download/v0.6.0/blyxc-direct-windows-x86_64.zip",
+        "bytes": 42946,
+        "sha256": "3ba25bd4b31b4992cce0cc9b52d20e090ce5e1f4c9699d8f27b1421adc944790"
+      },
+      {
+        "platform": "Linux x64",
+        "url": "https://github.com/Blyx-lang-space/blyx-direct/releases/download/v0.6.0/blyxc-direct-linux-x86_64.tar.gz",
+        "bytes": 41560,
+        "sha256": "b32125428e372ce74f492e852985789f3683bf40519dc0d33dd18c66d45bf618"
+      }
+    ]
   },
   {
     "slug": "flightdeck",
